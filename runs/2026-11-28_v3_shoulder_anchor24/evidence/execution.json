@@ -1,0 +1,47 @@
+{
+  "baseline": "860c2b8989418b98063241d33afe8c6b5a3b95ab",
+  "commands": [
+    {
+      "command": "bash runs/2026-11-28_v3_shoulder_anchor24/run.sh anchor24 prepare",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-28_v3_shoulder_anchor24/run.sh anchor24 fit",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-28_v3_shoulder_anchor24/run.sh retry",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-28_v3_shoulder_anchor24/run.sh select_poses",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-28_v3_shoulder_anchor24/run.sh evaluate",
+      "exit_status": 0
+    }
+  ],
+  "main_fits": 72,
+  "main_steps": 20000,
+  "main_selected_feasible": 72,
+  "retry_fits": 3,
+  "retry_selected_feasible": 3,
+  "retry_used_in_scores": 0,
+  "device": "cpu",
+  "torch_threads": 1,
+  "splits": {
+    "test": 12,
+    "validation": 12
+  },
+  "full_results_per_frame": 4,
+  "code_sha256": {
+    "anchor24.py": "703e237a49bf6993d8ac5e74fc5980e2c27c612cc27201eb57714d9bfa163c3e",
+    "evaluate.py": "8fadbfd43f9a30e017f991824ffb5a3df96ca68736b03c05563c3ea3f9094b60",
+    "retry.py": "9fe1ee6b18152ee04e28eedd91c6edc23441a74af4186a42460c15acc3ef0fc6",
+    "run.sh": "d25a3b9957d376b89dfc4f57b712e39b4fc35e63614a994a9e1ec51411ef3f44",
+    "select_poses.py": "f3f6de84db02c5fbffb807e8463f06eabb581d5dea6bbfb4e31748dd76398cd9",
+    "shoulder_search.py": "e5d54d362f0b3b1da655370f57e10e8d6f85d303cab89c3129ea0bae22a91aa0"
+  },
+  "exit_status": 0
+}
