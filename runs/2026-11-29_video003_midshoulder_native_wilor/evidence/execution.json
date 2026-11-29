@@ -1,0 +1,49 @@
+{
+  "execution_head": "b9d4020257537ccccb3732398ac93f4b29b6a7e6",
+  "worktree_dirty": true,
+  "previous_draft_excluded": true,
+  "source_frame_manifest_commit": "68da491",
+  "frame_manifest_sha256": "7527b542955ad630ed4e51daba884a093968dfc3e680376aa501884999db0618",
+  "stages": [
+    {
+      "command": "bash runs/2026-11-29_video003_midshoulder_native_wilor/run.sh fit prepare",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video003_midshoulder_native_wilor/run.sh fit body",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video003_midshoulder_native_wilor/run.sh fit candidates",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video003_midshoulder_native_wilor/run.sh hands",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video003_midshoulder_native_wilor/run.sh export_results",
+      "exit_status": 0
+    }
+  ],
+  "d3": {
+    "steps": 20000,
+    "feasible": 10,
+    "converged": 1,
+    "candidate_counts": {
+      "baseline": 10
+    }
+  },
+  "hands": {
+    "cam4": 8,
+    "cam3": 11,
+    "D v3": 1
+  },
+  "archive": {
+    "name": "video003_midshoulder_dv3_wilor_OBJ.zip",
+    "sha256": "fe0fa758c90b83ab7f477c37ebffeabd50baa43f14ff45bf45b6919d4df72a32",
+    "count": 10
+  },
+  "max_joint_drift_mm": 0.0,
+  "max_wrist_drift_mm": 0.0
+}
