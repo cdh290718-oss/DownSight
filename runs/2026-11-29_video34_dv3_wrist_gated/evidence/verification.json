@@ -1,0 +1,110 @@
+{
+  "failures_rechecked": [
+    {
+      "pair": "v003_02",
+      "eye": "left",
+      "reread_box_iou": 1.0,
+      "detection": {
+        "box": [
+          211.0,
+          105.0,
+          283.0,
+          189.0
+        ],
+        "confidence": 0.6984034776687622,
+        "detector_side": "right",
+        "status": "matched",
+        "wrist_gaps_px": [
+          0.0,
+          132.25666235226709
+        ],
+        "margin_px": 16.59518051147461,
+        "side": "left"
+      },
+      "selected_for_original_side": {
+        "status": "WiLoR",
+        "eye": "left",
+        "input_view": "right",
+        "sha256": "b7cd427dd5c97e215ea84001f21735bb66ee6686c0f83489cb0955f61a1ed24f",
+        "side_corrected": false,
+        "box": {
+          "box": [
+            145.0,
+            71.0,
+            331.0,
+            309.0
+          ],
+          "confidence": 0.7587958574295044,
+          "detector_side": "right",
+          "status": "matched",
+          "wrist_gaps_px": [
+            760.9158397831353,
+            3.079406365364946
+          ],
+          "margin_px": 45.308940124511714,
+          "side": "right"
+        }
+      }
+    },
+    {
+      "pair": "v003_06",
+      "eye": "left",
+      "reread_box_iou": 1.0,
+      "detection": {
+        "box": [
+          364.0,
+          315.0,
+          634.0,
+          477.0
+        ],
+        "confidence": 0.35215598344802856,
+        "detector_side": "right",
+        "status": "far from wrists",
+        "wrist_gaps_px": [
+          196.8514448521637,
+          206.9369637903556
+        ],
+        "margin_px": 47.230709838867185,
+        "side": null
+      },
+      "selected_for_original_side": {
+        "status": "D v3",
+        "reason": "no unambiguous wrist-matched WiLoR box"
+      }
+    },
+    {
+      "pair": "v003_07",
+      "eye": "right",
+      "reread_box_iou": 1.0,
+      "detection": {
+        "box": [
+          112.0,
+          310.0,
+          314.0,
+          437.0
+        ],
+        "confidence": 0.4580598771572113,
+        "detector_side": "left",
+        "status": "far from wrists",
+        "wrist_gaps_px": [
+          132.16527912815957,
+          135.87685281497474
+        ],
+        "margin_px": 35.7909553527832,
+        "side": null
+      },
+      "selected_for_original_side": {
+        "status": "D v3",
+        "reason": "no unambiguous wrist-matched WiLoR box"
+      }
+    }
+  ],
+  "boxes_by_status": {
+    "matched": 135,
+    "far from wrists": 40,
+    "ambiguous wrists": 6
+  },
+  "total_poses": 20,
+  "clip003_body_exact_replay": true,
+  "exit_status": 0
+}

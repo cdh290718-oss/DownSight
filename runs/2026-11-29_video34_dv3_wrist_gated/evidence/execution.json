@@ -1,0 +1,62 @@
+{
+  "execution_commit": "f6b836d416fc16662b8d2147c32dc885b0a906c8",
+  "dirty_worktree": true,
+  "commands": [
+    {
+      "command": "bash runs/2026-11-29_video34_dv3_wrist_gated/run.sh body prepare",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video34_dv3_wrist_gated/run.sh body fit 0",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video34_dv3_wrist_gated/run.sh body fit 1",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video34_dv3_wrist_gated/run.sh body select 0",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video34_dv3_wrist_gated/run.sh body select 1",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video34_dv3_wrist_gated/run.sh render_results seed",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video34_dv3_wrist_gated/run.sh hands",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video34_dv3_wrist_gated/run.sh render_results render",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video34_dv3_wrist_gated/run.sh verify",
+      "exit_status": 0
+    }
+  ],
+  "cpu_fit_shards_parallel": true,
+  "gpu_hand_devices": 1,
+  "fits": [
+    {
+      "clip": "003",
+      "selected_sha256": "ba3ee28b1b4828d2446cce9e58bdec1b0dc8d4fb7879279ca2510e758b199c08",
+      "steps": 20000,
+      "feasible": 10,
+      "strict_converged": 1
+    },
+    {
+      "clip": "004",
+      "selected_sha256": "a3ed3096cfb36568047a2cfaa1072655258ccc01e6f001cda96d6a4b61e00c67",
+      "steps": 20000,
+      "feasible": 10,
+      "strict_converged": 0
+    }
+  ],
+  "full_logs_local": true,
+  "exit_status": 0
+}
