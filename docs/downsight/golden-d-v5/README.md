@@ -1,6 +1,6 @@
 # 黄金 D v5 · 双目全身拟合与 WiLoR 手姿
 
-**`golden-d-2d-v5` 是 DownSight 当前的单帧双目研究基线。** 身体阶段沿用 v4，得到共享的 SMPL-X 身体、前臂姿态和腕中心。手部阶段先将 WiLoR 的指节旋转映射到这具人体，再逐手求腕旋转，使固定手形贴合两眼观测。最终每帧输出一套全身参数，两眼渲染同一个网格。[v5 固定清单](../../../configs/golden_d.2d-v5.json) · [四段真实视频的渲染图集](../../../runs/2026-11-27_perspective_wrist_gallery/report.md)
+**`golden-d-2d-v5` 是含 WiLoR 手部阶段的单帧双目研究归档。** 身体阶段沿用 v4，得到共享的 SMPL-X 身体、前臂姿态和腕中心。手部阶段先将 WiLoR 的指节旋转映射到这具人体，再逐手求腕旋转，使固定手形贴合两眼观测。最终每帧输出一套全身参数，两眼渲染同一个网格。[v5 固定清单](../../../configs/golden_d.2d-v5.json) · [四段真实视频的渲染图集](../../../runs/2026-11-27_perspective_wrist_gallery/report.md)
 
 ## 架构
 

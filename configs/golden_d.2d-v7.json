@@ -1,0 +1,86 @@
+{
+  "method_id": "golden-d-2d-v7",
+  "status": "current_default_research_baseline",
+  "scope": "single-frame calibrated stereo SMPL-X body fitting",
+  "source_commit": "443f233ced06064ed21c5816b67bb06a22c71736",
+  "body_manifest": "configs/golden_d.2d-v3.json",
+  "body_manifest_sha256": "c38dc072ff9d4b77a3d9da8ab0020e5dbdfefd47e7ee1153da3cdbfcc909323a",
+  "implementation": "runs/2026-11-29_golden_d_v7/method.py",
+  "launcher": "runs/2026-11-29_golden_d_v7/run.sh",
+  "replay": "runs/2026-11-29_golden_d_v7/replay.py",
+  "architecture": "docs/downsight/golden-d-v7/README.md",
+  "protocol": "runs/2026-11-19_rw_frozen200_free12/evidence/settings.json",
+  "detector": "Sapiens2 RW20000 epoch 1",
+  "head": {
+    "source": "mean of both independently triangulated shoulders plus the template offset rotated by the v3 shoulder-hip root seed",
+    "required": "bilaterally valid and stable shoulder rays with positive ray distances",
+    "uses": [
+      "translation initialization",
+      "soft 3D position constraint"
+    ],
+    "weight": 0.01,
+    "sigma_m": 0.015,
+    "rotation_weight": 0.0
+  },
+  "body": {
+    "method": "original v3 normalized Huber stereo 2D fitting and loss-ranked wrist, trunk and four-limb candidates",
+    "shape": "fixed mean SMPL-X",
+    "fingers": "fixed v3 finger pose",
+    "steps": 20000
+  },
+  "reference": {
+    "dataset": "UnrealEgo-RW frozen test split",
+    "pairs": 100,
+    "condition": "stereo_mid",
+    "report": "runs/2026-11-29_v3_midshoulder_head100/report.md",
+    "results": "runs/2026-11-29_v3_midshoulder_head100/evidence/results.json",
+    "verification": "runs/2026-11-29_golden_d_v7/evidence/verification.json"
+  },
+  "deployment": "The entry point starts with calibrated stereo RGB and detected points. Legacy EgoSMPLX deployment is separate.",
+  "limitations": [
+    "Archived RW extrinsics and in-image masks were annotation-assisted.",
+    "The canonical method is the v3 body stage. Silhouette, hand inference, torso direction penalties and spine smoothing are separate experiments."
+  ],
+  "locked_files": [
+    {
+      "path": "runs/2026-11-29_golden_d_v7/method.py",
+      "sha256": "1293d53c79b9c1246b37a545c3b7bcb88791c67c4a57fa579bb86ab4db23cd42"
+    },
+    {
+      "path": "runs/2026-11-29_golden_d_v7/run.sh",
+      "sha256": "b19795d5513f65495d450888e797fa56263d9c49ff2ca3d3e8448c8f293aa5d6"
+    },
+    {
+      "path": "runs/2026-11-29_golden_d_v7/replay.py",
+      "sha256": "53ae9cabee8bae034f6cf87549fdb724b1c8d2776247ba88bdfb090b83373332"
+    },
+    {
+      "path": "runs/2026-11-29_v3_midshoulder_head100/midshoulder.py",
+      "sha256": "4097950ad494d7a2bc0920d345f13be6c690b9f286f5ffa84a78f6ac039e8afd"
+    },
+    {
+      "path": "runs/2026-11-29_v3_midshoulder_head100/evidence/inputs.json",
+      "sha256": "f75c4acc5048fbe9dd23912be378efc9dd6c00056f0a51fdcb37dd4d89674958"
+    },
+    {
+      "path": "runs/2026-11-29_v3_midshoulder_head100/evidence/results.json",
+      "sha256": "5e89f49b4006c5ef8e32b952383cefe1ee15b9027964ec0a58987b54c04f1252"
+    },
+    {
+      "path": "runs/2026-11-28_estimated_head_v3_24/runner.py",
+      "sha256": "5172f99d2a6138e41dc82e329af9f321e42ecf1f4b8c4b485cc7b4fb098b77e0"
+    },
+    {
+      "path": "runs/2026-11-28_joint_to_head24/measure.py",
+      "sha256": "88d2a75298631a6fdbd815d7f9a863a23b8f1426db9516a20bdf2fd21b9a857e"
+    },
+    {
+      "path": "runs/2026-11-23_stereo_wrist_candidates/candidates.py",
+      "sha256": "9cfb7b2467f7af686e5cdb624f44b0c438295fe8fe21cf14c0081e2a7a7e6fa0"
+    },
+    {
+      "path": "runs/2026-11-23_fullbody_joint_candidates/search.py",
+      "sha256": "b6527e9fa518dc6ed5d137eeb18d20bfbaa567c8d3d9d9fca881ab6477d35912"
+    }
+  ]
+}

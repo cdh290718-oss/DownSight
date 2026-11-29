@@ -1,95 +1,86 @@
 {
-  "method_id": "golden-d-2d-v5",
+  "method_id": "golden-d-2d-v7",
   "status": "current_default_research_baseline",
-  "source_commit": "927341aa7ef18dffa96ac1564be2cc9c60b17e9d",
-  "previous_manifest": "configs/golden_d.2d-v4.json",
-  "previous_manifest_sha256": "038eacf59c1000d89989a2a294064059057a3e40275cfcaf9c93489e00358e54",
-  "implementation": "runs/2026-11-27_wrist_only_default/wrist_only.py",
-  "body_stage": {
-    "method_id": "golden-d-2d-v4",
-    "manifest": "configs/golden_d.2d-v4.json",
-    "reference_seeds": {
-      "clip001/clip002": "archived v4-derived palm refinement",
-      "clip003/clip004": "archived purple placement and shoulder/elbow correction"
-    }
-  },
-  "hand_stage": {
-    "method": "perspective WiLoR MANO to full-body SMPL-X, fixed fingers per candidate; stereo wrist rotation only",
-    "perspective_size": [
-      640,
-      480
+  "scope": "single-frame calibrated stereo SMPL-X body fitting",
+  "source_commit": "443f233ced06064ed21c5816b67bb06a22c71736",
+  "body_manifest": "configs/golden_d.2d-v3.json",
+  "body_manifest_sha256": "c38dc072ff9d4b77a3d9da8ab0020e5dbdfefd47e7ee1153da3cdbfcc909323a",
+  "implementation": "runs/2026-11-29_golden_d_v7/method.py",
+  "launcher": "runs/2026-11-29_golden_d_v7/run.sh",
+  "replay": "runs/2026-11-29_golden_d_v7/replay.py",
+  "architecture": "docs/downsight/golden-d-v7/README.md",
+  "protocol": "runs/2026-11-19_rw_frozen200_free12/evidence/settings.json",
+  "detector": "Sapiens2 RW20000 epoch 1",
+  "head": {
+    "source": "mean of both independently triangulated shoulders plus the template offset rotated by the v3 shoulder-hip root seed",
+    "required": "bilaterally valid and stable shoulder rays with positive ray distances",
+    "uses": [
+      "translation initialization",
+      "soft 3D position constraint"
     ],
-    "fit_points_per_hand": 15,
-    "excluded_from_fit": "five fingertips",
-    "robust_loss": "soft_l1",
-    "pixel_scale": 6,
-    "wrist_prior_rad": 0.65,
-    "max_function_evaluations": 180,
-    "selection": "mean robust non-tip score per available eye, select one source per anatomical hand",
-    "fallback": "preserve incoming wrist and finger parameters when no usable observations or source candidate"
+    "weight": 0.01,
+    "sigma_m": 0.015,
+    "rotation_weight": 0.0
   },
-  "reference_cases": [
-    "clip001",
-    "clip002",
-    "clip003",
-    "clip004"
+  "body": {
+    "method": "original v3 normalized Huber stereo 2D fitting and loss-ranked wrist, trunk and four-limb candidates",
+    "shape": "fixed mean SMPL-X",
+    "fingers": "fixed v3 finger pose",
+    "steps": 20000
+  },
+  "reference": {
+    "dataset": "UnrealEgo-RW frozen test split",
+    "pairs": 100,
+    "condition": "stereo_mid",
+    "report": "runs/2026-11-29_v3_midshoulder_head100/report.md",
+    "results": "runs/2026-11-29_v3_midshoulder_head100/evidence/results.json",
+    "verification": "runs/2026-11-29_golden_d_v7/evidence/verification.json"
+  },
+  "deployment": "The entry point starts with calibrated stereo RGB and detected points. Legacy EgoSMPLX deployment is separate.",
+  "limitations": [
+    "Archived RW extrinsics and in-image masks were annotation-assisted.",
+    "The canonical method is the v3 body stage. Silhouette, hand inference, torso direction penalties and spine smoothing are separate experiments."
   ],
-  "reference_results": "runs/2026-11-27_wrist_only_default/evidence/results.json",
-  "reference_gallery": "runs/2026-11-27_perspective_wrist_gallery/report.md",
-  "replay": "runs/2026-11-27_golden_d_v5/replay.sh",
-  "replay_scope": "archived pre-hand body seeds and perspective WiLoR observations to shared full-body parameters and cam3 OBJ in metres",
   "locked_files": [
     {
-      "path": "configs/real_stereo_hand.current.json",
-      "sha256": "48c83a2c4ee433159920ff0f4896c9cf213a1d2ea966bdb139d486abe0a0eca4"
+      "path": "runs/2026-11-29_golden_d_v7/method.py",
+      "sha256": "1293d53c79b9c1246b37a545c3b7bcb88791c67c4a57fa579bb86ab4db23cd42"
     },
     {
-      "path": "runs/2026-11-27_wrist_only_default/wrist_only.py",
-      "sha256": "d58082a146c1ba3e29a5b992273116240b448978f7ed335cccf48417f919ef8c"
+      "path": "runs/2026-11-29_golden_d_v7/run.sh",
+      "sha256": "b19795d5513f65495d450888e797fa56263d9c49ff2ca3d3e8448c8f293aa5d6"
     },
     {
-      "path": "runs/2026-11-27_perspective_wrist_gallery/experiment.py",
-      "sha256": "0b0883a19373b3f73cb39eee7199ccc2c3bfc6145f6324987df21ddefc6ec40e"
+      "path": "runs/2026-11-29_golden_d_v7/replay.py",
+      "sha256": "53ae9cabee8bae034f6cf87549fdb724b1c8d2776247ba88bdfb090b83373332"
     },
     {
-      "path": "runs/2026-11-27_perspective_wrist_gallery/predict_new.py",
-      "sha256": "66cf44770e85c0b20a851c247b54eba1945b627e11dd3991b4be852a4cdb4571"
+      "path": "runs/2026-11-29_v3_midshoulder_head100/midshoulder.py",
+      "sha256": "4097950ad494d7a2bc0920d345f13be6c690b9f286f5ffa84a78f6ac039e8afd"
     },
     {
-      "path": "runs/2026-11-27_vidihand2_comparison/predict.py",
-      "sha256": "172b9a390ec1239a652b2841abc6ebde8d7c1903a7de47227f0fa9905f785624"
+      "path": "runs/2026-11-29_v3_midshoulder_head100/evidence/inputs.json",
+      "sha256": "f75c4acc5048fbe9dd23912be378efc9dd6c00056f0a51fdcb37dd4d89674958"
     },
     {
-      "path": "runs/2026-11-27_hand_pose_transfer/transfer.py",
-      "sha256": "90ff5e092f3d50599972ec4e704063b96a3234cfe8e14903cebc62037d433e43"
+      "path": "runs/2026-11-29_v3_midshoulder_head100/evidence/results.json",
+      "sha256": "5e89f49b4006c5ef8e32b952383cefe1ee15b9027964ec0a58987b54c04f1252"
     },
     {
-      "path": "runs/2026-11-27_wrist_only_default/evidence/results.json",
-      "sha256": "f833aa16d2e9d733645e87f77a00a25b452490969306d2c6232c97a112ebd2a8"
+      "path": "runs/2026-11-28_estimated_head_v3_24/runner.py",
+      "sha256": "5172f99d2a6138e41dc82e329af9f321e42ecf1f4b8c4b485cc7b4fb098b77e0"
     },
     {
-      "path": "runs/2026-11-27_perspective_wrist_gallery/evidence/results.json",
-      "sha256": "5f4b3502410c126b0e4522df4608d22877d16dc70a8823853a2d6285451bdb2e"
+      "path": "runs/2026-11-28_joint_to_head24/measure.py",
+      "sha256": "88d2a75298631a6fdbd815d7f9a863a23b8f1426db9516a20bdf2fd21b9a857e"
     },
     {
-      "path": "runs/2026-11-25_realvideo4_dv3/evidence/calibration.json",
-      "sha256": "9483855429b939dacd3bb6374c6d025513550fe5a647fb76df545e5cd6977d39"
+      "path": "runs/2026-11-23_stereo_wrist_candidates/candidates.py",
+      "sha256": "9cfb7b2467f7af686e5cdb624f44b0c438295fe8fe21cf14c0081e2a7a7e6fa0"
     },
     {
-      "path": "runs/2026-11-25_realvideo4_dv3/evidence/detection.json",
-      "sha256": "e203059da8a7788032344e20992174dfb666e8a96dbc7f9de698e75715adb369"
-    },
-    {
-      "path": "runs/2026-11-27_perspective_wrist_gallery/evidence/predictions.json",
-      "sha256": "9a6e1270930324e7f8d13e592088906925b8ce506b798a21f71ac279f50e90b8"
-    },
-    {
-      "path": "runs/2026-11-27_vidihand2_comparison/evidence/wilor.json",
-      "sha256": "17bf9d1350a944aa296cd7cd58644cd9ab88467f38e33a0cfafffdc9e44c3dfe"
-    },
-    {
-      "path": "runs/2026-11-27_vidihand2_wrist/video_inputs.py",
-      "sha256": "f179e617992882819074e333e42fef35363f2e82dadfb7cef6391cd0d2c2713e"
+      "path": "runs/2026-11-23_fullbody_joint_candidates/search.py",
+      "sha256": "b6527e9fa518dc6ed5d137eeb18d20bfbaa567c8d3d9d9fca881ab6477d35912"
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "baseline": "581249af9e020781dcf39dd50704b2f7053ee845",
+  "manifest_sha256": "06c63fa3b31d4f3d17c61f028a5e95a7e78963aa28c2c18b2b3f66b67290de7c",
+  "commands": [
+    {
+      "command": "bash runs/2026-11-29_golden_d_v7/run.sh replay check",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_golden_d_v7/run.sh replay prepare",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_golden_d_v7/run.sh method outputs/golden_d_v7_rw100/input_<SHARD>.json outputs/golden_d_v7_rw100/<SHARD>",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_golden_d_v7/run.sh replay verify --out outputs/golden_d_v7_rw100",
+      "exit_status": 0
+    },
+    {
+      "command": "python3 tools/check_golden_d.py",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_golden_d_v7/run.sh method outputs/golden_d_v7_rw100/invalid_shoulder.json outputs/golden_d_v7_rw100/invalid_result",
+      "exit_status": 1
+    }
+  ],
+  "shards": 8,
+  "fit_pair_count": 100,
+  "all_final_selections_match_archived": true,
+  "invalid_shoulder_check": {
+    "expected_exit_status": 1,
+    "case": "pair001 left shoulder missing in right eye",
+    "matched_error": "both shoulders need valid, stable, positive-depth stereo observations",
+    "output_directory_created": false
+  }
+}

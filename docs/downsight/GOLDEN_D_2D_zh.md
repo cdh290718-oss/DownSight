@@ -1,6 +1,6 @@
 # 当前黄金 D 的单帧双目身体拟合
 
-当前默认研究基线为 **`golden-d-2d-v5`**。身体沿用 v4 的完整双目轮廓拟合；在身体和腕中心定位后，将透视 WiLoR 指姿映射到 SMPL-X，再用双目手点逐手求腕旋转、选择候选。[v5 架构与回放](golden-d-v5/README.md) · [当前清单](../../configs/golden_d.current.json)
+当前默认身体研究基线为 **`golden-d-2d-v7`**。用自动双肩中点和肩髋初始朝向估计 Head，再运行原 v3 的身体拟合与候选搜索。[v7 架构与运行](golden-d-v7/README.md) · [当前清单](../../configs/golden_d.current.json) · [v5 手部归档](golden-d-v5/README.md)
 
 ## 历史连续拟合基线 v1 与 v2
 
