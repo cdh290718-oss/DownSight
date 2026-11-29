@@ -1,0 +1,29 @@
+{
+  "execution_commit": "ed983af2ca1233b18536aab78ece5b997002d93f",
+  "dirty_worktree": true,
+  "commands": [
+    {
+      "command": "bash runs/2026-11-29_video003_hand_audit/run.sh audit seed",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video003_hand_audit/run.sh hands",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video003_hand_audit/run.sh audit describe",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-29_video003_hand_audit/run.sh audit repair",
+      "exit_status": 0
+    }
+  ],
+  "comparison": {
+    "replayed_native_wilor": true,
+    "initial_variant_exported_two_frames": true,
+    "final_variant_exported_three_frames": true
+  },
+  "public_images": "OBJ-only renders from reloaded meshes",
+  "exit_status": 0
+}
