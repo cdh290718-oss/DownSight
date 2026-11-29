@@ -1,0 +1,39 @@
+{
+  "execution_commit": "581249af9e020781dcf39dd50704b2f7053ee845",
+  "prior_local_only_base": "582cb71",
+  "worktree_dirty": true,
+  "command": "bash runs/2026-11-29_video004_local_wrist_skinning/run.sh",
+  "attempts": [
+    {
+      "method": "local dual quaternion probe and export",
+      "exit_status": 0
+    },
+    {
+      "method": "distributed roll probe",
+      "exit_status": 0
+    },
+    {
+      "method": "coordinated forearm probe",
+      "exit_status": 1,
+      "reason": "upper-arm blend weight check too strict for forearm vertices beyond elbow clearance"
+    },
+    {
+      "method": "coordinated forearm probe",
+      "exit_status": 0
+    },
+    {
+      "method": "coordinated export",
+      "exit_status": 1,
+      "reason": "native finger joints and mesh-sampled fingertip vertices need separate verification"
+    },
+    {
+      "method": "coordinated diagnostic of raw LBS",
+      "exit_status": 0
+    },
+    {
+      "method": "coordinated export with separate native joint and final fingertip checks",
+      "exit_status": 0
+    }
+  ],
+  "exit_status": 0
+}
