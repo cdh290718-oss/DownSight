@@ -1,0 +1,69 @@
+{
+  "baseline_commit": "552981ffedb10daa61574c37d79ca99b6bccc426",
+  "worktree_modified": true,
+  "compute": "CPU, one thread per frame",
+  "old_obj_comparison": {
+    "v004_01": {
+      "wrist_gate_obj_sha256": "0d09b2961cca22437724afd9fa55adcae65cfe125593af959f8244daae4aab9b",
+      "wholebody_input_obj_sha256": "02feb9fa366b1d029f36bbda3dd90a239c600aaea2e3b29e201b18636a2ee8b3",
+      "vertices_and_faces_equal": true
+    },
+    "v004_02": {
+      "wrist_gate_obj_sha256": "db7651a6c8f7cc1ef27004afa6ca922f178323e49160f00fafdebb3be0b95c1d",
+      "wholebody_input_obj_sha256": "d961c6465a892abc011fd7ea251b276dcee5152ed82f255dfde8d94c3e28dbc6",
+      "vertices_and_faces_equal": true
+    }
+  },
+  "inputs": "Prior frozen Video 004 stereo pairs and cameras with archived D v3 and WiLoR. Model remains on development machine.",
+  "shoulder_radius_m": 0.17,
+  "sharp_edge_rule": {
+    "min_current_deg_exclusive": 45,
+    "min_change_deg_exclusive": 25
+  },
+  "fold_p95_slack_deg": 2,
+  "length_ratio_quantile_slack": 0.03,
+  "fraction_step": 0.125,
+  "earlier_attempt": {
+    "commands": [
+      "bash runs/2026-11-30_video004_shoulder_fold_audit/run.sh v004_01",
+      "bash runs/2026-11-30_video004_shoulder_fold_audit/run.sh v004_02"
+    ],
+    "exit_status_by_frame": [
+      1,
+      1
+    ],
+    "stderr": "ValueError: Expected rot_vec to have shape (3,) or (N, 3), got (2, 3, 3)",
+    "correction": "Pass a flat list of six rotation vectors to the installed SciPy Rotation API and restore the side dimension afterward."
+  },
+  "source_sha256": {
+    "audit.py": "bddb873256fd79006cf943bd017a2312a961c2b07bb46ac7d720fcb52185108d",
+    "run.sh": "4451d5241425bcbf38936610a3db4864cb00959fa422b1bf8b65d48195f2150c"
+  },
+  "checks": [
+    "Python AST parsed",
+    "bash -n exit 0"
+  ],
+  "successful_attempt": [
+    {
+      "command": "bash runs/2026-11-30_video004_shoulder_fold_audit/run.sh v004_01",
+      "exit_status": 0,
+      "elapsed_seconds": 264.57835503667593,
+      "evaluated": 81,
+      "passed": 1,
+      "chosen_fraction": null,
+      "log_summary": "SMPL model warning for 10 shape coefficients. Both archived OBJ geometry comparisons and the wrist checks passed."
+    },
+    {
+      "command": "bash runs/2026-11-30_video004_shoulder_fold_audit/run.sh v004_02",
+      "exit_status": 0,
+      "elapsed_seconds": 267.121508192271,
+      "evaluated": 81,
+      "passed": 9,
+      "chosen_fraction": [
+        0.125,
+        0.25
+      ],
+      "log_summary": "SMPL model warning for 10 shape coefficients. Both archived OBJ geometry comparisons and the wrist checks passed."
+    }
+  ]
+}
