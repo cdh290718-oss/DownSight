@@ -1,0 +1,573 @@
+{
+  "frame": "v004_09",
+  "body_fits": [
+    {
+      "clip": "003",
+      "selected_sha256": "ba3ee28b1b4828d2446cce9e58bdec1b0dc8d4fb7879279ca2510e758b199c08",
+      "steps": 20000,
+      "feasible": 10,
+      "strict_converged": 1
+    },
+    {
+      "clip": "004",
+      "selected_sha256": "a3ed3096cfb36568047a2cfaa1072655258ccc01e6f001cda96d6a4b61e00c67",
+      "steps": 20000,
+      "feasible": 10,
+      "strict_converged": 0
+    }
+  ],
+  "cameras": [
+    "ed03f360490830791a5a17abf4c443d807b26b79111e45ed5b40791e001d7930",
+    "106498ed7cb27fcfd9842c7e7f12967ecae2bb8359a06aa991122ce9bf79f87d"
+  ],
+  "direct_wilor_obj_sha256": "a2fe78e2066075d442d89a26e5523306d0389ab3e84f9b7040459fe1d67b52a0",
+  "hand_sources": {
+    "left": {
+      "source": "cam3",
+      "confidence": 0.7224264740943909,
+      "candidates": {
+        "3": 0.7224264740943909
+      },
+      "source_sha256": "efb92f9a4cdbad2ac6c066df56c5c22769c3d28b9bfc1d6e68b0b6b57c47a5c3",
+      "wrist_rotation_error": 8.196869025894893e-08,
+      "finger_rotation_error": 1.1005757882820433e-07
+    },
+    "right": {
+      "source": "cam3",
+      "confidence": 0.8604111075401306,
+      "candidates": {
+        "3": 0.8604111075401306
+      },
+      "source_sha256": "d2e4fef539cf25d08723256204b5cce9e29e8d4d6b6129044ef04d9e4d202d49",
+      "wrist_rotation_error": 8.236856274823623e-08,
+      "finger_rotation_error": 1.2311302804990376e-07
+    }
+  },
+  "variants": {
+    "original_dv3": {
+      "total": 534,
+      "left_hand_internal": 0,
+      "right_hand_internal": 0,
+      "left_hand_left_thigh": 0,
+      "shoulder": 169,
+      "hand_other": 0,
+      "arm_excluding_shoulder": 35,
+      "rmse_px": 9.444088908094415,
+      "wrist_rmse_px": 3.556381390696636,
+      "wrist_to_wilor_deg": {
+        "left": 129.9436773454578,
+        "right": 179.09284362690934
+      },
+      "conical_raw": {
+        "hand_internal": 0.0,
+        "hand_other": 0.0,
+        "shoulder": 444.2386408725567
+      },
+      "elbow_and_wrist_diameters_mm": [
+        72.78672505617536,
+        77.74385417222433,
+        52.64161252448085,
+        52.896747829176306,
+        76.59440215912767,
+        78.94276637605816,
+        52.13523409879707,
+        52.76093830616456
+      ],
+      "full_pairs": {
+        "head / head": 300,
+        "L_upperarm / trunk": 69,
+        "trunk / trunk": 17,
+        "L_foot / L_foot": 15,
+        "R_upperarm / trunk": 82,
+        "R_forearm / R_upperarm": 28,
+        "R_upperarm / R_upperarm": 3,
+        "R_forearm / R_forearm": 5,
+        "R_foot / R_foot": 15
+      }
+    },
+    "direct_wilor": {
+      "total": 924,
+      "left_hand_internal": 59,
+      "right_hand_internal": 193,
+      "left_hand_left_thigh": 43,
+      "shoulder": 174,
+      "hand_other": 90,
+      "arm_excluding_shoulder": 57,
+      "rmse_px": 9.444088908094415,
+      "wrist_rmse_px": 3.556381390696636,
+      "wrist_to_wilor_deg": {
+        "left": 0.0,
+        "right": 0.0
+      },
+      "conical_raw": {
+        "hand_internal": 533.2780419168973,
+        "hand_other": 215.92455998967569,
+        "shoulder": 436.2742724908785
+      },
+      "elbow_and_wrist_diameters_mm": [
+        72.99979056686063,
+        77.29462402839887,
+        37.753389319630095,
+        28.422788774247444,
+        78.60074656176778,
+        79.51400750040229,
+        29.903580154527635,
+        9.723860764246572
+      ],
+      "full_pairs": {
+        "head / head": 291,
+        "L_upperarm / trunk": 72,
+        "L_thigh / R_thigh": 28,
+        "trunk / trunk": 18,
+        "L_hand / L_thigh": 43,
+        "L_hand / L_hand": 59,
+        "L_foot / L_foot": 15,
+        "R_upperarm / trunk": 83,
+        "R_forearm / R_upperarm": 35,
+        "R_forearm / R_forearm": 22,
+        "R_hand / R_hand": 193,
+        "R_forearm / R_hand": 47,
+        "R_upperarm / R_upperarm": 1,
+        "R_foot / R_foot": 17
+      }
+    },
+    "conical": {
+      "total": 470,
+      "left_hand_internal": 2,
+      "right_hand_internal": 1,
+      "left_hand_left_thigh": 0,
+      "shoulder": 4,
+      "hand_other": 0,
+      "arm_excluding_shoulder": 0,
+      "rmse_px": 9.35432020048718,
+      "wrist_rmse_px": 4.653614102617271,
+      "wrist_to_wilor_deg": {
+        "left": 2.5018728157966157e-06,
+        "right": 1.2586854024617737e-06
+      },
+      "conical_raw": {
+        "hand_internal": 4.7763728783736985,
+        "hand_other": 0.0,
+        "shoulder": 9.244732171419574
+      },
+      "elbow_and_wrist_diameters_mm": [
+        82.39581050318257,
+        81.56169148532274,
+        49.58723529148989,
+        50.116680412135565,
+        84.11036156607052,
+        83.2863843749173,
+        51.14062949603368,
+        52.895651735471624
+      ],
+      "full_pairs": {
+        "head / head": 404,
+        "L_thigh / R_thigh": 37,
+        "L_hand / L_hand": 2,
+        "trunk / trunk": 4,
+        "L_foot / L_foot": 11,
+        "R_hand / R_hand": 1,
+        "R_foot / R_foot": 11
+      }
+    }
+  },
+  "runs": [
+    {
+      "start": "original Dv3 and native WiLoR",
+      "initial_axial_deg": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "best": {
+        "total": 132,
+        "left_hand_internal": 5,
+        "right_hand_internal": 4,
+        "left_hand_left_thigh": 0,
+        "shoulder": 123,
+        "hand_other": 0,
+        "rmse_px": 10.476586481169113,
+        "wrist_rmse_px": 3.223478412286722,
+        "step": 109,
+        "loss": 2.359934891286046,
+        "diameters_mm": [
+          58.35530912174871,
+          74.0125886380757,
+          44.813094259754514,
+          42.24053571580588,
+          59.17509160468839,
+          76.82696392441348,
+          42.47923029052217,
+          39.78803247456579
+        ],
+        "loss_terms": {
+          "hand_internal": 0.0286027690986344,
+          "hand_other": 0.0,
+          "shoulder": 0.7034131589998046
+        }
+      },
+      "history": [
+        {
+          "step": 0,
+          "total": 516,
+          "left_hand_internal": 59,
+          "right_hand_internal": 193,
+          "left_hand_left_thigh": 43,
+          "shoulder": 174,
+          "hand_other": 90,
+          "rmse_px": 9.444089232313111,
+          "wrist_rmse_px": 3.556375160433141,
+          "total_loss": 7.496155031957427,
+          "gradient_norms": [
+            4.2343901490389495,
+            31.274030322601295,
+            3.4821394382437916
+          ]
+        },
+        {
+          "step": 25,
+          "total": 148,
+          "left_hand_internal": 7,
+          "right_hand_internal": 16,
+          "left_hand_left_thigh": 11,
+          "shoulder": 114,
+          "hand_other": 11,
+          "rmse_px": 9.935514431001895,
+          "wrist_rmse_px": 3.609360916622719,
+          "total_loss": 3.574892573754247
+        },
+        {
+          "step": 50,
+          "total": 136,
+          "left_hand_internal": 8,
+          "right_hand_internal": 8,
+          "left_hand_left_thigh": 0,
+          "shoulder": 120,
+          "hand_other": 0,
+          "rmse_px": 10.303452912587227,
+          "wrist_rmse_px": 4.286389382989786,
+          "total_loss": 2.829084319836941
+        },
+        {
+          "step": 75,
+          "total": 139,
+          "left_hand_internal": 6,
+          "right_hand_internal": 3,
+          "left_hand_left_thigh": 0,
+          "shoulder": 130,
+          "hand_other": 0,
+          "rmse_px": 10.402518227815925,
+          "wrist_rmse_px": 3.184854857004167,
+          "total_loss": 2.482513186946929
+        },
+        {
+          "step": 100,
+          "total": 143,
+          "left_hand_internal": 5,
+          "right_hand_internal": 3,
+          "left_hand_left_thigh": 6,
+          "shoulder": 129,
+          "hand_other": 6,
+          "rmse_px": 10.378030842652278,
+          "wrist_rmse_px": 3.09163564599262,
+          "total_loss": 2.4468137744281724
+        },
+        {
+          "step": 125,
+          "total": 130,
+          "left_hand_internal": 3,
+          "right_hand_internal": 4,
+          "left_hand_left_thigh": 0,
+          "shoulder": 123,
+          "hand_other": 0,
+          "rmse_px": 10.514253214731768,
+          "wrist_rmse_px": 3.1555986566975887,
+          "total_loss": 2.4367650991059997
+        },
+        {
+          "step": 150,
+          "total": 144,
+          "left_hand_internal": 4,
+          "right_hand_internal": 7,
+          "left_hand_left_thigh": 6,
+          "shoulder": 127,
+          "hand_other": 6,
+          "rmse_px": 10.488661001876784,
+          "wrist_rmse_px": 3.4828794411268693,
+          "total_loss": 2.4477386737483497
+        },
+        {
+          "step": 170,
+          "total": 139,
+          "left_hand_internal": 0,
+          "right_hand_internal": 4,
+          "left_hand_left_thigh": 6,
+          "shoulder": 129,
+          "hand_other": 6,
+          "rmse_px": 10.465486144965984,
+          "wrist_rmse_px": 3.3292760350208197,
+          "total_loss": 2.4295229634935898
+        }
+      ]
+    },
+    {
+      "start": "roll candidates derived from original Dv3",
+      "initial_axial_deg": [
+        25.0,
+        -25.0,
+        -145.0,
+        145.0,
+        -55.0,
+        145.0
+      ],
+      "best": {
+        "total": 7,
+        "left_hand_internal": 2,
+        "right_hand_internal": 1,
+        "left_hand_left_thigh": 0,
+        "shoulder": 4,
+        "hand_other": 0,
+        "rmse_px": 9.354319523524591,
+        "wrist_rmse_px": 4.653623551118321,
+        "step": 81,
+        "loss": 0.4554023089916389,
+        "diameters_mm": [
+          82.39579929777764,
+          81.56168424189136,
+          49.58723913316817,
+          50.116679785759224,
+          84.1103582075125,
+          83.28637130518007,
+          51.140629041520455,
+          52.89566170814488
+        ],
+        "loss_terms": {
+          "hand_internal": 0.008956456485291945,
+          "hand_other": 0.0,
+          "shoulder": 0.021190348208381445
+        }
+      },
+      "history": [
+        {
+          "step": 0,
+          "total": 296,
+          "left_hand_internal": 40,
+          "right_hand_internal": 135,
+          "left_hand_left_thigh": 37,
+          "shoulder": 84,
+          "hand_other": 37,
+          "rmse_px": 9.44408923231311,
+          "wrist_rmse_px": 3.5563751604331086,
+          "total_loss": 1.8861053581498632,
+          "gradient_norms": [
+            3.342491151488454,
+            19.584003718198367,
+            2.7668143330358994
+          ]
+        },
+        {
+          "step": 25,
+          "total": 40,
+          "left_hand_internal": 10,
+          "right_hand_internal": 6,
+          "left_hand_left_thigh": 22,
+          "shoulder": 2,
+          "hand_other": 22,
+          "rmse_px": 9.456506832309802,
+          "wrist_rmse_px": 4.35865686868995,
+          "total_loss": 0.6626017909306819
+        },
+        {
+          "step": 50,
+          "total": 18,
+          "left_hand_internal": 6,
+          "right_hand_internal": 0,
+          "left_hand_left_thigh": 7,
+          "shoulder": 5,
+          "hand_other": 7,
+          "rmse_px": 9.353527816383894,
+          "wrist_rmse_px": 4.672773777667219,
+          "total_loss": 0.5218897647954268
+        },
+        {
+          "step": 75,
+          "total": 8,
+          "left_hand_internal": 2,
+          "right_hand_internal": 1,
+          "left_hand_left_thigh": 0,
+          "shoulder": 5,
+          "hand_other": 0,
+          "rmse_px": 9.344956532965293,
+          "wrist_rmse_px": 4.528978383899918,
+          "total_loss": 0.45942918783412473
+        },
+        {
+          "step": 100,
+          "total": 11,
+          "left_hand_internal": 2,
+          "right_hand_internal": 2,
+          "left_hand_left_thigh": 0,
+          "shoulder": 7,
+          "hand_other": 0,
+          "rmse_px": 9.34106670416246,
+          "wrist_rmse_px": 4.470552218859242,
+          "total_loss": 0.46349439607244913
+        },
+        {
+          "step": 125,
+          "total": 15,
+          "left_hand_internal": 2,
+          "right_hand_internal": 7,
+          "left_hand_left_thigh": 0,
+          "shoulder": 6,
+          "hand_other": 0,
+          "rmse_px": 9.352777915989499,
+          "wrist_rmse_px": 4.717127536950183,
+          "total_loss": 0.4598360814910639
+        },
+        {
+          "step": 150,
+          "total": 23,
+          "left_hand_internal": 12,
+          "right_hand_internal": 1,
+          "left_hand_left_thigh": 0,
+          "shoulder": 10,
+          "hand_other": 0,
+          "rmse_px": 9.337757486026122,
+          "wrist_rmse_px": 4.5095531886197,
+          "total_loss": 0.4949708000699008
+        },
+        {
+          "step": 170,
+          "total": 14,
+          "left_hand_internal": 2,
+          "right_hand_internal": 2,
+          "left_hand_left_thigh": 0,
+          "shoulder": 10,
+          "hand_other": 0,
+          "rmse_px": 9.355719506214628,
+          "wrist_rmse_px": 4.710579792491723,
+          "total_loss": 0.49263083313905454
+        }
+      ]
+    }
+  ],
+  "selected_trace_row": {
+    "total": 7,
+    "left_hand_internal": 2,
+    "right_hand_internal": 1,
+    "left_hand_left_thigh": 0,
+    "shoulder": 4,
+    "hand_other": 0,
+    "rmse_px": 9.354319523524591,
+    "wrist_rmse_px": 4.653623551118321,
+    "step": 81,
+    "loss": 0.4554023089916389,
+    "diameters_mm": [
+      82.39579929777764,
+      81.56168424189136,
+      49.58723913316817,
+      50.116679785759224,
+      84.1103582075125,
+      83.28637130518007,
+      51.140629041520455,
+      52.89566170814488
+    ],
+    "loss_terms": {
+      "hand_internal": 0.008956456485291945,
+      "hand_other": 0.0,
+      "shoulder": 0.021190348208381445
+    }
+  },
+  "cone_height_m": 0.0001,
+  "steps": 170,
+  "axial_caps_deg": [
+    65.0,
+    65.0,
+    177.0,
+    177.0,
+    177.0,
+    177.0
+  ],
+  "extra_arm_caps_deg": [
+    22.0,
+    22.0,
+    30.0,
+    30.0,
+    34.0,
+    34.0
+  ],
+  "body_slack_px": 2.0,
+  "obj": {
+    "name": "v004_09_conical_from_dv3_cam3_m.obj",
+    "sha256": "d28afd12a63b38e6f63f3919aa16fe91faba0fdc7608f93316e54bb61e3149e9"
+  },
+  "archive": {
+    "name": "video004_09_conical_from_dv3_OBJ.zip",
+    "sha256": "9b8d283d9d394fc72276dccc354cc92b4a525cae789e515cce23a0bb7cf9dbdd"
+  },
+  "mesh_projection": {
+    "name": "v004_09_mesh.jpg",
+    "sha256": "272bfb809c7cfebf2e8d840a972e9aa8ef19a49c168161606a419960ff8e9269",
+    "size": [
+      2560,
+      2328
+    ]
+  },
+  "full_render": {
+    "name": "v004_09_obj.jpg",
+    "sha256": "9232859b2f531485a77c75f75307d2c1a4e193aebd2addbb0205b7da5984993a",
+    "size": [
+      700,
+      1548
+    ]
+  },
+  "visible_pixels": {
+    "Original Dv3": [
+      {
+        "Body": 305136,
+        "Head": 0,
+        "Left hand": 5499,
+        "Right hand": 6450
+      },
+      {
+        "Body": 300484,
+        "Head": 0,
+        "Left hand": 4143,
+        "Right hand": 7664
+      }
+    ],
+    "Direct WiLoR input": [
+      {
+        "Body": 303954,
+        "Head": 0,
+        "Left hand": 6170,
+        "Right hand": 6067
+      },
+      {
+        "Body": 298792,
+        "Head": 0,
+        "Left hand": 5289,
+        "Right hand": 6969
+      }
+    ],
+    "Conical refinement": [
+      {
+        "Body": 313933,
+        "Head": 0,
+        "Left hand": 6069,
+        "Right hand": 6692
+      },
+      {
+        "Body": 311454,
+        "Head": 0,
+        "Left hand": 5273,
+        "Right hand": 7508
+      }
+    ]
+  },
+  "exit_status": 0
+}
