@@ -1,0 +1,2649 @@
+{
+  "cases": [
+    {
+      "pair": "v004_01",
+      "modes": {
+        "baseline": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 2367.1873746092724,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1823.954325768625,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 2109.255884523888,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1562.6105684200106,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 13.657176469920435,
+          "torso_rmse_px": 20.574756663775624,
+          "chest_fold_deg": 15.89599084854126,
+          "twist_deg": -4.4633661646792575,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 2.4808792036822895,
+          "prior_audit_spine": 0.08648522198200226,
+          "prior_audit_body": 0.05859170854091644,
+          "prior_audit_spine_mc_standard_error": 0.0034943665377795696,
+          "v7_loss": 0.011487702839076519,
+          "archived_candidate": "baseline"
+        },
+        "control": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 2367.8938675973773,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1824.6448313616825,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 2109.6649323554598,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1563.0732422178842,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 13.658878065128002,
+          "torso_rmse_px": 20.578259382111156,
+          "chest_fold_deg": 15.889874935150146,
+          "twist_deg": -4.46373254029418,
+          "chest_shift_mm": 0.08121726661920547,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.09691329300403595,
+            0.048456642776727676,
+            0.06255725771188736
+          ],
+          "head_target_residual_mm": 2.46861569895548,
+          "prior_audit_spine": 0.08646601438522339,
+          "prior_audit_body": 0.05861108750104904,
+          "prior_audit_spine_mc_standard_error": 0.0034950023982673883,
+          "v7_loss": 0.011487667448818684
+        },
+        "rerank_weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 2368.2137269360487,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1824.968399842619,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 2109.958164153045,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1563.3863567752257,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 13.659813156190886,
+          "torso_rmse_px": 20.58019301603439,
+          "chest_fold_deg": 15.863362789154053,
+          "twist_deg": -4.463760425244255,
+          "chest_shift_mm": 0.4414318799972534,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.537412166595459,
+            0.25178831815719604,
+            0.3835945427417755
+          ],
+          "head_target_residual_mm": 2.461880688370188,
+          "prior_audit_spine": 0.08635412156581879,
+          "prior_audit_body": 0.058698929846286774,
+          "prior_audit_spine_mc_standard_error": 0.003493679454550147,
+          "v7_loss": 0.011487577110528946,
+          "archived_candidate": "refit"
+        },
+        "rerank_strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 2368.2137269360487,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1824.968399842619,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 2109.958164153045,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1563.3863567752257,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 13.659813156190886,
+          "torso_rmse_px": 20.58019301603439,
+          "chest_fold_deg": 15.863362789154053,
+          "twist_deg": -4.463760425244255,
+          "chest_shift_mm": 0.4414318799972534,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.537412166595459,
+            0.25178831815719604,
+            0.3835945427417755
+          ],
+          "head_target_residual_mm": 2.461880688370188,
+          "prior_audit_spine": 0.08635412156581879,
+          "prior_audit_body": 0.058698929846286774,
+          "prior_audit_spine_mc_standard_error": 0.003493679454550147,
+          "v7_loss": 0.011487577110528946,
+          "archived_candidate": "refit"
+        },
+        "weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 2367.1873746092724,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1823.954325768625,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 2109.255884523888,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1562.6105684200106,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 13.657176469920435,
+          "torso_rmse_px": 20.574756663775624,
+          "chest_fold_deg": 15.89599084854126,
+          "twist_deg": -4.4633661646792575,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.02797645516693592,
+            0.0
+          ],
+          "head_target_residual_mm": 2.4808792036822895,
+          "prior_audit_spine": 0.08648522198200226,
+          "prior_audit_body": 0.05859170854091644,
+          "prior_audit_spine_mc_standard_error": 0.0034943665377795696,
+          "v7_loss": 0.011487702839076519
+        },
+        "strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 2367.1873746092724,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1823.954325768625,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 2109.255884523888,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1562.6105684200106,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 13.657176469920435,
+          "torso_rmse_px": 20.574756663775624,
+          "chest_fold_deg": 15.89599084854126,
+          "twist_deg": -4.4633661646792575,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.02797645516693592,
+            0.0
+          ],
+          "head_target_residual_mm": 2.4808792036822895,
+          "prior_audit_spine": 0.08648522198200226,
+          "prior_audit_body": 0.05859170854091644,
+          "prior_audit_spine_mc_standard_error": 0.0034943665377795696,
+          "v7_loss": 0.011487702839076519
+        }
+      },
+      "asset": {
+        "file": "assets/v004_01.jpg",
+        "sha256": "1010bf62aa84d8820c09d12f4fe7a9fcd9d441ce65277b3f79c8af307f45da1a",
+        "size": [
+          1400,
+          1258
+        ]
+      }
+    },
+    {
+      "pair": "v004_02",
+      "modes": {
+        "baseline": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1504.2257318808788,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1188.0254045785568,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1397.7584929811846,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1060.9780340970588,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 10.996181581315064,
+          "torso_rmse_px": 16.766795455138467,
+          "chest_fold_deg": 16.194024085998535,
+          "twist_deg": -3.5089053517204416,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 1.700789235534034,
+          "prior_audit_spine": 0.07121916860342026,
+          "prior_audit_body": 0.056896109133958817,
+          "prior_audit_spine_mc_standard_error": 0.0038649120833724737,
+          "v7_loss": 0.007512952666729689,
+          "archived_candidate": "baseline"
+        },
+        "control": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1504.6557580533572,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1188.6012908117286,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1397.795849925028,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1060.8795103094433,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 10.997067048343665,
+          "torso_rmse_px": 16.768574779633077,
+          "chest_fold_deg": 16.193547248840332,
+          "twist_deg": -3.508896269224779,
+          "chest_shift_mm": 0.057995207607746124,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.07401874661445618,
+            0.02797645516693592,
+            0.048456642776727676
+          ],
+          "head_target_residual_mm": 1.6929812927135859,
+          "prior_audit_spine": 0.07121369987726212,
+          "prior_audit_body": 0.056909866631031036,
+          "prior_audit_spine_mc_standard_error": 0.00386508135125041,
+          "v7_loss": 0.007512922864407301
+        },
+        "rerank_weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1504.7731859549604,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1188.697918029251,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1397.823791229724,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1060.9364167888114,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 10.997342438790769,
+          "torso_rmse_px": 16.769147022202944,
+          "chest_fold_deg": 16.178954124450684,
+          "twist_deg": -3.5089271554443195,
+          "chest_shift_mm": 0.4248281419277191,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.5028000473976135,
+            0.17245851457118988,
+            0.3876538872718811
+          ],
+          "head_target_residual_mm": 1.690695504541292,
+          "prior_audit_spine": 0.07118937373161316,
+          "prior_audit_body": 0.05701375752687454,
+          "prior_audit_spine_mc_standard_error": 0.0038640121929347515,
+          "v7_loss": 0.0075128572061657906,
+          "archived_candidate": "refit"
+        },
+        "rerank_strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1504.7731859549604,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1188.697918029251,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1397.823791229724,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1060.9364167888114,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 10.997342438790769,
+          "torso_rmse_px": 16.769147022202944,
+          "chest_fold_deg": 16.178954124450684,
+          "twist_deg": -3.5089271554443195,
+          "chest_shift_mm": 0.4248281419277191,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.5028000473976135,
+            0.17245851457118988,
+            0.3876538872718811
+          ],
+          "head_target_residual_mm": 1.690695504541292,
+          "prior_audit_spine": 0.07118937373161316,
+          "prior_audit_body": 0.05701375752687454,
+          "prior_audit_spine_mc_standard_error": 0.0038640121929347515,
+          "v7_loss": 0.0075128572061657906,
+          "archived_candidate": "refit"
+        },
+        "weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1504.2257318808788,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1188.0254045785568,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1397.7584929811846,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1060.9780340970588,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 10.996181581315064,
+          "torso_rmse_px": 16.766795455138467,
+          "chest_fold_deg": 16.194024085998535,
+          "twist_deg": -3.5089053517204416,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 1.700789235534034,
+          "prior_audit_spine": 0.07121916860342026,
+          "prior_audit_body": 0.056896109133958817,
+          "prior_audit_spine_mc_standard_error": 0.0038649120833724737,
+          "v7_loss": 0.007512952666729689
+        },
+        "strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1504.2257318808788,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1188.0254045785568,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1397.7584929811846,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1060.9780340970588,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 10.996181581315064,
+          "torso_rmse_px": 16.766795455138467,
+          "chest_fold_deg": 16.194024085998535,
+          "twist_deg": -3.5089053517204416,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 1.700789235534034,
+          "prior_audit_spine": 0.07121916860342026,
+          "prior_audit_body": 0.056896109133958817,
+          "prior_audit_spine_mc_standard_error": 0.0038649120833724737,
+          "v7_loss": 0.007512952666729689
+        }
+      },
+      "asset": {
+        "file": "assets/v004_02.jpg",
+        "sha256": "47cc7a042aab37bb32767264e4ed290bdb3eed270897d95446cdcde9c0ac85d2",
+        "size": [
+          1400,
+          1258
+        ]
+      }
+    },
+    {
+      "pair": "v004_03",
+      "modes": {
+        "baseline": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1085.221796650431,
+                "n": 12
+              },
+              "torso": {
+                "sq": 635.9055993256625,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 963.5032346932517,
+                "n": 12
+              },
+              "torso": {
+                "sq": 519.7387773770033,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.239239307034612,
+          "torso_rmse_px": 12.018966140556069,
+          "chest_fold_deg": 15.344207763671875,
+          "twist_deg": -1.8272848194639242,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 0.3331010591865036,
+          "prior_audit_spine": 0.053794048726558685,
+          "prior_audit_body": 0.060649558901786804,
+          "prior_audit_spine_mc_standard_error": 0.004023430868983269,
+          "v7_loss": 0.005415340419858694,
+          "archived_candidate": "baseline"
+        },
+        "control": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1085.2311404486006,
+                "n": 12
+              },
+              "torso": {
+                "sq": 636.0574005900326,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 963.4282795319983,
+                "n": 12
+              },
+              "torso": {
+                "sq": 519.7558625532073,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.239091360402185,
+          "torso_rmse_px": 12.019844337299256,
+          "chest_fold_deg": 15.34520435333252,
+          "twist_deg": -1.8273847751101244,
+          "chest_shift_mm": 0.018732650205492973,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.02797645516693592
+          ],
+          "head_target_residual_mm": 0.3237827120879023,
+          "prior_audit_spine": 0.05380062386393547,
+          "prior_audit_body": 0.060651667416095734,
+          "prior_audit_spine_mc_standard_error": 0.004023333080112934,
+          "v7_loss": 0.005415320862084627
+        },
+        "rerank_weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1085.221796650431,
+                "n": 12
+              },
+              "torso": {
+                "sq": 635.9055993256625,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 963.5032346932517,
+                "n": 12
+              },
+              "torso": {
+                "sq": 519.7387773770033,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.239239307034612,
+          "torso_rmse_px": 12.018966140556069,
+          "chest_fold_deg": 15.344207763671875,
+          "twist_deg": -1.8272848194639242,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 0.3331010591865036,
+          "prior_audit_spine": 0.053794048726558685,
+          "prior_audit_body": 0.060649558901786804,
+          "prior_audit_spine_mc_standard_error": 0.004023430868983269,
+          "v7_loss": 0.005415340419858694,
+          "archived_candidate": "baseline"
+        },
+        "rerank_strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1085.221796650431,
+                "n": 12
+              },
+              "torso": {
+                "sq": 635.9055993256625,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 963.5032346932517,
+                "n": 12
+              },
+              "torso": {
+                "sq": 519.7387773770033,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.239239307034612,
+          "torso_rmse_px": 12.018966140556069,
+          "chest_fold_deg": 15.344207763671875,
+          "twist_deg": -1.8272848194639242,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 0.3331010591865036,
+          "prior_audit_spine": 0.053794048726558685,
+          "prior_audit_body": 0.060649558901786804,
+          "prior_audit_spine_mc_standard_error": 0.004023430868983269,
+          "v7_loss": 0.005415340419858694,
+          "archived_candidate": "baseline"
+        },
+        "weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1085.221796650431,
+                "n": 12
+              },
+              "torso": {
+                "sq": 635.9055993256625,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 963.5032346932517,
+                "n": 12
+              },
+              "torso": {
+                "sq": 519.7387773770033,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.239239307034612,
+          "torso_rmse_px": 12.018966140556069,
+          "chest_fold_deg": 15.344207763671875,
+          "twist_deg": -1.8272848194639242,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 0.3331010591865036,
+          "prior_audit_spine": 0.053794048726558685,
+          "prior_audit_body": 0.060649558901786804,
+          "prior_audit_spine_mc_standard_error": 0.004023430868983269,
+          "v7_loss": 0.005415340419858694
+        },
+        "strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1085.221796650431,
+                "n": 12
+              },
+              "torso": {
+                "sq": 635.9055993256625,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 963.5032346932517,
+                "n": 12
+              },
+              "torso": {
+                "sq": 519.7387773770033,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.239239307034612,
+          "torso_rmse_px": 12.018966140556069,
+          "chest_fold_deg": 15.344207763671875,
+          "twist_deg": -1.8272848194639242,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 0.3331010591865036,
+          "prior_audit_spine": 0.053794048726558685,
+          "prior_audit_body": 0.060649558901786804,
+          "prior_audit_spine_mc_standard_error": 0.004023430868983269,
+          "v7_loss": 0.005415340419858694
+        }
+      },
+      "asset": {
+        "file": "assets/v004_03.jpg",
+        "sha256": "6f9927d25a4b20306cc710848e25191bb8226b1c443e8bcfd0a31429bb7fc331",
+        "size": [
+          1400,
+          1258
+        ]
+      }
+    },
+    {
+      "pair": "v004_04",
+      "modes": {
+        "baseline": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1698.8303131247885,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1209.4858737666532,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 2000.7262473157143,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1444.4665143317293,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.415642956301308,
+          "torso_rmse_px": 18.213842222669488,
+          "chest_fold_deg": 15.363813877105713,
+          "twist_deg": -4.19002793024288,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 1.7001648018375541,
+          "prior_audit_spine": 0.057412564754486084,
+          "prior_audit_body": 0.05715087056159973,
+          "prior_audit_spine_mc_standard_error": 0.00416500773280859,
+          "v7_loss": 0.009608262218534946,
+          "archived_candidate": "baseline"
+        },
+        "control": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1699.7402977444676,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1210.2127223450184,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 2000.7672622502882,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1444.7456265758954,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.417238622164813,
+          "torso_rmse_px": 18.217293806027122,
+          "chest_fold_deg": 15.361478805541992,
+          "twist_deg": -4.19050758879146,
+          "chest_shift_mm": 0.025779874995350838,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.02797645516693592,
+            0.0,
+            0.02797645516693592
+          ],
+          "head_target_residual_mm": 1.6867957835016696,
+          "prior_audit_spine": 0.057416949421167374,
+          "prior_audit_body": 0.05715138837695122,
+          "prior_audit_spine_mc_standard_error": 0.004164938349276781,
+          "v7_loss": 0.009608210064470768
+        },
+        "rerank_weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1698.8303131247885,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1209.4858737666532,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 2000.7262473157143,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1444.4665143317293,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.415642956301308,
+          "torso_rmse_px": 18.213842222669488,
+          "chest_fold_deg": 15.363813877105713,
+          "twist_deg": -4.19002793024288,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.02797645516693592,
+          "local_rotation_change_deg": [
+            0.02797645516693592,
+            0.0,
+            0.02797645516693592
+          ],
+          "head_target_residual_mm": 1.7001648018375541,
+          "prior_audit_spine": 0.057412564754486084,
+          "prior_audit_body": 0.05715087056159973,
+          "prior_audit_spine_mc_standard_error": 0.00416500773280859,
+          "v7_loss": 0.009608262218534946,
+          "archived_candidate": "baseline"
+        },
+        "rerank_strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1698.8303131247885,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1209.4858737666532,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 2000.7262473157143,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1444.4665143317293,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.415642956301308,
+          "torso_rmse_px": 18.213842222669488,
+          "chest_fold_deg": 15.363813877105713,
+          "twist_deg": -4.19002793024288,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.02797645516693592,
+          "local_rotation_change_deg": [
+            0.02797645516693592,
+            0.0,
+            0.02797645516693592
+          ],
+          "head_target_residual_mm": 1.7001648018375541,
+          "prior_audit_spine": 0.057412564754486084,
+          "prior_audit_body": 0.05715087056159973,
+          "prior_audit_spine_mc_standard_error": 0.00416500773280859,
+          "v7_loss": 0.009608262218534946,
+          "archived_candidate": "baseline"
+        },
+        "weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1698.8303131247885,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1209.4858737666532,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 2000.7262473157143,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1444.4665143317293,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.415642956301308,
+          "torso_rmse_px": 18.213842222669488,
+          "chest_fold_deg": 15.363813877105713,
+          "twist_deg": -4.19002793024288,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.02797645516693592,
+          "local_rotation_change_deg": [
+            0.02797645516693592,
+            0.0,
+            0.02797645516693592
+          ],
+          "head_target_residual_mm": 1.7001648018375541,
+          "prior_audit_spine": 0.057412564754486084,
+          "prior_audit_body": 0.05715087056159973,
+          "prior_audit_spine_mc_standard_error": 0.00416500773280859,
+          "v7_loss": 0.009608262218534946
+        },
+        "strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1698.8303131247885,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1209.4858737666532,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 2000.7262473157143,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1444.4665143317293,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.415642956301308,
+          "torso_rmse_px": 18.213842222669488,
+          "chest_fold_deg": 15.363813877105713,
+          "twist_deg": -4.19002793024288,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.02797645516693592,
+          "local_rotation_change_deg": [
+            0.02797645516693592,
+            0.0,
+            0.02797645516693592
+          ],
+          "head_target_residual_mm": 1.7001648018375541,
+          "prior_audit_spine": 0.057412564754486084,
+          "prior_audit_body": 0.05715087056159973,
+          "prior_audit_spine_mc_standard_error": 0.00416500773280859,
+          "v7_loss": 0.009608262218534946
+        }
+      },
+      "asset": {
+        "file": "assets/v004_04.jpg",
+        "sha256": "e9433bf763b9a818b3177da5bb819890025ce742848327208805000bcb263ff5",
+        "size": [
+          1400,
+          1258
+        ]
+      }
+    },
+    {
+      "pair": "v004_05",
+      "modes": {
+        "baseline": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1052.2745344515724,
+                "n": 12
+              },
+              "torso": {
+                "sq": 714.2077264025284,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1257.003699571306,
+                "n": 12
+              },
+              "torso": {
+                "sq": 903.1715103468351,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.809175623752484,
+          "torso_rmse_px": 14.218734282406096,
+          "chest_fold_deg": 16.129158973693848,
+          "twist_deg": -4.397949297110735,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 1.1031369627267522,
+          "prior_audit_spine": 0.07124414294958115,
+          "prior_audit_body": 0.05729154497385025,
+          "prior_audit_spine_mc_standard_error": 0.0036211786791682243,
+          "v7_loss": 0.006054574158042669,
+          "archived_candidate": "baseline"
+        },
+        "control": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1052.9608735934871,
+                "n": 12
+              },
+              "torso": {
+                "sq": 714.5551089561969,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1256.442955398384,
+                "n": 12
+              },
+              "torso": {
+                "sq": 902.9738806398676,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.809442366481795,
+          "torso_rmse_px": 14.219392522168732,
+          "chest_fold_deg": 16.12874698638916,
+          "twist_deg": -4.396994326607477,
+          "chest_shift_mm": 0.0077401427552104,
+          "chest_change_deg": 0.02797645516693592,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.02797645516693592
+          ],
+          "head_target_residual_mm": 1.098454157915236,
+          "prior_audit_spine": 0.07124112546443939,
+          "prior_audit_body": 0.057293735444545746,
+          "prior_audit_spine_mc_standard_error": 0.0036209539975970984,
+          "v7_loss": 0.006054538302123547
+        },
+        "rerank_weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1052.9596424493225,
+                "n": 12
+              },
+              "torso": {
+                "sq": 714.5540030709415,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1256.4444145456132,
+                "n": 12
+              },
+              "torso": {
+                "sq": 902.9753863437555,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.809442850715614,
+          "torso_rmse_px": 14.21939427953375,
+          "chest_fold_deg": 16.126469612121582,
+          "twist_deg": -4.396995080728813,
+          "chest_shift_mm": 0.25162631273269653,
+          "chest_change_deg": 0.03956468030810356,
+          "local_rotation_change_deg": [
+            0.3449174463748932,
+            0.10467832535505295,
+            0.24708156287670135
+          ],
+          "head_target_residual_mm": 1.0984157660042373,
+          "prior_audit_spine": 0.0712360367178917,
+          "prior_audit_body": 0.057381898164749146,
+          "prior_audit_spine_mc_standard_error": 0.0036201479379087687,
+          "v7_loss": 0.006054495461285114,
+          "archived_candidate": "refit"
+        },
+        "rerank_strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1052.9596424493225,
+                "n": 12
+              },
+              "torso": {
+                "sq": 714.5540030709415,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1256.4444145456132,
+                "n": 12
+              },
+              "torso": {
+                "sq": 902.9753863437555,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.809442850715614,
+          "torso_rmse_px": 14.21939427953375,
+          "chest_fold_deg": 16.126469612121582,
+          "twist_deg": -4.396995080728813,
+          "chest_shift_mm": 0.25162631273269653,
+          "chest_change_deg": 0.03956468030810356,
+          "local_rotation_change_deg": [
+            0.3449174463748932,
+            0.10467832535505295,
+            0.24708156287670135
+          ],
+          "head_target_residual_mm": 1.0984157660042373,
+          "prior_audit_spine": 0.0712360367178917,
+          "prior_audit_body": 0.057381898164749146,
+          "prior_audit_spine_mc_standard_error": 0.0036201479379087687,
+          "v7_loss": 0.006054495461285114,
+          "archived_candidate": "refit"
+        },
+        "weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1052.2745344515724,
+                "n": 12
+              },
+              "torso": {
+                "sq": 714.2077264025284,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1257.003699571306,
+                "n": 12
+              },
+              "torso": {
+                "sq": 903.1715103468351,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.809175623752484,
+          "torso_rmse_px": 14.218734282406096,
+          "chest_fold_deg": 16.129158973693848,
+          "twist_deg": -4.397949297110735,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.02797645516693592,
+          "local_rotation_change_deg": [
+            0.02797645516693592,
+            0.02797645516693592,
+            0.03956468030810356
+          ],
+          "head_target_residual_mm": 1.1031369627267522,
+          "prior_audit_spine": 0.07124414294958115,
+          "prior_audit_body": 0.05729154497385025,
+          "prior_audit_spine_mc_standard_error": 0.0036211786791682243,
+          "v7_loss": 0.006054574158042669
+        },
+        "strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1052.2745344515724,
+                "n": 12
+              },
+              "torso": {
+                "sq": 714.2077264025284,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1257.003699571306,
+                "n": 12
+              },
+              "torso": {
+                "sq": 903.1715103468351,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.809175623752484,
+          "torso_rmse_px": 14.218734282406096,
+          "chest_fold_deg": 16.129158973693848,
+          "twist_deg": -4.397949297110735,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.02797645516693592,
+          "local_rotation_change_deg": [
+            0.02797645516693592,
+            0.02797645516693592,
+            0.03956468030810356
+          ],
+          "head_target_residual_mm": 1.1031369627267522,
+          "prior_audit_spine": 0.07124414294958115,
+          "prior_audit_body": 0.05729154497385025,
+          "prior_audit_spine_mc_standard_error": 0.0036211786791682243,
+          "v7_loss": 0.006054574158042669
+        }
+      },
+      "asset": {
+        "file": "assets/v004_05.jpg",
+        "sha256": "2549bc77b93a010d2fd73fe246d3c6e06d8e312405c351efd52367144b86384e",
+        "size": [
+          1400,
+          1258
+        ]
+      }
+    },
+    {
+      "pair": "v004_06",
+      "modes": {
+        "baseline": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1772.7087633169858,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1444.5906320111005,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1772.7668150498873,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1457.901240472511,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.154346921929607,
+          "torso_rmse_px": 19.047610980394666,
+          "chest_fold_deg": 16.416780471801758,
+          "twist_deg": -5.074871762592258,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 1.92781811508973,
+          "prior_audit_spine": 0.07663457095623016,
+          "prior_audit_body": 0.056399647146463394,
+          "prior_audit_spine_mc_standard_error": 0.0037640254013240337,
+          "v7_loss": 0.009638821706175804,
+          "archived_candidate": "baseline"
+        },
+        "control": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1773.7274205220824,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1445.583356395216,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1772.547271012929,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1457.738494048135,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.155716576188567,
+          "torso_rmse_px": 19.050334152067226,
+          "chest_fold_deg": 16.418370246887207,
+          "twist_deg": -5.0756911667399,
+          "chest_shift_mm": 0.13763320446014404,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.14265252649784088,
+            0.06852804124355316,
+            0.11869406700134277
+          ],
+          "head_target_residual_mm": 1.9154032370127956,
+          "prior_audit_spine": 0.07662440836429596,
+          "prior_audit_body": 0.05644681677222252,
+          "prior_audit_spine_mc_standard_error": 0.0037628402933478355,
+          "v7_loss": 0.009638711810112
+        },
+        "rerank_weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1774.3372678341748,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1446.141277964387,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1773.0961232656384,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1458.4197828166402,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.157702275889095,
+          "torso_rmse_px": 19.05439929773774,
+          "chest_fold_deg": 16.419568061828613,
+          "twist_deg": -5.07583568199897,
+          "chest_shift_mm": 0.438355028629303,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.39762094616889954,
+            0.13417039811611176,
+            0.40348300337791443
+          ],
+          "head_target_residual_mm": 1.9008535125881691,
+          "prior_audit_spine": 0.07659958302974701,
+          "prior_audit_body": 0.0565597340464592,
+          "prior_audit_spine_mc_standard_error": 0.003759600454941392,
+          "v7_loss": 0.009638668037950993,
+          "archived_candidate": "refit"
+        },
+        "rerank_strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1774.3372678341748,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1446.141277964387,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1773.0961232656384,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1458.4197828166402,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.157702275889095,
+          "torso_rmse_px": 19.05439929773774,
+          "chest_fold_deg": 16.419568061828613,
+          "twist_deg": -5.07583568199897,
+          "chest_shift_mm": 0.438355028629303,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.39762094616889954,
+            0.13417039811611176,
+            0.40348300337791443
+          ],
+          "head_target_residual_mm": 1.9008535125881691,
+          "prior_audit_spine": 0.07659958302974701,
+          "prior_audit_body": 0.0565597340464592,
+          "prior_audit_spine_mc_standard_error": 0.003759600454941392,
+          "v7_loss": 0.009638668037950993,
+          "archived_candidate": "refit"
+        },
+        "weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1772.7087633169858,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1444.5906320111005,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1772.7668150498873,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1457.901240472511,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.154346921929607,
+          "torso_rmse_px": 19.047610980394666,
+          "chest_fold_deg": 16.416780471801758,
+          "twist_deg": -5.074871762592258,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.02797645516693592,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 1.92781811508973,
+          "prior_audit_spine": 0.07663457095623016,
+          "prior_audit_body": 0.056399647146463394,
+          "prior_audit_spine_mc_standard_error": 0.0037640254013240337,
+          "v7_loss": 0.009638821706175804
+        },
+        "strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1772.7087633169858,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1444.5906320111005,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1772.7668150498873,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1457.901240472511,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.154346921929607,
+          "torso_rmse_px": 19.047610980394666,
+          "chest_fold_deg": 16.416780471801758,
+          "twist_deg": -5.074871762592258,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.02797645516693592,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 1.92781811508973,
+          "prior_audit_spine": 0.07663457095623016,
+          "prior_audit_body": 0.056399647146463394,
+          "prior_audit_spine_mc_standard_error": 0.0037640254013240337,
+          "v7_loss": 0.009638821706175804
+        }
+      },
+      "asset": {
+        "file": "assets/v004_06.jpg",
+        "sha256": "b540962b0cfcaaf16e67ba5a1102c4b90d5481d0dede921e4020d473df725244",
+        "size": [
+          1400,
+          1258
+        ]
+      }
+    },
+    {
+      "pair": "v004_07",
+      "modes": {
+        "baseline": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 2049.500924181788,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1462.482964799257,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1939.9567156818334,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1303.6745038354247,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.892920602446297,
+          "torso_rmse_px": 18.594883263396284,
+          "chest_fold_deg": 16.28380584716797,
+          "twist_deg": -5.929057904677592,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 1.5980348960690036,
+          "prior_audit_spine": 0.08022446930408478,
+          "prior_audit_body": 0.058168958872556686,
+          "prior_audit_spine_mc_standard_error": 0.003887941362336278,
+          "v7_loss": 0.010890393517911434,
+          "archived_candidate": "baseline"
+        },
+        "control": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 2050.427440020739,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1463.0383580783307,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1939.5485002076196,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1303.7655303196657,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.893758083255438,
+          "torso_rmse_px": 18.597055843593886,
+          "chest_fold_deg": 16.283578872680664,
+          "twist_deg": -5.9301137971365385,
+          "chest_shift_mm": 0.06494531035423279,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.05595291033387184,
+            0.11190583556890488,
+            0.09691329300403595
+          ],
+          "head_target_residual_mm": 1.590739069635275,
+          "prior_audit_spine": 0.0803338885307312,
+          "prior_audit_body": 0.05819903314113617,
+          "prior_audit_spine_mc_standard_error": 0.0038878528866916895,
+          "v7_loss": 0.010890360921621323
+        },
+        "rerank_weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 2049.500924181788,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1462.482964799257,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1939.9567156818334,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1303.6745038354247,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.892920602446297,
+          "torso_rmse_px": 18.594883263396284,
+          "chest_fold_deg": 16.28380584716797,
+          "twist_deg": -5.929057904677592,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.02797645516693592,
+            0.0
+          ],
+          "head_target_residual_mm": 1.5980348960690036,
+          "prior_audit_spine": 0.08022446930408478,
+          "prior_audit_body": 0.058168958872556686,
+          "prior_audit_spine_mc_standard_error": 0.003887941362336278,
+          "v7_loss": 0.010890393517911434,
+          "archived_candidate": "baseline"
+        },
+        "rerank_strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 2049.500924181788,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1462.482964799257,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1939.9567156818334,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1303.6745038354247,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.892920602446297,
+          "torso_rmse_px": 18.594883263396284,
+          "chest_fold_deg": 16.28380584716797,
+          "twist_deg": -5.929057904677592,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.02797645516693592,
+            0.0
+          ],
+          "head_target_residual_mm": 1.5980348960690036,
+          "prior_audit_spine": 0.08022446930408478,
+          "prior_audit_body": 0.058168958872556686,
+          "prior_audit_spine_mc_standard_error": 0.003887941362336278,
+          "v7_loss": 0.010890393517911434,
+          "archived_candidate": "baseline"
+        },
+        "weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 2049.500924181788,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1462.482964799257,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1939.9567156818334,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1303.6745038354247,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.892920602446297,
+          "torso_rmse_px": 18.594883263396284,
+          "chest_fold_deg": 16.28380584716797,
+          "twist_deg": -5.929057904677592,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.02797645516693592,
+            0.0
+          ],
+          "head_target_residual_mm": 1.5980348960690036,
+          "prior_audit_spine": 0.08022446930408478,
+          "prior_audit_body": 0.058168958872556686,
+          "prior_audit_spine_mc_standard_error": 0.003887941362336278,
+          "v7_loss": 0.010890393517911434
+        },
+        "strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 2049.500924181788,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1462.482964799257,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1939.9567156818334,
+                "n": 12
+              },
+              "torso": {
+                "sq": 1303.6745038354247,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 12.892920602446297,
+          "torso_rmse_px": 18.594883263396284,
+          "chest_fold_deg": 16.28380584716797,
+          "twist_deg": -5.929057904677592,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.02797645516693592,
+            0.0
+          ],
+          "head_target_residual_mm": 1.5980348960690036,
+          "prior_audit_spine": 0.08022446930408478,
+          "prior_audit_body": 0.058168958872556686,
+          "prior_audit_spine_mc_standard_error": 0.003887941362336278,
+          "v7_loss": 0.010890393517911434
+        }
+      },
+      "asset": {
+        "file": "assets/v004_07.jpg",
+        "sha256": "a0343ab5e6e6be2a7afa4e6e4797be12b5f5030793dc7ab3c6d809972e181d6e",
+        "size": [
+          1400,
+          1258
+        ]
+      }
+    },
+    {
+      "pair": "v004_08",
+      "modes": {
+        "baseline": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 736.1362868170365,
+                "n": 12
+              },
+              "torso": {
+                "sq": 524.7278430151209,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 595.7242924472415,
+                "n": 12
+              },
+              "torso": {
+                "sq": 456.75247501470403,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 7.449442314876882,
+          "torso_rmse_px": 11.076327900244202,
+          "chest_fold_deg": 16.989516258239746,
+          "twist_deg": -1.8099417398450728,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 0.335745567410988,
+          "prior_audit_spine": 0.08049920201301575,
+          "prior_audit_body": 0.06149952858686447,
+          "prior_audit_spine_mc_standard_error": 0.004065754823386669,
+          "v7_loss": 0.003708872478455305,
+          "archived_candidate": "baseline"
+        },
+        "control": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 735.9030170895879,
+                "n": 12
+              },
+              "torso": {
+                "sq": 524.4667824572813,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 596.0732258805896,
+                "n": 12
+              },
+              "torso": {
+                "sq": 457.1415633218127,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 7.4497657764360214,
+          "torso_rmse_px": 11.077050294297067,
+          "chest_fold_deg": 16.989996910095215,
+          "twist_deg": -1.8106875467742116,
+          "chest_shift_mm": 0.02591550536453724,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.03956468030810356,
+            0.02797645516693592,
+            0.0
+          ],
+          "head_target_residual_mm": 0.3261241349156324,
+          "prior_audit_spine": 0.08048143982887268,
+          "prior_audit_body": 0.061500534415245056,
+          "prior_audit_spine_mc_standard_error": 0.00406480161473155,
+          "v7_loss": 0.0037088124081492424
+        },
+        "rerank_weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 735.9027915985312,
+                "n": 12
+              },
+              "torso": {
+                "sq": 524.4671789099173,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 596.0725233809954,
+                "n": 12
+              },
+              "torso": {
+                "sq": 457.14143826786494,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 7.449763181301824,
+          "torso_rmse_px": 11.077051825608779,
+          "chest_fold_deg": 16.986034393310547,
+          "twist_deg": -1.8106783034855136,
+          "chest_shift_mm": 0.3765552043914795,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.6926686763763428,
+            0.3286494016647339,
+            0.3763853907585144
+          ],
+          "head_target_residual_mm": 0.32615848535816666,
+          "prior_audit_spine": 0.08038074523210526,
+          "prior_audit_body": 0.06157558411359787,
+          "prior_audit_spine_mc_standard_error": 0.004063339903950691,
+          "v7_loss": 0.0037087216041982174,
+          "archived_candidate": "refit"
+        },
+        "rerank_strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 735.9027915985312,
+                "n": 12
+              },
+              "torso": {
+                "sq": 524.4671789099173,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 596.0725233809954,
+                "n": 12
+              },
+              "torso": {
+                "sq": 457.14143826786494,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 7.449763181301824,
+          "torso_rmse_px": 11.077051825608779,
+          "chest_fold_deg": 16.986034393310547,
+          "twist_deg": -1.8106783034855136,
+          "chest_shift_mm": 0.3765552043914795,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.6926686763763428,
+            0.3286494016647339,
+            0.3763853907585144
+          ],
+          "head_target_residual_mm": 0.32615848535816666,
+          "prior_audit_spine": 0.08038074523210526,
+          "prior_audit_body": 0.06157558411359787,
+          "prior_audit_spine_mc_standard_error": 0.004063339903950691,
+          "v7_loss": 0.0037087216041982174,
+          "archived_candidate": "refit"
+        },
+        "weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 768.5924784057586,
+                "n": 12
+              },
+              "torso": {
+                "sq": 529.1391222675874,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 583.6142144104425,
+                "n": 12
+              },
+              "torso": {
+                "sq": 451.4568285411626,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 7.506127199429036,
+          "torso_rmse_px": 11.071336588284801,
+          "chest_fold_deg": 16.751599311828613,
+          "twist_deg": -1.8928009015179141,
+          "chest_shift_mm": 14.528207778930664,
+          "chest_change_deg": 0.09691329300403595,
+          "local_rotation_change_deg": [
+            10.451652526855469,
+            10.656155586242676,
+            13.753961563110352
+          ],
+          "head_target_residual_mm": 1.768154524464451,
+          "prior_audit_spine": 0.06681915372610092,
+          "prior_audit_body": 0.06302882730960846,
+          "prior_audit_spine_mc_standard_error": 0.004008859395980835,
+          "v7_loss": 0.003878273069858551
+        },
+        "strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 736.1362868170365,
+                "n": 12
+              },
+              "torso": {
+                "sq": 524.7278430151209,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 595.7242924472415,
+                "n": 12
+              },
+              "torso": {
+                "sq": 456.75247501470403,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 7.449442314876882,
+          "torso_rmse_px": 11.076327900244202,
+          "chest_fold_deg": 16.989516258239746,
+          "twist_deg": -1.8099417398450728,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 0.335745567410988,
+          "prior_audit_spine": 0.08049920201301575,
+          "prior_audit_body": 0.06149952858686447,
+          "prior_audit_spine_mc_standard_error": 0.004065754823386669,
+          "v7_loss": 0.003708872478455305
+        }
+      },
+      "asset": {
+        "file": "assets/v004_08.jpg",
+        "sha256": "b907464c0403f8dc1117abe3ff1bcbfafd18db36a72c753ea862223ed97c10c2",
+        "size": [
+          1400,
+          1258
+        ]
+      }
+    },
+    {
+      "pair": "v004_09",
+      "modes": {
+        "baseline": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1022.6573741786666,
+                "n": 12
+              },
+              "torso": {
+                "sq": 744.5469502836196,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1117.921983471632,
+                "n": 12
+              },
+              "torso": {
+                "sq": 546.8444868040974,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.444088445623667,
+          "torso_rmse_px": 12.705271726175896,
+          "chest_fold_deg": 16.045384407043457,
+          "twist_deg": -3.456855246342053,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 0.612310929851131,
+          "prior_audit_spine": 0.10062768310308456,
+          "prior_audit_body": 0.07344848662614822,
+          "prior_audit_spine_mc_standard_error": 0.005014747381210327,
+          "v7_loss": 0.005654636770486832,
+          "archived_candidate": "baseline"
+        },
+        "control": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1022.6616760596561,
+                "n": 12
+              },
+              "torso": {
+                "sq": 744.5775859615212,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1118.0112175908873,
+                "n": 12
+              },
+              "torso": {
+                "sq": 546.8757799782034,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.444294780559636,
+          "torso_rmse_px": 12.705576364040537,
+          "chest_fold_deg": 16.045238494873047,
+          "twist_deg": -3.456333106468763,
+          "chest_shift_mm": 0.014263513498008251,
+          "chest_change_deg": 0.02797645516693592,
+          "local_rotation_change_deg": [
+            0.02797645516693592,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 0.6097586176472061,
+          "prior_audit_spine": 0.10062876343727112,
+          "prior_audit_body": 0.07344925403594971,
+          "prior_audit_spine_mc_standard_error": 0.005014556925743818,
+          "v7_loss": 0.005654622334986925
+        },
+        "rerank_weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1022.6630027676825,
+                "n": 12
+              },
+              "torso": {
+                "sq": 744.5778335740471,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1118.0083558900178,
+                "n": 12
+              },
+              "torso": {
+                "sq": 546.8757170311331,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.444291394491746,
+          "torso_rmse_px": 12.705577272428338,
+          "chest_fold_deg": 16.04155397415161,
+          "twist_deg": -3.456315757358636,
+          "chest_shift_mm": 0.08542589098215103,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.19782350957393646,
+            0.20935674011707306,
+            0.06852804124355316
+          ],
+          "head_target_residual_mm": 0.6097413130094074,
+          "prior_audit_spine": 0.10053498297929764,
+          "prior_audit_body": 0.07344109565019608,
+          "prior_audit_spine_mc_standard_error": 0.005013676825910807,
+          "v7_loss": 0.0056546032428741455,
+          "archived_candidate": "refit"
+        },
+        "rerank_strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 1022.6630027676825,
+                "n": 12
+              },
+              "torso": {
+                "sq": 744.5778335740471,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1118.0083558900178,
+                "n": 12
+              },
+              "torso": {
+                "sq": 546.8757170311331,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.444291394491746,
+          "torso_rmse_px": 12.705577272428338,
+          "chest_fold_deg": 16.04155397415161,
+          "twist_deg": -3.456315757358636,
+          "chest_shift_mm": 0.08542589098215103,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.19782350957393646,
+            0.20935674011707306,
+            0.06852804124355316
+          ],
+          "head_target_residual_mm": 0.6097413130094074,
+          "prior_audit_spine": 0.10053498297929764,
+          "prior_audit_body": 0.07344109565019608,
+          "prior_audit_spine_mc_standard_error": 0.005013676825910807,
+          "v7_loss": 0.0056546032428741455,
+          "archived_candidate": "refit"
+        },
+        "weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 967.776840843094,
+                "n": 12
+              },
+              "torso": {
+                "sq": 707.084703256569,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1182.4672356716276,
+                "n": 12
+              },
+              "torso": {
+                "sq": 562.3662413410763,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.465384471225319,
+          "torso_rmse_px": 12.59687929904489,
+          "chest_fold_deg": 15.842613697052002,
+          "twist_deg": -3.5722010621689955,
+          "chest_shift_mm": 14.392191886901855,
+          "chest_change_deg": 0.1219465583562851,
+          "local_rotation_change_deg": [
+            4.450166702270508,
+            23.070858001708984,
+            19.6290283203125
+          ],
+          "head_target_residual_mm": 2.0497426772728344,
+          "prior_audit_spine": 0.06030983850359917,
+          "prior_audit_body": 0.0633249282836914,
+          "prior_audit_spine_mc_standard_error": 0.005039931274950504,
+          "v7_loss": 0.005811294075101614
+        },
+        "strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 920.1903293020063,
+                "n": 12
+              },
+              "torso": {
+                "sq": 681.594799071441,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1394.566506337854,
+                "n": 12
+              },
+              "torso": {
+                "sq": 621.8224756043888,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.820804523306336,
+          "torso_rmse_px": 12.76429235541394,
+          "chest_fold_deg": 15.664519786834717,
+          "twist_deg": -3.910455653873284,
+          "chest_shift_mm": 10.058243751525879,
+          "chest_change_deg": 0.4869846999645233,
+          "local_rotation_change_deg": [
+            2.6543169021606445,
+            14.637045860290527,
+            13.181196212768555
+          ],
+          "head_target_residual_mm": 4.413361001024547,
+          "prior_audit_spine": 0.06872862577438354,
+          "prior_audit_body": 0.06726238131523132,
+          "prior_audit_spine_mc_standard_error": 0.005010500550270081,
+          "v7_loss": 0.006893819198012352
+        }
+      },
+      "asset": {
+        "file": "assets/v004_09.jpg",
+        "sha256": "09c55baa1a24bfb03a7836c02b562818a59fdea83d27cb3bc29841fb4607e3fb",
+        "size": [
+          1400,
+          1258
+        ]
+      }
+    },
+    {
+      "pair": "v004_10",
+      "modes": {
+        "baseline": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 959.5064584229143,
+                "n": 12
+              },
+              "torso": {
+                "sq": 486.5781199291393,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1124.848023048145,
+                "n": 12
+              },
+              "torso": {
+                "sq": 611.5095639930748,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.319232983171279,
+          "torso_rmse_px": 11.71584228684719,
+          "chest_fold_deg": 15.423974990844727,
+          "twist_deg": -0.39007479613529067,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 0.780153871411457,
+          "prior_audit_spine": 0.06663915514945984,
+          "prior_audit_body": 0.05536143109202385,
+          "prior_audit_spine_mc_standard_error": 0.004425010643899441,
+          "v7_loss": 0.0053582810796797276,
+          "archived_candidate": "baseline"
+        },
+        "control": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 959.5334251297585,
+                "n": 12
+              },
+              "torso": {
+                "sq": 486.70265399573157,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1125.2749343220369,
+                "n": 12
+              },
+              "torso": {
+                "sq": 611.8997567737315,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.320247581323049,
+          "torso_rmse_px": 11.718587856315404,
+          "chest_fold_deg": 15.421538352966309,
+          "twist_deg": -0.39105069123857733,
+          "chest_shift_mm": 0.033100999891757965,
+          "chest_change_deg": 0.03956468030810356,
+          "local_rotation_change_deg": [
+            0.0,
+            0.02797645516693592,
+            0.0
+          ],
+          "head_target_residual_mm": 0.7643696386021424,
+          "prior_audit_spine": 0.06663890182971954,
+          "prior_audit_body": 0.05536249652504921,
+          "prior_audit_spine_mc_standard_error": 0.004425014369189739,
+          "v7_loss": 0.00535825127735734
+        },
+        "rerank_weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 959.5332775987675,
+                "n": 12
+              },
+              "torso": {
+                "sq": 486.70325475030705,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1125.2807752165313,
+                "n": 12
+              },
+              "torso": {
+                "sq": 611.9048868249557,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.320260307557803,
+          "torso_rmse_px": 11.718618420996046,
+          "chest_fold_deg": 15.415998935699463,
+          "twist_deg": -0.39107083035152623,
+          "chest_shift_mm": 0.16358761489391327,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.09691329300403595,
+            0.08392937481403351,
+            0.15323340892791748
+          ],
+          "head_target_residual_mm": 0.7642504938397376,
+          "prior_audit_spine": 0.06650485843420029,
+          "prior_audit_body": 0.05535907298326492,
+          "prior_audit_spine_mc_standard_error": 0.004424252547323704,
+          "v7_loss": 0.005358236841857433,
+          "archived_candidate": "refit"
+        },
+        "rerank_strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 959.5332775987675,
+                "n": 12
+              },
+              "torso": {
+                "sq": 486.70325475030705,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1125.2807752165313,
+                "n": 12
+              },
+              "torso": {
+                "sq": 611.9048868249557,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.320260307557803,
+          "torso_rmse_px": 11.718618420996046,
+          "chest_fold_deg": 15.415998935699463,
+          "twist_deg": -0.39107083035152623,
+          "chest_shift_mm": 0.16358761489391327,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.09691329300403595,
+            0.08392937481403351,
+            0.15323340892791748
+          ],
+          "head_target_residual_mm": 0.7642504938397376,
+          "prior_audit_spine": 0.06650485843420029,
+          "prior_audit_body": 0.05535907298326492,
+          "prior_audit_spine_mc_standard_error": 0.004424252547323704,
+          "v7_loss": 0.005358236841857433,
+          "archived_candidate": "refit"
+        },
+        "weak": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 959.5064584229143,
+                "n": 12
+              },
+              "torso": {
+                "sq": 486.5781199291393,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1124.848023048145,
+                "n": 12
+              },
+              "torso": {
+                "sq": 611.5095639930748,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.319232983171279,
+          "torso_rmse_px": 11.71584228684719,
+          "chest_fold_deg": 15.423974990844727,
+          "twist_deg": -0.39007479613529067,
+          "chest_shift_mm": 0.0,
+          "chest_change_deg": 0.0,
+          "local_rotation_change_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head_target_residual_mm": 0.780153871411457,
+          "prior_audit_spine": 0.06663915514945984,
+          "prior_audit_body": 0.05536143109202385,
+          "prior_audit_spine_mc_standard_error": 0.004425010643899441,
+          "v7_loss": 0.0053582810796797276
+        },
+        "strong": {
+          "reprojection": {
+            "left": {
+              "body": {
+                "sq": 928.4242918881324,
+                "n": 12
+              },
+              "torso": {
+                "sq": 466.79080653321904,
+                "n": 4
+              }
+            },
+            "right": {
+              "body": {
+                "sq": 1166.4169189389572,
+                "n": 12
+              },
+              "torso": {
+                "sq": 620.7942195959928,
+                "n": 4
+              }
+            }
+          },
+          "body_rmse_px": 9.342646865376468,
+          "torso_rmse_px": 11.659679595347013,
+          "chest_fold_deg": 15.369759559631348,
+          "twist_deg": -0.7026616025936597,
+          "chest_shift_mm": 1.4909723997116089,
+          "chest_change_deg": 0.3856295645236969,
+          "local_rotation_change_deg": [
+            0.6452838182449341,
+            1.8294897079467773,
+            2.196241617202759
+          ],
+          "head_target_residual_mm": 1.5672179032279683,
+          "prior_audit_spine": 0.06126132607460022,
+          "prior_audit_body": 0.05486713722348213,
+          "prior_audit_spine_mc_standard_error": 0.004403714090585709,
+          "v7_loss": 0.0055168503895401955
+        }
+      },
+      "asset": {
+        "file": "assets/v004_10.jpg",
+        "sha256": "7138c5af1a90d952f16ccb5ef42528c5b8255ea6cefed067358736626768fbf4",
+        "size": [
+          1400,
+          1258
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "chest_fold_deg": 16.008665752410888,
+      "chest_shift_mm": 0.0,
+      "chest_change_deg": 0.0,
+      "head_target_residual_mm": 1.2572134642799442,
+      "prior_audit_spine": 0.07447802275419235,
+      "prior_audit_body": 0.05954578444361687,
+      "v7_loss": 0.007532983785495162,
+      "body_rmse_px": 10.902544608641143,
+      "torso_rmse_px": 15.85171643488991,
+      "folds_better_than_baseline": 0,
+      "folds_worse_than_baseline": 0
+    },
+    "control": {
+      "chest_fold_deg": 16.00775752067566,
+      "chest_shift_mm": 0.04673236757516861,
+      "chest_change_deg": 0.00955175906419754,
+      "head_target_residual_mm": 1.2477024342986924,
+      "prior_audit_spine": 0.07448458150029183,
+      "prior_audit_body": 0.059557588025927546,
+      "v7_loss": 0.007532941829413176,
+      "body_rmse_px": 10.903418681147352,
+      "torso_rmse_px": 15.853741410819477,
+      "folds_better_than_baseline": 0,
+      "folds_worse_than_baseline": 0
+    },
+    "rerank_weak": {
+      "chest_fold_deg": 16.00237693786621,
+      "chest_shift_mm": 0.2181810073554516,
+      "chest_change_deg": 0.006754113547503948,
+      "head_target_residual_mm": 1.2483296520804261,
+      "prior_audit_spine": 0.07442307844758034,
+      "prior_audit_body": 0.05959994606673717,
+      "v7_loss": 0.007532915566116571,
+      "body_rmse_px": 10.903517451276304,
+      "torso_rmse_px": 15.853826069921414,
+      "folds_better_than_baseline": 2,
+      "folds_worse_than_baseline": 0
+    },
+    "rerank_strong": {
+      "chest_fold_deg": 16.00237693786621,
+      "chest_shift_mm": 0.2181810073554516,
+      "chest_change_deg": 0.006754113547503948,
+      "head_target_residual_mm": 1.2483296520804261,
+      "prior_audit_spine": 0.07442307844758034,
+      "prior_audit_body": 0.05959994606673717,
+      "v7_loss": 0.007532915566116571,
+      "body_rmse_px": 10.903517451276304,
+      "torso_rmse_px": 15.853826069921414,
+      "folds_better_than_baseline": 2,
+      "folds_worse_than_baseline": 0
+    },
+    "weak": {
+      "chest_fold_deg": 15.96459698677063,
+      "chest_shift_mm": 2.892039966583252,
+      "chest_change_deg": 0.030278921686112882,
+      "head_target_residual_mm": 1.544197534727461,
+      "prior_audit_spine": 0.06907823346555234,
+      "prior_audit_body": 0.058686358481645585,
+      "v7_loss": 0.007565589575096965,
+      "body_rmse_px": 10.908277777838176,
+      "torso_rmse_px": 15.842714514431217,
+      "folds_better_than_baseline": 2,
+      "folds_worse_than_baseline": 0
+    },
+    "strong": {
+      "chest_fold_deg": 15.965157747268677,
+      "chest_shift_mm": 1.1549216151237487,
+      "chest_change_deg": 0.0956543629989028,
+      "head_target_residual_mm": 1.7160248745789368,
+      "prior_audit_spine": 0.07075033411383629,
+      "prior_audit_body": 0.058877744525671,
+      "v7_loss": 0.007672758959233761,
+      "body_rmse_px": 10.93777459726993,
+      "torso_rmse_px": 15.852316981425707,
+      "folds_better_than_baseline": 2,
+      "folds_worse_than_baseline": 0
+    }
+  },
+  "fit_sha256": "10b09d83c453cd5b318ffcfb8bcc8df5fc6f68cde14f08607fbd5b3b31766877",
+  "rerank_sha256": "fb769d384f40b0b516b9a6b6e31ab19c9343c8326409fe18b206a937a728e721",
+  "chest_edges": 216,
+  "fit_parts_frozen": true,
+  "exit_status": 0
+}

@@ -1,0 +1,39 @@
+{
+  "execution_head": "8624a37ccf27887d5e2abcde7603afc3c4a516e4",
+  "worktree_dirty": true,
+  "stages": [
+    {
+      "command": "bash runs/2026-11-30_video004_dposerx_spine/run.sh fit --smoke",
+      "device": "one GPU",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-30_video004_dposerx_spine/run.sh fit",
+      "device": "one GPU",
+      "exit_status": 0
+    },
+    {
+      "command": "CUDA_VISIBLE_DEVICES='' bash runs/2026-11-30_video004_dposerx_spine/run.sh score",
+      "device": "cpu",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-11-30_video004_dposerx_spine/run.sh fit --matched-noise",
+      "device": "one GPU",
+      "exit_status": 0
+    },
+    {
+      "command": "CUDA_VISIBLE_DEVICES='' bash runs/2026-11-30_video004_dposerx_spine/run.sh score --matched-noise",
+      "device": "cpu",
+      "exit_status": 0
+    }
+  ],
+  "galleries_hash_verified": 20,
+  "checkpoint_reconstruction_verified": true,
+  "warnings": [
+    "MMCV release warning from <BODY_ENV>.",
+    "SMPL backend reports 10 shape coefficients."
+  ],
+  "redaction": "No machine paths or raw model logs. Exact command, status, hashes and numerical checks retained.",
+  "exit_status": 0
+}

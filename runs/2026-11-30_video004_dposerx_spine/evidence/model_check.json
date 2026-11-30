@@ -1,0 +1,38 @@
+{
+  "check": {
+    "official_loss": 7.337609767913818,
+    "reconstructed_loss": 7.337609767913818,
+    "first_spine_gradient_norm": 10.60979175567627,
+    "detached_gradient_max_abs_difference": 1.2874603271484375e-05
+  },
+  "inputs": {
+    "source": {
+      "baseline": "a3ed3096cfb36568047a2cfaa1072655258ccc01e6f001cda96d6a4b61e00c67",
+      "prepared": "d26fea5277088b8ebdd217cc3f1af9358ae46eb7b378222de1924c1d656f1401",
+      "protocol": "de02f6e6dbd43246df944c98ebf150f726708d2dd4dc7558940c5804444efc22",
+      "cameras": [
+        "ed03f360490830791a5a17abf4c443d807b26b79111e45ed5b40791e001d7930",
+        "106498ed7cb27fcfd9842c7e7f12967ecae2bb8359a06aa991122ce9bf79f87d"
+      ],
+      "baseline_selection": "3b9e9508a994e62f14e02a635c10cea914eb87159c36779e665a019b1547c6b3"
+    },
+    "candidate_receipt_sha256": "284acc1ef16298ec097d2c8f676886ee1ff0bb6d65af8fcf4e2a2686282a2ff2",
+    "candidates_sha256": "6399601381cd6e8dcd1af8a8ac5e9ee71612c30238df3986ca9d63cabd3cfc63",
+    "dposer_assets_sha256": {
+      "pretrained_models/wholebody/mixed/last.ckpt": "dcb7e91dbc93e4cc79f27bd2f28cb53bb7a18417f7fc706249c3d59a714eab22",
+      "pretrained_models/body/BaseMLP/last.ckpt": "1be3a99b031b0145ce96fea3eff5b401a56b41089f01738216e498dbad595b81",
+      "pretrained_models/hand/BaseMLP/last.ckpt": "4c6b5f6aa3edde1d44329302283082731a6faa9fceb586e69bb701bdb05a2c94",
+      "pretrained_models/face/BaseMLP/last.ckpt": "d5f78a8e14b7fb897886f55e925e67a99fc9ca8feedddc8949ccdf764aca2975",
+      "configs/wholebody/subvp/mixed.py": "e376c4096a4d796f270ae5dfdf2fcb54ee41490912914e7ad1d5530083e099e9",
+      "run/tester/wholebody/smplify.py": "94f39ca6136090d1d093518424d0ca20744efc6bdb90a9458a9b12e08137a2f0",
+      "lib/algorithms/advanced/model_wholebody.py": "ed6264ea66695dab68dddaaf1d9dc666c6c222cd3034c68afdf7b1c3687e57dc",
+      "lib/algorithms/advanced/sde_lib.py": "05dfa967d3b3a1df591644a51b14f9c389f671299d859df772b6ad5a12b6330a",
+      "lib/dataset/utils.py": "8f4e6ad33653e24a4509d503fd6de9e802f784a0831a3a47e2b052c51dde251f",
+      "data/body_data/body_normalizer/axis_normalize2.pt": "1d42f3594c9ccd7eea6e96d4be5456278314ffebcea2a4d018c7c23dadb7451c",
+      "data/hand_data/hand_normalizer/axis_normalize2.pt": "3bf35e02b525b1a69704e85dbd9de231a800abcb597f9615419fa9281eb5b0ad",
+      "data/face_data/jaw_normalizer/axis_normalize2.pt": "5aaa90082b9d6a2c4590dc844d12508748c01228ea171c57bd5bde4688b40523",
+      "data/face_data/expression_normalizer/axis_normalize2.pt": "49e85cd02dc376dadd46ec82b152f3538ad8deb79eae7466a6835c64982a07a1"
+    }
+  },
+  "exit_status": 0
+}
