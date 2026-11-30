@@ -1,0 +1,74 @@
+{
+  "frames": [
+    "v004_01",
+    "v004_02",
+    "v004_03",
+    "v004_04",
+    "v004_05",
+    "v004_06",
+    "v004_07",
+    "v004_08",
+    "v004_09",
+    "v004_10"
+  ],
+  "summary": {
+    "before": {
+      "counts": {
+        "shoulder": 762,
+        "other_arm": 57,
+        "hand_internal": 257,
+        "hand_external": 109,
+        "legs": 361,
+        "feet": 224,
+        "eye_mesh": 2928,
+        "head_other": 40,
+        "other": 82
+      },
+      "total": 4820,
+      "rmse_px": 10.90254351009114
+    },
+    "after_shoulder": {
+      "counts": {
+        "shoulder": 241,
+        "other_arm": 0,
+        "hand_internal": 212,
+        "hand_external": 40,
+        "legs": 231,
+        "feet": 239,
+        "eye_mesh": 2918,
+        "head_other": 720,
+        "other": 20
+      },
+      "total": 4621,
+      "rmse_px": 11.212496912280761
+    },
+    "final": {
+      "counts": {
+        "shoulder": 241,
+        "other_arm": 0,
+        "hand_internal": 12,
+        "hand_external": 0,
+        "legs": 39,
+        "feet": 229,
+        "eye_mesh": 2926,
+        "head_other": 765,
+        "other": 20
+      },
+      "total": 4232,
+      "rmse_px": 11.278114215739373
+    }
+  },
+  "archive": {
+    "name": "video004_10_wholebody_collision_OBJ.zip",
+    "sha256": "29cad45d04e7890aa639bb37bc8508e58120069e11e8e206689eae776ea9e8fa"
+  },
+  "projection_slack_px": {
+    "rmse_px": 1.15,
+    "wrist_rmse_px": 2.3,
+    "leg_rmse_px": 1.65
+  },
+  "max_finger_change_deg": 27.0,
+  "max_foot_change_deg": 17.0,
+  "max_hip_knee_change_deg": 21.0,
+  "exit_status": 0
+}
