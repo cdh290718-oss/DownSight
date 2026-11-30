@@ -1,0 +1,999 @@
+{
+  "cases": {
+    "v004_07": {
+      "obj": {
+        "name": "v004_07_standard_smplx_cam3_m.obj",
+        "sha256": "4885b6edee16477dff2f5f39c66214e660154e5b7ee56368ab9fdaafe52d5654"
+      },
+      "pose_sha256": "40563da0e1539ff70587937fd2434cb9593448c61f47cad6811e159da30d5842",
+      "input_obj_sha256": "a3a5702c3b540f4be77652e29c48f93a2fb382f396359a76a5733bbd073616b8",
+      "metric_reference_sha256": "7da09b598029806a1822fcbbcea84d85a1444af19d22f1b2c06acde3a14440e0",
+      "scores": {
+        "rmse_px": 12.16589544007808,
+        "wrist_rmse_px": 5.9246381445845895,
+        "wrist_shift_mm": [
+          1.7931874123799125,
+          1.9144465746398003
+        ],
+        "head_residual_mm": 9.384099918600713,
+        "spine_delta_deg": [
+          0.8808788390171656,
+          2.417716536379513,
+          2.1636349756233266
+        ],
+        "wrist_target_error_deg": {
+          "left": 7.629359199313871e-15
+        },
+        "wrist_local_delta_deg": {
+          "left": 30.871908593575338
+        },
+        "observations": 24,
+        "per_eye_projection_px": [
+          [
+            [
+              994.7225352292539,
+              531.9849559277864
+            ],
+            [
+              945.899284964093,
+              204.70344264402317
+            ],
+            [
+              874.0694410031315,
+              27.26678279279497
+            ],
+            [
+              522.6829921080447,
+              601.5424611653004
+            ],
+            [
+              479.2407582441703,
+              252.6509529767269
+            ],
+            [
+              481.31547664692124,
+              78.30708490431704
+            ],
+            [
+              734.2052871125981,
+              239.34552300283136
+            ],
+            [
+              722.7216529522168,
+              163.53306773722375
+            ],
+            [
+              710.2651873184152,
+              147.62245849906319
+            ],
+            [
+              642.4385697370309,
+              255.5732364525124
+            ],
+            [
+              607.8774574002256,
+              186.2535911354048
+            ],
+            [
+              603.4410076666736,
+              160.46855233571821
+            ]
+          ],
+          [
+            [
+              792.8101905688709,
+              560.0988791211325
+            ],
+            [
+              783.6758702039109,
+              191.5295238800078
+            ],
+            [
+              746.0653848230716,
+              13.485679160138886
+            ],
+            [
+              321.42024688554255,
+              563.389139248153
+            ],
+            [
+              330.78785374321467,
+              260.71067652001784
+            ],
+            [
+              368.59310229771575,
+              97.71871712838089
+            ],
+            [
+              614.5382428827029,
+              237.53516368161206
+            ],
+            [
+              642.7559850497415,
+              162.9889394197639
+            ],
+            [
+              652.7142286412118,
+              147.87936601920924
+            ],
+            [
+              524.6365792310638,
+              255.53797115266337
+            ],
+            [
+              531.3478781147089,
+              188.13425615005704
+            ],
+            [
+              547.7144050351158,
+              162.3283311725564
+            ]
+          ]
+        ]
+      },
+      "skin_metrics": {
+        "Custom skinning": {
+          "left": {
+            "edges": {
+              "twist_ramp": {
+                "edge_count": 228,
+                "stretch_p95_pct": 18.937669966755855,
+                "absolute_change_p95_pct": 18.937669966755855,
+                "mean_excess_over_15_pct_squared": 1.7730676566451147
+              },
+              "forearm": {
+                "edge_count": 506,
+                "stretch_p95_pct": 18.02361995314782,
+                "absolute_change_p95_pct": 18.02361995314782,
+                "mean_excess_over_15_pct_squared": 1.3188537641150522
+              },
+              "upper_arm": {
+                "edge_count": 774,
+                "stretch_p95_pct": 6.377612951310333,
+                "absolute_change_p95_pct": 16.327379052452685,
+                "mean_excess_over_15_pct_squared": 8.655744751965534
+              },
+              "elbow": {
+                "edge_count": 182,
+                "stretch_p95_pct": 4.637654826008383,
+                "absolute_change_p95_pct": 8.347508282153864,
+                "mean_excess_over_15_pct_squared": 0.0
+              }
+            },
+            "sections": {
+              "wrist": {
+                "area_mm2": 2188.1058190463377,
+                "minor_span_mm": 46.2053337097168,
+                "equivalent_diameter_mm": 52.782410487537604,
+                "perimeter_mm": 169.49655568951923
+              },
+              "elbow": {
+                "area_mm2": 4601.185174153436,
+                "minor_span_mm": 71.95853424072266,
+                "equivalent_diameter_mm": 76.54025683508843,
+                "perimeter_mm": 249.5973459924736
+              }
+            },
+            "local_intersections": 0
+          }
+        },
+        "Standard SMPL-X": {
+          "left": {
+            "edges": {
+              "twist_ramp": {
+                "edge_count": 228,
+                "stretch_p95_pct": 5.481729318065422,
+                "absolute_change_p95_pct": 5.481729318065422,
+                "mean_excess_over_15_pct_squared": 0.0
+              },
+              "forearm": {
+                "edge_count": 506,
+                "stretch_p95_pct": 8.17655675709138,
+                "absolute_change_p95_pct": 8.32541650991395,
+                "mean_excess_over_15_pct_squared": 0.0
+              },
+              "upper_arm": {
+                "edge_count": 774,
+                "stretch_p95_pct": 16.933301095801244,
+                "absolute_change_p95_pct": 22.13933528685428,
+                "mean_excess_over_15_pct_squared": 14.935669258349954
+              },
+              "elbow": {
+                "edge_count": 182,
+                "stretch_p95_pct": 20.93984114514799,
+                "absolute_change_p95_pct": 20.93984114514799,
+                "mean_excess_over_15_pct_squared": 8.166878727173426
+              }
+            },
+            "sections": {
+              "wrist": {
+                "area_mm2": 2065.6144366333565,
+                "minor_span_mm": 43.360713958740234,
+                "equivalent_diameter_mm": 51.283739965972,
+                "perimeter_mm": 165.70429154443175
+              },
+              "elbow": {
+                "area_mm2": 4521.091049439343,
+                "minor_span_mm": 71.42109680175781,
+                "equivalent_diameter_mm": 75.87115334232351,
+                "perimeter_mm": 248.0769721998394
+              }
+            },
+            "local_intersections": 0
+          }
+        }
+      },
+      "section_profiles": {
+        "left": {
+          "Custom skinning": [
+            {
+              "offset_mm": -253.0665027986911,
+              "area_mm2": 4601.185174153436,
+              "minor_span_mm": 71.95853424072266,
+              "equivalent_diameter_mm": 76.54025683508843,
+              "perimeter_mm": 249.5973459924736
+            },
+            {
+              "offset_mm": -180.0,
+              "area_mm2": 5067.841718883034,
+              "minor_span_mm": 70.3965072631836,
+              "equivalent_diameter_mm": 80.32793090165151,
+              "perimeter_mm": 258.07712817559405
+            },
+            {
+              "offset_mm": -150.0,
+              "area_mm2": 4727.124595058602,
+              "minor_span_mm": 70.537353515625,
+              "equivalent_diameter_mm": 77.58068037416793,
+              "perimeter_mm": 247.7652103886511
+            },
+            {
+              "offset_mm": -120.0,
+              "area_mm2": 3965.5202002086403,
+              "minor_span_mm": 65.9778823852539,
+              "equivalent_diameter_mm": 71.05671772852824,
+              "perimeter_mm": 226.91277152601518
+            },
+            {
+              "offset_mm": -90.0,
+              "area_mm2": 3183.3583909312288,
+              "minor_span_mm": 58.401729583740234,
+              "equivalent_diameter_mm": 63.66457247479275,
+              "perimeter_mm": 203.28481466457478
+            },
+            {
+              "offset_mm": -60.0,
+              "area_mm2": 2638.6383663927595,
+              "minor_span_mm": 52.466976165771484,
+              "equivalent_diameter_mm": 57.96221797297487,
+              "perimeter_mm": 185.5603863096084
+            },
+            {
+              "offset_mm": -30.0,
+              "area_mm2": 2227.8772448955933,
+              "minor_span_mm": 48.17863082885742,
+              "equivalent_diameter_mm": 53.25994187958427,
+              "perimeter_mm": 170.0954464513402
+            },
+            {
+              "offset_mm": 0.0,
+              "area_mm2": 2188.1058190463377,
+              "minor_span_mm": 46.2053337097168,
+              "equivalent_diameter_mm": 52.782410487537604,
+              "perimeter_mm": 169.49655568951923
+            }
+          ],
+          "Standard SMPL-X": [
+            {
+              "offset_mm": -253.0665027986911,
+              "area_mm2": 4521.091049439343,
+              "minor_span_mm": 71.42109680175781,
+              "equivalent_diameter_mm": 75.87115334232351,
+              "perimeter_mm": 248.0769721998394
+            },
+            {
+              "offset_mm": -180.0,
+              "area_mm2": 5022.205399871616,
+              "minor_span_mm": 70.1041030883789,
+              "equivalent_diameter_mm": 79.96543326274805,
+              "perimeter_mm": 257.425878399805
+            },
+            {
+              "offset_mm": -150.0,
+              "area_mm2": 4712.28723590498,
+              "minor_span_mm": 69.21715545654297,
+              "equivalent_diameter_mm": 77.45883070964197,
+              "perimeter_mm": 247.05757848499806
+            },
+            {
+              "offset_mm": -120.0,
+              "area_mm2": 3994.3645540585085,
+              "minor_span_mm": 64.25299072265625,
+              "equivalent_diameter_mm": 71.31467525212274,
+              "perimeter_mm": 226.91736666399632
+            },
+            {
+              "offset_mm": -90.0,
+              "area_mm2": 3179.182592713996,
+              "minor_span_mm": 56.70928192138672,
+              "equivalent_diameter_mm": 63.622802492322855,
+              "perimeter_mm": 202.87047963123172
+            },
+            {
+              "offset_mm": -60.0,
+              "area_mm2": 2588.254987650495,
+              "minor_span_mm": 50.36353302001953,
+              "equivalent_diameter_mm": 57.40617216061902,
+              "perimeter_mm": 183.83766680335347
+            },
+            {
+              "offset_mm": -30.0,
+              "area_mm2": 2135.249572574917,
+              "minor_span_mm": 45.76401138305664,
+              "equivalent_diameter_mm": 52.14100299841995,
+              "perimeter_mm": 167.49475136465136
+            },
+            {
+              "offset_mm": 0.0,
+              "area_mm2": 2065.6144366333565,
+              "minor_span_mm": 43.360713958740234,
+              "equivalent_diameter_mm": 51.283739965972,
+              "perimeter_mm": 165.70429154443175
+            }
+          ]
+        }
+      },
+      "mesh_projection": {
+        "name": "v004_07_mesh.jpg",
+        "sha256": "d4a182d6b09ebc6342607796d75e04848dd6d13a8a7b3961acc165d18597d3f1",
+        "size": [
+          2560,
+          1552
+        ]
+      },
+      "full_render": {
+        "name": "v004_07_obj.jpg",
+        "sha256": "39788072545171a0be722ae03bee2deeefae5c4cfb3dce109757d85d160b0cc8",
+        "size": [
+          700,
+          1032
+        ]
+      },
+      "visible_pixels": {
+        "Custom skinning": [
+          {
+            "Body": 322381,
+            "Head": 1466,
+            "Left hand": 5702,
+            "Right hand": 1879
+          },
+          {
+            "Body": 314938,
+            "Head": 719,
+            "Left hand": 6000,
+            "Right hand": 789
+          }
+        ],
+        "Standard SMPL-X": [
+          {
+            "Body": 319285,
+            "Head": 1063,
+            "Left hand": 5679,
+            "Right hand": 1903
+          },
+          {
+            "Body": 311684,
+            "Head": 360,
+            "Left hand": 5916,
+            "Right hand": 818
+          }
+        ]
+      }
+    },
+    "v004_09": {
+      "obj": {
+        "name": "v004_09_standard_smplx_cam3_m.obj",
+        "sha256": "c43aaaa7d13b300ac3bd19d10fb78b6aa45ec7d7283ae9843bba36588043ee2d"
+      },
+      "pose_sha256": "188bf984895aa1676d04c11b283967eb84337c6bd11b5b004c679b53ee527f25",
+      "input_obj_sha256": "211625b70e4c3c483430235d9c4aec7143bf1da406d62b41e77df8018cc95033",
+      "metric_reference_sha256": "b4dbfd59944c4ff1ad129f35f9a8da957a3f9d829c18ed3c36cbe9222f1dbd32",
+      "scores": {
+        "rmse_px": 9.398920235303786,
+        "wrist_rmse_px": 4.948576179574325,
+        "wrist_shift_mm": [
+          5.747568770034627,
+          3.9381915584113596
+        ],
+        "head_residual_mm": 3.386786618233066,
+        "spine_delta_deg": [
+          1.5682576040365779,
+          3.9277589033417724,
+          1.030064923110416
+        ],
+        "wrist_target_error_deg": {
+          "left": 1.5087416741929017e-14,
+          "right": 4.408402730533574e-14
+        },
+        "wrist_local_delta_deg": {
+          "left": 42.28778938705418,
+          "right": 39.46653906871109
+        },
+        "observations": 24,
+        "per_eye_projection_px": [
+          [
+            [
+              1003.293973918925,
+              555.5527370980449
+            ],
+            [
+              1003.8136000955988,
+              333.4572080113613
+            ],
+            [
+              881.1635497409079,
+              138.15372590526295
+            ],
+            [
+              530.4698195663047,
+              634.0541863754897
+            ],
+            [
+              425.74963979334586,
+              420.51547644963614
+            ],
+            [
+              496.59326337952007,
+              206.03421131952007
+            ],
+            [
+              740.1852203367939,
+              225.44700381335508
+            ],
+            [
+              721.8735566669504,
+              149.65258577160034
+            ],
+            [
+              707.0391781110824,
+              137.33982448613764
+            ],
+            [
+              645.6448360124019,
+              240.7253757448034
+            ],
+            [
+              607.4371171089954,
+              171.8984110089578
+            ],
+            [
+              603.9256425281665,
+              154.77556635726145
+            ]
+          ],
+          [
+            [
+              797.5387994224329,
+              589.0646519436364
+            ],
+            [
+              881.3823030989054,
+              335.0675891603352
+            ],
+            [
+              744.8476210621354,
+              127.42440913353585
+            ],
+            [
+              323.63116842617563,
+              591.963366443367
+            ],
+            [
+              309.6394936697044,
+              409.2210455907665
+            ],
+            [
+              382.8882164797767,
+              214.14224914370942
+            ],
+            [
+              617.3040307304296,
+              223.55580659213138
+            ],
+            [
+              640.5571150746201,
+              149.22731856927808
+            ],
+            [
+              648.8714791789141,
+              137.74375635617616
+            ],
+            [
+              524.299699477985,
+              241.22406242163137
+            ],
+            [
+              529.5091253603439,
+              174.2916964517905
+            ],
+            [
+              547.5782542403451,
+              156.79290145211414
+            ]
+          ]
+        ]
+      },
+      "skin_metrics": {
+        "Custom skinning": {
+          "left": {
+            "edges": {
+              "twist_ramp": {
+                "edge_count": 228,
+                "stretch_p95_pct": 30.135884902382703,
+                "absolute_change_p95_pct": 30.135884902382703,
+                "mean_excess_over_15_pct_squared": 31.03330505293996
+              },
+              "forearm": {
+                "edge_count": 506,
+                "stretch_p95_pct": 26.390809273569843,
+                "absolute_change_p95_pct": 26.390809273569843,
+                "mean_excess_over_15_pct_squared": 20.9801605703028
+              },
+              "upper_arm": {
+                "edge_count": 774,
+                "stretch_p95_pct": 3.717917395924161,
+                "absolute_change_p95_pct": 9.816948854392995,
+                "mean_excess_over_15_pct_squared": 5.024596775023322
+              },
+              "elbow": {
+                "edge_count": 182,
+                "stretch_p95_pct": 5.241026181274103,
+                "absolute_change_p95_pct": 24.909345606742892,
+                "mean_excess_over_15_pct_squared": 21.368319965825176
+              }
+            },
+            "sections": {
+              "wrist": {
+                "area_mm2": 2182.3654494952375,
+                "minor_span_mm": 44.84361267089844,
+                "equivalent_diameter_mm": 52.713129212379954,
+                "perimeter_mm": 170.28498473543712
+              },
+              "elbow": {
+                "area_mm2": 4295.2801404582515,
+                "minor_span_mm": 61.95389938354492,
+                "equivalent_diameter_mm": 73.95215027669614,
+                "perimeter_mm": 251.72222752867827
+              }
+            },
+            "local_intersections": 0
+          },
+          "right": {
+            "edges": {
+              "twist_ramp": {
+                "edge_count": 237,
+                "stretch_p95_pct": 36.764584032296874,
+                "absolute_change_p95_pct": 36.764584032296874,
+                "mean_excess_over_15_pct_squared": 86.7679989133302
+              },
+              "forearm": {
+                "edge_count": 514,
+                "stretch_p95_pct": 35.285675821306384,
+                "absolute_change_p95_pct": 35.285675821306384,
+                "mean_excess_over_15_pct_squared": 55.360133133371484
+              },
+              "upper_arm": {
+                "edge_count": 757,
+                "stretch_p95_pct": 13.383473371507575,
+                "absolute_change_p95_pct": 18.953117249281036,
+                "mean_excess_over_15_pct_squared": 12.796615527069976
+              },
+              "elbow": {
+                "edge_count": 274,
+                "stretch_p95_pct": 17.581393475483452,
+                "absolute_change_p95_pct": 27.292867464229193,
+                "mean_excess_over_15_pct_squared": 32.95580423155955
+              }
+            },
+            "sections": {
+              "wrist": {
+                "area_mm2": 2092.6472636361887,
+                "minor_span_mm": 44.72043228149414,
+                "equivalent_diameter_mm": 51.618225940489516,
+                "perimeter_mm": 168.45838032750385
+              },
+              "elbow": {
+                "area_mm2": 5399.31576866381,
+                "minor_span_mm": 68.34615325927734,
+                "equivalent_diameter_mm": 82.91334241950986,
+                "perimeter_mm": 283.3871829284029
+              }
+            },
+            "local_intersections": 32
+          }
+        },
+        "Standard SMPL-X": {
+          "left": {
+            "edges": {
+              "twist_ramp": {
+                "edge_count": 228,
+                "stretch_p95_pct": 5.795333069732768,
+                "absolute_change_p95_pct": 7.485315172656418,
+                "mean_excess_over_15_pct_squared": 0.0
+              },
+              "forearm": {
+                "edge_count": 506,
+                "stretch_p95_pct": 5.404476548769904,
+                "absolute_change_p95_pct": 10.18977052652787,
+                "mean_excess_over_15_pct_squared": 0.1275587603048923
+              },
+              "upper_arm": {
+                "edge_count": 774,
+                "stretch_p95_pct": 24.979300221473174,
+                "absolute_change_p95_pct": 40.80753472256564,
+                "mean_excess_over_15_pct_squared": 495.22372063119553
+              },
+              "elbow": {
+                "edge_count": 182,
+                "stretch_p95_pct": 98.93471563505118,
+                "absolute_change_p95_pct": 98.93471563505118,
+                "mean_excess_over_15_pct_squared": 2001.9251249682156
+              }
+            },
+            "sections": {
+              "wrist": {
+                "area_mm2": 2245.309228565541,
+                "minor_span_mm": 45.94828414916992,
+                "equivalent_diameter_mm": 53.467901585609745,
+                "perimeter_mm": 172.48977038320967
+              },
+              "elbow": {
+                "area_mm2": 1051.270756395143,
+                "minor_span_mm": 19.15814971923828,
+                "equivalent_diameter_mm": 36.585782747755204,
+                "perimeter_mm": 177.88421268630339
+              }
+            },
+            "local_intersections": 69
+          },
+          "right": {
+            "edges": {
+              "twist_ramp": {
+                "edge_count": 237,
+                "stretch_p95_pct": 7.733438706748233,
+                "absolute_change_p95_pct": 9.595719430680463,
+                "mean_excess_over_15_pct_squared": 0.02125268676993039
+              },
+              "forearm": {
+                "edge_count": 514,
+                "stretch_p95_pct": 9.416901597246516,
+                "absolute_change_p95_pct": 14.252427748913927,
+                "mean_excess_over_15_pct_squared": 3.719678751374128
+              },
+              "upper_arm": {
+                "edge_count": 757,
+                "stretch_p95_pct": 67.01584471391843,
+                "absolute_change_p95_pct": 71.61670822908881,
+                "mean_excess_over_15_pct_squared": 1758.230444122891
+              },
+              "elbow": {
+                "edge_count": 274,
+                "stretch_p95_pct": 168.81984655501233,
+                "absolute_change_p95_pct": 168.81984655501233,
+                "mean_excess_over_15_pct_squared": 4825.734971208919
+              }
+            },
+            "sections": {
+              "wrist": {
+                "area_mm2": 2213.424915770572,
+                "minor_span_mm": 45.89586639404297,
+                "equivalent_diameter_mm": 53.08691111810132,
+                "perimeter_mm": 172.43307313197118
+              },
+              "elbow": {
+                "area_mm2": 1417.6034880035165,
+                "minor_span_mm": 32.47050094604492,
+                "equivalent_diameter_mm": 42.48468923836652,
+                "perimeter_mm": 191.02357479269307
+              }
+            },
+            "local_intersections": 75
+          }
+        }
+      },
+      "section_profiles": {
+        "left": {
+          "Custom skinning": [
+            {
+              "offset_mm": -253.0665027986911,
+              "area_mm2": 4295.2801404582515,
+              "minor_span_mm": 61.95389938354492,
+              "equivalent_diameter_mm": 73.95215027669614,
+              "perimeter_mm": 251.72222752867827
+            },
+            {
+              "offset_mm": -180.0,
+              "area_mm2": 5653.5028299982605,
+              "minor_span_mm": 72.30113983154297,
+              "equivalent_diameter_mm": 84.84257993145859,
+              "perimeter_mm": 273.74368214896106
+            },
+            {
+              "offset_mm": -150.0,
+              "area_mm2": 5227.326496664102,
+              "minor_span_mm": 74.41534423828125,
+              "equivalent_diameter_mm": 81.58209858047692,
+              "perimeter_mm": 262.07908106013974
+            },
+            {
+              "offset_mm": -120.0,
+              "area_mm2": 4197.0117987735775,
+              "minor_span_mm": 66.8351058959961,
+              "equivalent_diameter_mm": 73.10130909852829,
+              "perimeter_mm": 235.4716955635496
+            },
+            {
+              "offset_mm": -90.0,
+              "area_mm2": 3327.3898791676215,
+              "minor_span_mm": 58.98103713989258,
+              "equivalent_diameter_mm": 65.0888959416871,
+              "perimeter_mm": 209.55224511419863
+            },
+            {
+              "offset_mm": -60.0,
+              "area_mm2": 2687.7651852005633,
+              "minor_span_mm": 51.30499267578125,
+              "equivalent_diameter_mm": 58.49930701093634,
+              "perimeter_mm": 189.483602246581
+            },
+            {
+              "offset_mm": -30.0,
+              "area_mm2": 2244.2163985157595,
+              "minor_span_mm": 47.49196243286133,
+              "equivalent_diameter_mm": 53.454888135075095,
+              "perimeter_mm": 172.57077623920708
+            },
+            {
+              "offset_mm": 0.0,
+              "area_mm2": 2182.3654494952375,
+              "minor_span_mm": 44.84361267089844,
+              "equivalent_diameter_mm": 52.713129212379954,
+              "perimeter_mm": 170.28498473543712
+            }
+          ],
+          "Standard SMPL-X": [
+            {
+              "offset_mm": -253.0665027986911,
+              "area_mm2": 1051.270756395143,
+              "minor_span_mm": 19.15814971923828,
+              "equivalent_diameter_mm": 36.585782747755204,
+              "perimeter_mm": 177.88421268630339
+            },
+            {
+              "offset_mm": -180.0,
+              "area_mm2": 4940.9302951755435,
+              "minor_span_mm": 69.2234115600586,
+              "equivalent_diameter_mm": 79.31574774026582,
+              "perimeter_mm": 254.89935265453462
+            },
+            {
+              "offset_mm": -150.0,
+              "area_mm2": 4518.849159932911,
+              "minor_span_mm": 67.25527954101562,
+              "equivalent_diameter_mm": 75.85233976035184,
+              "perimeter_mm": 242.04310690919735
+            },
+            {
+              "offset_mm": -120.0,
+              "area_mm2": 3801.630903100807,
+              "minor_span_mm": 63.261802673339844,
+              "equivalent_diameter_mm": 69.5728883999737,
+              "perimeter_mm": 221.37441502945575
+            },
+            {
+              "offset_mm": -90.0,
+              "area_mm2": 3075.973588201911,
+              "minor_span_mm": 56.408103942871094,
+              "equivalent_diameter_mm": 62.58155647680542,
+              "perimeter_mm": 199.44491918619485
+            },
+            {
+              "offset_mm": -60.0,
+              "area_mm2": 2559.5969377513607,
+              "minor_span_mm": 50.05719757080078,
+              "equivalent_diameter_mm": 57.087477083227796,
+              "perimeter_mm": 182.68429674337654
+            },
+            {
+              "offset_mm": -30.0,
+              "area_mm2": 2184.891472996859,
+              "minor_span_mm": 46.52043151855469,
+              "equivalent_diameter_mm": 52.74362733425016,
+              "perimeter_mm": 169.89030168802876
+            },
+            {
+              "offset_mm": 0.0,
+              "area_mm2": 2245.309228565541,
+              "minor_span_mm": 45.94828414916992,
+              "equivalent_diameter_mm": 53.467901585609745,
+              "perimeter_mm": 172.48977038320967
+            }
+          ]
+        },
+        "right": {
+          "Custom skinning": [
+            {
+              "offset_mm": -249.77924527892839,
+              "area_mm2": 5399.31576866381,
+              "minor_span_mm": 68.34615325927734,
+              "equivalent_diameter_mm": 82.91334241950986,
+              "perimeter_mm": 283.3871829284029
+            },
+            {
+              "offset_mm": -180.0,
+              "area_mm2": 5311.13968778211,
+              "minor_span_mm": 71.04827880859375,
+              "equivalent_diameter_mm": 82.2335277006681,
+              "perimeter_mm": 263.73011306769234
+            },
+            {
+              "offset_mm": -150.0,
+              "area_mm2": 4781.071741761621,
+              "minor_span_mm": 70.22300720214844,
+              "equivalent_diameter_mm": 78.0221097370913,
+              "perimeter_mm": 251.90708692085838
+            },
+            {
+              "offset_mm": -120.0,
+              "area_mm2": 3857.36691727134,
+              "minor_span_mm": 64.96678161621094,
+              "equivalent_diameter_mm": 70.0810395015873,
+              "perimeter_mm": 226.32588840886152
+            },
+            {
+              "offset_mm": -90.0,
+              "area_mm2": 2963.5203405999328,
+              "minor_span_mm": 58.22464370727539,
+              "equivalent_diameter_mm": 61.42695897795082,
+              "perimeter_mm": 199.87159977647156
+            },
+            {
+              "offset_mm": -60.0,
+              "area_mm2": 2427.1064922747073,
+              "minor_span_mm": 51.741241455078125,
+              "equivalent_diameter_mm": 55.59035856376181,
+              "perimeter_mm": 179.46469105052643
+            },
+            {
+              "offset_mm": -30.0,
+              "area_mm2": 2079.2432894339217,
+              "minor_span_mm": 46.83186721801758,
+              "equivalent_diameter_mm": 51.45264598864172,
+              "perimeter_mm": 166.73725854516755
+            },
+            {
+              "offset_mm": 0.0,
+              "area_mm2": 2092.6472636361887,
+              "minor_span_mm": 44.72043228149414,
+              "equivalent_diameter_mm": 51.618225940489516,
+              "perimeter_mm": 168.45838032750385
+            }
+          ],
+          "Standard SMPL-X": [
+            {
+              "offset_mm": -249.77924527892839,
+              "area_mm2": 1417.6034880035165,
+              "minor_span_mm": 32.47050094604492,
+              "equivalent_diameter_mm": 42.48468923836652,
+              "perimeter_mm": 191.02357479269307
+            },
+            {
+              "offset_mm": -180.0,
+              "area_mm2": 4984.082197870146,
+              "minor_span_mm": 69.11933898925781,
+              "equivalent_diameter_mm": 79.66134915088254,
+              "perimeter_mm": 257.05552620309237
+            },
+            {
+              "offset_mm": -150.0,
+              "area_mm2": 4391.100492187287,
+              "minor_span_mm": 65.02294158935547,
+              "equivalent_diameter_mm": 74.77247348830244,
+              "perimeter_mm": 239.74515573265347
+            },
+            {
+              "offset_mm": -120.0,
+              "area_mm2": 3603.403094420865,
+              "minor_span_mm": 60.51654815673828,
+              "equivalent_diameter_mm": 67.73474230731006,
+              "perimeter_mm": 216.5701998685795
+            },
+            {
+              "offset_mm": -90.0,
+              "area_mm2": 2919.4034940952038,
+              "minor_span_mm": 54.228519439697266,
+              "equivalent_diameter_mm": 60.968024207120415,
+              "perimeter_mm": 194.84351952800196
+            },
+            {
+              "offset_mm": -60.0,
+              "area_mm2": 2433.1219322978677,
+              "minor_span_mm": 50.087501525878906,
+              "equivalent_diameter_mm": 55.65920464185665,
+              "perimeter_mm": 178.3147863787382
+            },
+            {
+              "offset_mm": -30.0,
+              "area_mm2": 2123.969031457383,
+              "minor_span_mm": 44.96974182128906,
+              "equivalent_diameter_mm": 52.00308993362205,
+              "perimeter_mm": 167.4736376699908
+            },
+            {
+              "offset_mm": 0.0,
+              "area_mm2": 2213.424915770572,
+              "minor_span_mm": 45.89586639404297,
+              "equivalent_diameter_mm": 53.08691111810132,
+              "perimeter_mm": 172.43307313197118
+            }
+          ]
+        }
+      },
+      "mesh_projection": {
+        "name": "v004_09_mesh.jpg",
+        "sha256": "b871bd00e494828c4fd62e42f63a224860ff29d6f395923d533b269953fe1664",
+        "size": [
+          2560,
+          1552
+        ]
+      },
+      "full_render": {
+        "name": "v004_09_obj.jpg",
+        "sha256": "cab3c9ec99707c8708f92cd1db0deff0e87ca16fb85c4caaf0bb92041e787e94",
+        "size": [
+          700,
+          1032
+        ]
+      },
+      "visible_pixels": {
+        "Custom skinning": [
+          {
+            "Body": 308854,
+            "Head": 0,
+            "Left hand": 6238,
+            "Right hand": 6550
+          },
+          {
+            "Body": 302971,
+            "Head": 0,
+            "Left hand": 5398,
+            "Right hand": 7418
+          }
+        ],
+        "Standard SMPL-X": [
+          {
+            "Body": 301331,
+            "Head": 0,
+            "Left hand": 6380,
+            "Right hand": 6687
+          },
+          {
+            "Body": 296018,
+            "Head": 0,
+            "Left hand": 5526,
+            "Right hand": 7502
+          }
+        ]
+      }
+    }
+  },
+  "cameras": [
+    "ed03f360490830791a5a17abf4c443d807b26b79111e45ed5b40791e001d7930",
+    "106498ed7cb27fcfd9842c7e7f12967ecae2bb8359a06aa991122ce9bf79f87d"
+  ],
+  "archive": {
+    "name": "video004_07_09_standard_smplx_OBJ.zip",
+    "sha256": "a30d29b553428a5be89e668859d5df8ad9d7aaf7d84d3c65ce62b539e67f7ee5"
+  },
+  "exit_status": 0
+}
