@@ -1,0 +1,214 @@
+{
+  "shoulder_region_radius_m": 0.17,
+  "region_face_count": 2131,
+  "shoulder_intersections": {
+    "dv3": {
+      "total": 169,
+      "pairs": {
+        "L_upperarm / trunk": 69,
+        "trunk / trunk": 17,
+        "R_upperarm / trunk": 82,
+        "R_upperarm / R_upperarm": 1
+      }
+    },
+    "gated": {
+      "total": 169,
+      "pairs": {
+        "L_upperarm / trunk": 69,
+        "trunk / trunk": 17,
+        "R_upperarm / trunk": 82,
+        "R_upperarm / R_upperarm": 1
+      }
+    }
+  },
+  "shoulder_vertex_max_delta_mm": 7.968764655503488e-07,
+  "crop_visible_vertex_max_delta_mm": 7.858151931619471e-07,
+  "crops": {
+    "cam3": {
+      "roi_native_px": [
+        374,
+        415,
+        574,
+        615
+      ],
+      "sha256": "5bbb728675b881d460834e81f7b6551484d132af35758525edab8ed0aba4c23a",
+      "dv3": {
+        "pixels_by_surface": {
+          "L_upperarm": 13787,
+          "L_forearm": 638,
+          "trunk": 13338
+        },
+        "visible_face_count": 293
+      },
+      "gated": {
+        "pixels_by_surface": {
+          "L_upperarm": 13787,
+          "L_forearm": 638,
+          "trunk": 13338
+        },
+        "visible_face_count": 293
+      },
+      "ray_face_agreement_pct": 100.0
+    },
+    "cam4": {
+      "roi_native_px": [
+        680,
+        370,
+        920,
+        570
+      ],
+      "sha256": "2a31b42d53629b4646fc2fc426429555bc8a4419715a51e36ab4306b644e898c",
+      "dv3": {
+        "pixels_by_surface": {
+          "trunk": 30136,
+          "R_upperarm": 11794
+        },
+        "visible_face_count": 226
+      },
+      "gated": {
+        "pixels_by_surface": {
+          "trunk": 30136,
+          "R_upperarm": 11794
+        },
+        "visible_face_count": 226
+      },
+      "ray_face_agreement_pct": 100.0
+    }
+  },
+  "body_fits": [
+    {
+      "clip": "003",
+      "selected_sha256": "ba3ee28b1b4828d2446cce9e58bdec1b0dc8d4fb7879279ca2510e758b199c08",
+      "steps": 20000,
+      "feasible": 10,
+      "strict_converged": 1
+    },
+    {
+      "clip": "004",
+      "selected_sha256": "a3ed3096cfb36568047a2cfaa1072655258ccc01e6f001cda96d6a4b61e00c67",
+      "steps": 20000,
+      "feasible": 10,
+      "strict_converged": 0
+    }
+  ],
+  "shoulder_elbow_points": {
+    "cam3": [
+      {
+        "joint": "R_Shoulder",
+        "valid": true,
+        "detection": [
+          1005.1506513825261,
+          560.4152548139148
+        ],
+        "projection": [
+          1002.7639942835694,
+          553.4304280415683
+        ],
+        "error_px": 7.38132353631025
+      },
+      {
+        "joint": "R_Elbow",
+        "valid": true,
+        "detection": [
+          1009.4112248445683,
+          337.71675942846946
+        ],
+        "projection": [
+          1007.9692745169292,
+          334.80772386195116
+        ],
+        "error_px": 3.2467997589391007
+      },
+      {
+        "joint": "L_Shoulder",
+        "valid": true,
+        "detection": [
+          523.3792641524869,
+          636.0374435141246
+        ],
+        "projection": [
+          531.3688869936234,
+          633.6474206215105
+        ],
+        "error_px": 8.339441382420565
+      },
+      {
+        "joint": "L_Elbow",
+        "valid": true,
+        "detection": [
+          422.5237493864529,
+          422.73973412627697
+        ],
+        "projection": [
+          425.5728067931765,
+          418.1299353881506
+        ],
+        "error_px": 5.526933641317521
+      }
+    ],
+    "cam4": [
+      {
+        "joint": "R_Shoulder",
+        "valid": true,
+        "detection": [
+          801.2962333319697,
+          583.6705899153562
+        ],
+        "projection": [
+          795.5550085973198,
+          586.6376446668297
+        ],
+        "error_px": 6.462590452132739
+      },
+      {
+        "joint": "R_Elbow",
+        "valid": true,
+        "detection": [
+          879.1078130112894,
+          323.0326428521862
+        ],
+        "projection": [
+          886.396444977766,
+          336.6965123396342
+        ],
+        "error_px": 15.486299923246888
+      },
+      {
+        "joint": "L_Shoulder",
+        "valid": true,
+        "detection": [
+          325.2819952041068,
+          593.2177964547539
+        ],
+        "projection": [
+          323.94169867195484,
+          591.6111174904672
+        ],
+        "error_px": 2.092322176047405
+      },
+      {
+        "joint": "L_Elbow",
+        "valid": true,
+        "detection": [
+          314.2609313645289,
+          397.7817336486105
+        ],
+        "projection": [
+          309.16947403494515,
+          407.0750963736846
+        ],
+        "error_px": 10.59667535025814
+      }
+    ]
+  },
+  "gated_obj_sha256": "b4dbfd59944c4ff1ad129f35f9a8da957a3f9d829c18ed3c36cbe9222f1dbd32",
+  "gallery": {
+    "name": "v004_09_shoulder_crops.jpg",
+    "sha256": "63c7c739ea79b79112d0f2aa8aaab9987be5332d1c80299b754823ea7a26dc33",
+    "size": [
+      960,
+      1308
+    ]
+  },
+  "exit_status": 0
+}
