@@ -1,0 +1,13 @@
+{
+  "execution_commit": "1c70d82eb74c6d3a82f0b02709d8662c5b8f736f",
+  "worktree_dirty": true,
+  "device": "CPU",
+  "command": "bash runs/2026-11-30_video004_wilor_staged/run.sh",
+  "attempts": [
+    {"phase": "initial staged fit", "exit_status": 1, "finding": "A soft wrist swing limit let the frame 09 wrist-only proposal slightly exceed the accepted swing envelope. Evaluated a projected hard wrist swing envelope in subsequent runs."},
+    {"phase": "strict 4/6/8-degree-per-cm trials", "exit_status": 1, "finding": "Frame 09 had no candidate meeting the orientation, reprojection and local intersection requirements. The initial final selection assumed at least one admissible stage."},
+    {"phase": "re-run with a documented bounded continuation and retention of the published fit if constraints cannot be met", "exit_status": 0}
+  ],
+  "redaction": "Machine paths and full logs stay on the development machine. Numerical evidence and archive hashes are retained.",
+  "exit_status": 0
+}
