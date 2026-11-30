@@ -1,0 +1,72 @@
+{
+  "baseline": "baabdf5bb74d5b0d61c6978e2236f9ce035de930",
+  "external_vposer_module_sha256": "eb5c120df652c6adc667b71165d492b1474432774a077dab08d974022c9af295",
+  "smoke": {
+    "shard": 0,
+    "rows": 1,
+    "cpu": true,
+    "steps": 8,
+    "prior_weight": 0.001,
+    "latent_weight": 0.0001,
+    "state": {
+      "refit": {
+        "selected_checkpoints": [
+          0
+        ],
+        "first_latent_gradient_norm": null
+      },
+      "vposer": {
+        "selected_checkpoints": [
+          8
+        ],
+        "first_latent_gradient_norm": 0.04001643881201744
+      }
+    },
+    "parameters_sha256": "5318c8d528124d238f838a81a288fb582337fc36f7d5116f3fea7088802a98ea",
+    "baseline_sha256": "6885b7b920927d0617b0d9f22f82a8513f19b29996c6a9554716e552d217d017",
+    "baseline_selection_sha256": "23a001b9ba99cdca154d4f569ee38c82bb566ecfe99bbce28921659300ae5191",
+    "exit_status": 0,
+    "smoke_only": true,
+    "config_sha256": "429930a3682e0b9b0fb35941e01c073ba184f665a9929f1118cb11de40d8545e",
+    "checkpoint_sha256": null
+  },
+  "synthetic_weight_roundtrip": {
+    "shard": 0,
+    "rows": 1,
+    "cpu": true,
+    "steps": 8,
+    "prior_weight": 0.001,
+    "latent_weight": 0.0001,
+    "state": {
+      "refit": {
+        "selected_checkpoints": [
+          0
+        ],
+        "first_latent_gradient_norm": null
+      },
+      "vposer": {
+        "selected_checkpoints": [
+          8
+        ],
+        "first_latent_gradient_norm": 0.04001643881201744
+      }
+    },
+    "parameters_sha256": "5318c8d528124d238f838a81a288fb582337fc36f7d5116f3fea7088802a98ea",
+    "baseline_sha256": "6885b7b920927d0617b0d9f22f82a8513f19b29996c6a9554716e552d217d017",
+    "baseline_selection_sha256": "23a001b9ba99cdca154d4f569ee38c82bb566ecfe99bbce28921659300ae5191",
+    "exit_status": 0
+  },
+  "scorer_help_exit_status": 0,
+  "mesh_and_reprojection_smoke_exit_status": 0,
+  "missing_checkpoint_test": {
+    "expected_exit_status": 1,
+    "actual_exit_status": 1,
+    "fit_outputs_created": false
+  },
+  "pretrained": {
+    "status": "blocked",
+    "checkpoint_sha256": null,
+    "reason": "local checkpoint not found and official download requires sign-in",
+    "download": "https://smpl-x.is.tue.mpg.de/download.php"
+  }
+}
