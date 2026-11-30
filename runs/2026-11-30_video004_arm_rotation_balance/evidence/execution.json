@@ -1,0 +1,35 @@
+{
+  "execution_commit": "a43e76aba88947172f857f635d146ea6f20eba4a",
+  "worktree_dirty": true,
+  "device": "CPU",
+  "command": "bash runs/2026-11-30_video004_arm_rotation_balance/run.sh",
+  "attempts": [
+    {
+      "phase": "initial bounded solve",
+      "args": [
+        "probe"
+      ],
+      "exit_status": 0,
+      "finding": "Tight forearm caps on frame 09 increased upper arm and elbow distortion."
+    },
+    {
+      "phase": "added upper-arm penalties and varied per-side caps",
+      "args": [],
+      "exit_status": 0,
+      "finding": "Frame 09 increased the left-arm intersection count when selecting unrestricted candidates by aggregate score."
+    },
+    {
+      "phase": "candidate search with intermediate rotations, exact targets, and per-side intersection checks",
+      "args": [],
+      "exit_status": 0,
+      "finding": "Frame 09 reduced right forearm strain but increased the left forearm transition edge-stretch percentile."
+    },
+    {
+      "phase": "final bounded forearm-to-wrist redistribution and export",
+      "args": [],
+      "exit_status": 0
+    }
+  ],
+  "redaction": "Full output and logs remain on the development machine. Public evidence contains numeric results and input hashes.",
+  "exit_status": 0
+}
