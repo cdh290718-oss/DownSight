@@ -1,0 +1,797 @@
+{
+  "frame": "v004_09",
+  "input_obj_sha256": "8f74422bd513241f3e952f9c496b0b646e74f24e66dd9a68f6340765e6dfc08f",
+  "input_pose_sha256": "6a76a72b81928c31c89a3c4cc2313d3d83290f126105283595c9e89dcefa1d28",
+  "source_fits": [
+    {
+      "clip": "003",
+      "selected_sha256": "ba3ee28b1b4828d2446cce9e58bdec1b0dc8d4fb7879279ca2510e758b199c08",
+      "steps": 20000,
+      "feasible": 10,
+      "strict_converged": 1
+    },
+    {
+      "clip": "004",
+      "selected_sha256": "a3ed3096cfb36568047a2cfaa1072655258ccc01e6f001cda96d6a4b61e00c67",
+      "steps": 20000,
+      "feasible": 10,
+      "strict_converged": 0
+    }
+  ],
+  "cameras": [
+    "ed03f360490830791a5a17abf4c443d807b26b79111e45ed5b40791e001d7930",
+    "106498ed7cb27fcfd9842c7e7f12967ecae2bb8359a06aa991122ce9bf79f87d"
+  ],
+  "variants": {
+    "baseline": {
+      "counts": {
+        "total": 596,
+        "left_hand_internal": 63,
+        "right_hand_internal": 124,
+        "left_hand_left_thigh": 40,
+        "shoulder": 5,
+        "hand_other": 40
+      },
+      "full_pairs": {
+        "head / head": 326,
+        "L_thigh / R_thigh": 16,
+        "L_hand / L_thigh": 40,
+        "L_hand / L_hand": 63,
+        "L_foot / L_foot": 11,
+        "R_upperarm / trunk": 5,
+        "R_hand / R_hand": 124,
+        "R_foot / R_foot": 11
+      },
+      "conical_raw": {
+        "hand_internal": 358.70011225787414,
+        "hand_other": 107.21754729361288,
+        "shoulder": 8.757096902722719
+      },
+      "wrist_shift_mm": [
+        0.0,
+        2.7755575615628914e-14
+      ],
+      "fit": {
+        "rmse_px": 9.319815447850191,
+        "wrist_rmse_px": 4.549109705371782,
+        "wrist_shift_mm": [
+          2.220088031256771,
+          13.612764451237323
+        ],
+        "head_residual_mm": 0.6123214559662709,
+        "spine_delta_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wrist_target_error_deg": {
+          "left": 1.4754571203991448e-14,
+          "right": 1.456707658320544e-14
+        },
+        "wrist_local_delta_deg": {
+          "left": 39.686564262360136,
+          "right": 77.23081645442888
+        },
+        "observations": 24,
+        "per_eye_projection_px": [
+          [
+            [
+              1003.8939485643818,
+              553.8202478203629
+            ],
+            [
+              1006.7290552630973,
+              331.5801168704984
+            ],
+            [
+              881.0560641197021,
+              140.96075797647913
+            ],
+            [
+              531.3641559738088,
+              633.5502078551233
+            ],
+            [
+              426.0132545882525,
+              417.07741209219193
+            ],
+            [
+              495.83125093545084,
+              206.71730758296002
+            ],
+            [
+              740.029358793427,
+              225.50410548899555
+            ],
+            [
+              721.8307654525038,
+              149.63585122726244
+            ],
+            [
+              707.0200872418034,
+              137.33004068929927
+            ],
+            [
+              645.638762661975,
+              240.75988822804746
+            ],
+            [
+              607.4036626810331,
+              171.88060934324068
+            ],
+            [
+              603.904832976766,
+              154.76794841773685
+            ]
+          ],
+          [
+            [
+              795.3545815825503,
+              587.4403827552177
+            ],
+            [
+              884.0748421850951,
+              333.0361932014797
+            ],
+            [
+              747.9101599380981,
+              130.6309474558061
+            ],
+            [
+              324.0760981237817,
+              591.5608736138495
+            ],
+            [
+              309.48911686220316,
+              406.1418063161836
+            ],
+            [
+              383.552440467262,
+              214.65773312454422
+            ],
+            [
+              617.3380950178407,
+              223.61812691405524
+            ],
+            [
+              640.5886771568519,
+              149.21295662881144
+            ],
+            [
+              648.8897151772238,
+              137.73509614897714
+            ],
+            [
+              524.4778313178854,
+              241.2525753764371
+            ],
+            [
+              529.5466940527419,
+              174.27216177206972
+            ],
+            [
+              547.5939973899515,
+              156.7844193991052
+            ]
+          ]
+        ]
+      }
+    },
+    "fingers": {
+      "counts": {
+        "total": 376,
+        "left_hand_internal": 2,
+        "right_hand_internal": 5,
+        "left_hand_left_thigh": 0,
+        "shoulder": 5,
+        "hand_other": 0
+      },
+      "full_pairs": {
+        "head / head": 326,
+        "L_thigh / R_thigh": 16,
+        "L_hand / L_hand": 2,
+        "L_foot / L_foot": 11,
+        "R_upperarm / trunk": 5,
+        "R_hand / R_hand": 5,
+        "R_foot / R_foot": 11
+      },
+      "conical_raw": {
+        "hand_internal": 9.905523449212374,
+        "hand_other": 0.0,
+        "shoulder": 8.757096902722719
+      },
+      "wrist_shift_mm": [
+        0.0,
+        2.7755575615628914e-14
+      ],
+      "fit": {
+        "rmse_px": 9.319815447850191,
+        "wrist_rmse_px": 4.549109705371782,
+        "wrist_shift_mm": [
+          2.220088031256771,
+          13.612764451237323
+        ],
+        "head_residual_mm": 0.6123214559662709,
+        "spine_delta_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wrist_target_error_deg": {
+          "left": 1.4754571203991448e-14,
+          "right": 1.456707658320544e-14
+        },
+        "wrist_local_delta_deg": {
+          "left": 39.686564262360136,
+          "right": 77.23081645442888
+        },
+        "observations": 24,
+        "per_eye_projection_px": [
+          [
+            [
+              1003.8939485643818,
+              553.8202478203629
+            ],
+            [
+              1006.7290552630973,
+              331.5801168704984
+            ],
+            [
+              881.0560641197021,
+              140.96075797647913
+            ],
+            [
+              531.3641559738088,
+              633.5502078551233
+            ],
+            [
+              426.0132545882525,
+              417.07741209219193
+            ],
+            [
+              495.83125093545084,
+              206.71730758296002
+            ],
+            [
+              740.029358793427,
+              225.50410548899555
+            ],
+            [
+              721.8307654525038,
+              149.63585122726244
+            ],
+            [
+              707.0200872418034,
+              137.33004068929927
+            ],
+            [
+              645.638762661975,
+              240.75988822804746
+            ],
+            [
+              607.4036626810331,
+              171.88060934324068
+            ],
+            [
+              603.904832976766,
+              154.76794841773685
+            ]
+          ],
+          [
+            [
+              795.3545815825503,
+              587.4403827552177
+            ],
+            [
+              884.0748421850951,
+              333.0361932014797
+            ],
+            [
+              747.9101599380981,
+              130.6309474558061
+            ],
+            [
+              324.0760981237817,
+              591.5608736138495
+            ],
+            [
+              309.48911686220316,
+              406.1418063161836
+            ],
+            [
+              383.552440467262,
+              214.65773312454422
+            ],
+            [
+              617.3380950178407,
+              223.61812691405524
+            ],
+            [
+              640.5886771568519,
+              149.21295662881144
+            ],
+            [
+              648.8897151772238,
+              137.73509614897714
+            ],
+            [
+              524.4778313178854,
+              241.2525753764371
+            ],
+            [
+              529.5466940527419,
+              174.27216177206972
+            ],
+            [
+              547.5939973899515,
+              156.7844193991052
+            ]
+          ]
+        ]
+      }
+    },
+    "left_arm": {
+      "counts": {
+        "total": 367,
+        "left_hand_internal": 2,
+        "right_hand_internal": 5,
+        "left_hand_left_thigh": 0,
+        "shoulder": 5,
+        "hand_other": 0
+      },
+      "full_pairs": {
+        "head / head": 311,
+        "L_thigh / R_thigh": 22,
+        "L_hand / L_hand": 2,
+        "L_foot / L_foot": 11,
+        "R_upperarm / trunk": 5,
+        "R_hand / R_hand": 5,
+        "R_foot / R_foot": 11
+      },
+      "conical_raw": {
+        "hand_internal": 8.869257671204702,
+        "hand_other": 0.0,
+        "shoulder": 8.389089863133735
+      },
+      "wrist_shift_mm": [
+        1.4073328225834696,
+        2.7755575615628914e-14
+      ],
+      "fit": {
+        "rmse_px": 9.330388624588355,
+        "wrist_rmse_px": 4.560797967185877,
+        "wrist_shift_mm": [
+          1.6711623554664459,
+          13.612764451237323
+        ],
+        "head_residual_mm": 0.6123214559662709,
+        "spine_delta_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wrist_target_error_deg": {
+          "left": 3.739753050125077e-15,
+          "right": 1.456707658320544e-14
+        },
+        "wrist_local_delta_deg": {
+          "left": 35.992116128113814,
+          "right": 77.23081645442888
+        },
+        "observations": 24,
+        "per_eye_projection_px": [
+          [
+            [
+              1003.8939485643818,
+              553.8202478203629
+            ],
+            [
+              1006.7290552630973,
+              331.5801168704984
+            ],
+            [
+              881.0560641197021,
+              140.96075797647913
+            ],
+            [
+              531.3641559738088,
+              633.5502078551233
+            ],
+            [
+              426.8670297768472,
+              417.9499808578499
+            ],
+            [
+              495.0835379059737,
+              206.40057206487577
+            ],
+            [
+              740.029358793427,
+              225.50410548899555
+            ],
+            [
+              721.8307654525038,
+              149.63585122726244
+            ],
+            [
+              707.0200872418034,
+              137.33004068929927
+            ],
+            [
+              645.638762661975,
+              240.75988822804746
+            ],
+            [
+              607.4036626810331,
+              171.88060934324068
+            ],
+            [
+              603.904832976766,
+              154.76794841773685
+            ]
+          ],
+          [
+            [
+              795.3545815825503,
+              587.4403827552177
+            ],
+            [
+              884.0748421850951,
+              333.0361932014797
+            ],
+            [
+              747.9101599380981,
+              130.6309474558061
+            ],
+            [
+              324.0760981237817,
+              591.5608736138495
+            ],
+            [
+              310.30930156451643,
+              406.9351514132044
+            ],
+            [
+              382.7291866209181,
+              214.41560409806254
+            ],
+            [
+              617.3380950178407,
+              223.61812691405524
+            ],
+            [
+              640.5886771568519,
+              149.21295662881144
+            ],
+            [
+              648.8897151772238,
+              137.73509614897714
+            ],
+            [
+              524.4778313178854,
+              241.2525753764371
+            ],
+            [
+              529.5466940527419,
+              174.27216177206972
+            ],
+            [
+              547.5939973899515,
+              156.7844193991052
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "stages": {
+    "fingers": {
+      "history": [
+        {
+          "step": 0,
+          "loss": 4.859999999999999,
+          "allowed": true,
+          "total": 232,
+          "left_hand_internal": 63,
+          "right_hand_internal": 124,
+          "left_hand_left_thigh": 40,
+          "shoulder": 5,
+          "hand_other": 40,
+          "rmse_px": 9.319815447850177,
+          "wrist_rmse_px": 4.549109705371821,
+          "gradient_norm": 9.3835084403486
+        },
+        {
+          "step": 20,
+          "loss": 2.816983679172291,
+          "allowed": true,
+          "total": 60,
+          "left_hand_internal": 11,
+          "right_hand_internal": 21,
+          "left_hand_left_thigh": 23,
+          "shoulder": 5,
+          "hand_other": 23,
+          "rmse_px": 9.319815447850177,
+          "wrist_rmse_px": 4.549109705371821
+        },
+        {
+          "step": 40,
+          "loss": 2.2284049308765996,
+          "allowed": true,
+          "total": 43,
+          "left_hand_internal": 7,
+          "right_hand_internal": 17,
+          "left_hand_left_thigh": 14,
+          "shoulder": 5,
+          "hand_other": 14,
+          "rmse_px": 9.319815447850177,
+          "wrist_rmse_px": 4.549109705371821
+        },
+        {
+          "step": 60,
+          "loss": 1.5447220692418446,
+          "allowed": true,
+          "total": 18,
+          "left_hand_internal": 7,
+          "right_hand_internal": 6,
+          "left_hand_left_thigh": 0,
+          "shoulder": 5,
+          "hand_other": 0,
+          "rmse_px": 9.319815447850177,
+          "wrist_rmse_px": 4.549109705371821
+        },
+        {
+          "step": 80,
+          "loss": 1.4885006980812396,
+          "allowed": true,
+          "total": 11,
+          "left_hand_internal": 2,
+          "right_hand_internal": 4,
+          "left_hand_left_thigh": 0,
+          "shoulder": 5,
+          "hand_other": 0,
+          "rmse_px": 9.319815447850177,
+          "wrist_rmse_px": 4.549109705371821
+        },
+        {
+          "step": 100,
+          "loss": 1.506804234572684,
+          "allowed": true,
+          "total": 15,
+          "left_hand_internal": 6,
+          "right_hand_internal": 4,
+          "left_hand_left_thigh": 0,
+          "shoulder": 5,
+          "hand_other": 0,
+          "rmse_px": 9.319815447850177,
+          "wrist_rmse_px": 4.549109705371821
+        }
+      ],
+      "selected_step": {
+        "total": 12,
+        "left_hand_internal": 2,
+        "right_hand_internal": 5,
+        "left_hand_left_thigh": 0,
+        "shoulder": 5,
+        "hand_other": 0,
+        "rmse_px": 9.319815447850177,
+        "wrist_rmse_px": 4.549109705371821,
+        "step": 89,
+        "wrist_shift_mm": 0.0,
+        "loss": 1.4837420663240155,
+        "normalized_conical": {
+          "hand_internal": 0.027614838246658086,
+          "hand_other": 0.0,
+          "shoulder": 1.0
+        }
+      },
+      "max_finger_rotation_change_deg": 25.439638331106405,
+      "arm_local_change_deg": null,
+      "obj": {
+        "name": "v004_09_fingers_conical_cam3_m.obj",
+        "sha256": "19a7cdc6f2899568c54f4985981f76bb8476ee10d170f1ea86656196b757dbf7"
+      }
+    },
+    "left_arm": {
+      "history": [
+        {
+          "step": 0,
+          "loss": 2.59274646668635,
+          "allowed": true,
+          "total": 12,
+          "left_hand_internal": 2,
+          "right_hand_internal": 5,
+          "left_hand_left_thigh": 0,
+          "shoulder": 5,
+          "hand_other": 0,
+          "rmse_px": 9.319815447850177,
+          "wrist_rmse_px": 4.549109705371821,
+          "gradient_norm": 1.1102897955648596
+        },
+        {
+          "step": 20,
+          "loss": 3.120626803338887,
+          "allowed": true,
+          "total": 18,
+          "left_hand_internal": 1,
+          "right_hand_internal": 4,
+          "left_hand_left_thigh": 8,
+          "shoulder": 5,
+          "hand_other": 8,
+          "rmse_px": 9.324046134340797,
+          "wrist_rmse_px": 4.551202190502496
+        },
+        {
+          "step": 40,
+          "loss": 2.5464036822946943,
+          "allowed": true,
+          "total": 12,
+          "left_hand_internal": 2,
+          "right_hand_internal": 5,
+          "left_hand_left_thigh": 0,
+          "shoulder": 5,
+          "hand_other": 0,
+          "rmse_px": 9.33890896549013,
+          "wrist_rmse_px": 4.650150066940344
+        },
+        {
+          "step": 60,
+          "loss": 2.507140162727087,
+          "allowed": true,
+          "total": 13,
+          "left_hand_internal": 2,
+          "right_hand_internal": 6,
+          "left_hand_left_thigh": 0,
+          "shoulder": 5,
+          "hand_other": 0,
+          "rmse_px": 9.327732951549217,
+          "wrist_rmse_px": 4.5485537677650525
+        },
+        {
+          "step": 80,
+          "loss": 2.526445416301179,
+          "allowed": true,
+          "total": 13,
+          "left_hand_internal": 2,
+          "right_hand_internal": 6,
+          "left_hand_left_thigh": 0,
+          "shoulder": 5,
+          "hand_other": 0,
+          "rmse_px": 9.343509550493199,
+          "wrist_rmse_px": 4.7463107654466
+        },
+        {
+          "step": 100,
+          "loss": 2.524147756297732,
+          "allowed": true,
+          "total": 14,
+          "left_hand_internal": 2,
+          "right_hand_internal": 7,
+          "left_hand_left_thigh": 0,
+          "shoulder": 5,
+          "hand_other": 0,
+          "rmse_px": 9.351071443529632,
+          "wrist_rmse_px": 4.726381106164146
+        },
+        {
+          "step": 120,
+          "loss": 2.5625194705623033,
+          "allowed": true,
+          "total": 20,
+          "left_hand_internal": 4,
+          "right_hand_internal": 11,
+          "left_hand_left_thigh": 0,
+          "shoulder": 5,
+          "hand_other": 0,
+          "rmse_px": 9.341634970347718,
+          "wrist_rmse_px": 4.659232078680749
+        }
+      ],
+      "selected_step": {
+        "total": 12,
+        "left_hand_internal": 2,
+        "right_hand_internal": 5,
+        "left_hand_left_thigh": 0,
+        "shoulder": 5,
+        "hand_other": 0,
+        "rmse_px": 9.330388624588329,
+        "wrist_rmse_px": 4.560797967185909,
+        "step": 65,
+        "wrist_shift_mm": 1.407332822583547,
+        "loss": 2.5001153267085803,
+        "normalized_conical": {
+          "hand_internal": 0.024725246765523803,
+          "hand_other": 0.0,
+          "shoulder": 0.957974660041045
+        }
+      },
+      "max_finger_rotation_change_deg": 24.44356627642939,
+      "arm_local_change_deg": [
+        2.607017511191245,
+        11.000000000000002
+      ],
+      "obj": {
+        "name": "v004_09_left_arm_conical_cam3_m.obj",
+        "sha256": "64bdc9a9d26efaeb320ee7ec347c92a27d422b8febb41168937408b74c1e2260"
+      }
+    }
+  },
+  "cone_height_m": 0.0001,
+  "finger_cap_deg": 26.0,
+  "arm_cap_deg": 11.0,
+  "wrist_translation_cap_m": 0.022,
+  "projection_slack_px": {
+    "rmse_px": 0.9,
+    "wrist_rmse_px": 1.4
+  },
+  "loss_normalization": {
+    "hand_internal": 358.7025990951825,
+    "hand_other": 107.21901043837794,
+    "shoulder": 8.75712751833008
+  },
+  "archive": {
+    "name": "video004_09_conical_collision_OBJ.zip",
+    "sha256": "51618d8428bee4970e538f7a8bb6299abc50640460b233ff9f39d1074f117b2e"
+  },
+  "mesh_projection": {
+    "name": "v004_09_mesh.jpg",
+    "sha256": "7f90e2609629045e0f4fd18f9a7a1f825fc10e0c9be8247830331e9f9096049d",
+    "size": [
+      2560,
+      2328
+    ]
+  },
+  "full_render": {
+    "name": "v004_09_obj.jpg",
+    "sha256": "7cc8643ea6e3ce78097bc45b798cbbf0e84ee26fb3dfedaa7d97817c365523ce",
+    "size": [
+      700,
+      1548
+    ]
+  },
+  "visible_pixels": {
+    "Before conical fit": [
+      {
+        "Body": 310280,
+        "Head": 0,
+        "Left hand": 6004,
+        "Right hand": 6502
+      },
+      {
+        "Body": 308293,
+        "Head": 0,
+        "Left hand": 5200,
+        "Right hand": 7277
+      }
+    ],
+    "Fingers refinement": [
+      {
+        "Body": 310472,
+        "Head": 0,
+        "Left hand": 5745,
+        "Right hand": 6798
+      },
+      {
+        "Body": 308208,
+        "Head": 0,
+        "Left hand": 5064,
+        "Right hand": 7599
+      }
+    ],
+    "Fingers and left arm": [
+      {
+        "Body": 309968,
+        "Head": 0,
+        "Left hand": 5856,
+        "Right hand": 6793
+      },
+      {
+        "Body": 307721,
+        "Head": 0,
+        "Left hand": 5149,
+        "Right hand": 7580
+      }
+    ]
+  },
+  "exit_status": 0
+}
