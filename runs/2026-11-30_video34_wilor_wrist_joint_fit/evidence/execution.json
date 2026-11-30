@@ -1,0 +1,15 @@
+{
+  "execution_commit": "815bf4dfea8995f576cda78e42167dea8c30163f",
+  "sample_and_gate_commit": "aee18fc3380ca335e45d280c918abf3646b30192",
+  "worktree_dirty": true,
+  "device": "CPU",
+  "command": "bash runs/2026-11-30_video34_wilor_wrist_joint_fit/run.sh",
+  "attempts": [
+    {"phase": "geometry and fitting probe", "args": ["probe"], "exit_status": 0, "finding": "The first probe inherited the native wrist on the position-only control. The control was corrected to start from the D v3 wrist and its probe metrics were discarded."},
+    {"phase": "corrected fitting and export", "args": [], "exit_status": 0},
+    {"phase": "final export with matching cameras and scale for the three OBJ render rows", "args": [], "exit_status": 0}
+  ],
+  "reviewed_images": {"stereo_mesh": 5, "full_body_obj": 5},
+  "redaction": "No machine paths or full logs. Input assets are referenced by receipts and SHA-256.",
+  "exit_status": 0
+}
