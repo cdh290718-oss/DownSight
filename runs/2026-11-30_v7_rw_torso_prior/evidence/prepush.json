@@ -1,0 +1,75 @@
+{
+  "remote_base": "69fcc6ec1d5f3ba93bfa57ae15a3e37afa976ae2",
+  "outgoing_commits_before_experiment": 0,
+  "files": {
+    "runs/2026-11-30_v7_rw_torso_prior/assets/v003_01.jpg": {
+      "bytes": 142485,
+      "sha256": "8e032e9795ed66f65ed9db90025d527660c2e0b4934295e12d6afc067ce707e7"
+    },
+    "runs/2026-11-30_v7_rw_torso_prior/assets/v003_05.jpg": {
+      "bytes": 140570,
+      "sha256": "64cb2105ee1754f62cc710d37c17be0fcc40ac97becfb6ff61854be72e95dc08"
+    },
+    "runs/2026-11-30_v7_rw_torso_prior/brief.md": {
+      "bytes": 636,
+      "sha256": "2ec0c98af6b40ca136a9f07a130f6f71ae0471276c9691bd4c91c875bb5bde89"
+    },
+    "runs/2026-11-30_v7_rw_torso_prior/evidence/execution.json": {
+      "bytes": 3001,
+      "sha256": "9e200883d08c1009c39490b2892df7c1ce98963cb595e76724d4b6329d267e1c"
+    },
+    "runs/2026-11-30_v7_rw_torso_prior/evidence/geometry_check.json": {
+      "bytes": 228,
+      "sha256": "2dcf544666fe32679cba6b0e83d0d917f1bb7939a67ef7f46b048e227febae6a"
+    },
+    "runs/2026-11-30_v7_rw_torso_prior/evidence/rw100.json": {
+      "bytes": 705024,
+      "sha256": "11326bf106fb33c31b24c9e030f9314578fbbb66284e3c757044a81d9acbddbc"
+    },
+    "runs/2026-11-30_v7_rw_torso_prior/evidence/training.json": {
+      "bytes": 1787,
+      "sha256": "0353bd21b117050ce175fe9756e9730e224f682098c41a5da23622c2b276f57d"
+    },
+    "runs/2026-11-30_v7_rw_torso_prior/evidence/video003.json": {
+      "bytes": 46927,
+      "sha256": "cee60b115d9ec42c63506f9bd6f58f860c9190f81d45208d78a54e62464ce1c6"
+    },
+    "runs/2026-11-30_v7_rw_torso_prior/fit_torso.py": {
+      "bytes": 7597,
+      "sha256": "04d935e22f37d2653d477bfd2a76b8f5f90013a154c816cb3dd2fa4e2b0a0f7a"
+    },
+    "runs/2026-11-30_v7_rw_torso_prior/prior.py": {
+      "bytes": 8231,
+      "sha256": "eac54d58afd2b5635f8da8244d59381af2e16f4d66cfb32a1570306996b4c2e3"
+    },
+    "runs/2026-11-30_v7_rw_torso_prior/report.md": {
+      "bytes": 5734,
+      "sha256": "4d16a886e9df0a2d59c6070364ab54300b9f827bfe13287fece9d6fb1d78e7f3"
+    },
+    "runs/2026-11-30_v7_rw_torso_prior/review.md": {
+      "bytes": 344,
+      "sha256": "f3786d130f4c8976314106052d7313e930c2cd78e1b1c04a7cdbd41beee9c979"
+    },
+    "runs/2026-11-30_v7_rw_torso_prior/run.sh": {
+      "bytes": 553,
+      "sha256": "11bcf3574e559661cd0b93be5dab104db82f0b3f0431b8e80aff9712be894ee6"
+    },
+    "runs/2026-11-30_v7_rw_torso_prior/score_torso.py": {
+      "bytes": 11888,
+      "sha256": "9738b03144353e77fd4120bb28ac37ae923fcc4431bc22789aef90fc235bd138"
+    }
+  },
+  "existing_unrelated_worktree_changes_excluded": true,
+  "all_files_below_50_mb": true,
+  "derived_jpegs_no_exif": true,
+  "no_absolute_development_paths_or_credentials_found": true,
+  "datasets_raw_images_videos_weights_arrays_raw_output_provenance_patches_excluded": true,
+  "scope": "This run only; manifest excludes the self-referential receipt.",
+  "commands": [
+    "git ls-remote origin refs/heads/main",
+    "git diff --cached --check",
+    "git diff --cached --name-only",
+    "git show :<FILE>"
+  ],
+  "exit_status": 0
+}

@@ -1,0 +1,73 @@
+{
+  "inputs_sha256": {
+    "samples": "9f2a17379bfbd9a306f6fddc0b3de0956eab2bd2006b0f5f1a3e0f4d18cf1d6d",
+    "metadata": "d2c2445f064b540a1bf73a4c5a9b721083a774d41cb75b6a3f502e09737c7618",
+    "splits": "9520d62440f9c310ab60c766161254e31ded2c609c0f6d4785845bfcc2ae9b50"
+  },
+  "bank_sha256": "c70f0178ec6154362f277446cd17aa29365fa1b09d7674706d297cd8f0992d18",
+  "sequence_cap": 32,
+  "neighbours": 128,
+  "min_sigma_deg": 12.0,
+  "train_sequences": 402,
+  "train_subjects": [
+    "S10",
+    "S12",
+    "S14",
+    "S16",
+    "S2",
+    "S4",
+    "S6",
+    "S7",
+    "S8"
+  ],
+  "validation_subjects": [
+    "S13",
+    "S15",
+    "S3",
+    "S5"
+  ],
+  "test_subjects": [
+    "S1",
+    "S11",
+    "S9"
+  ],
+  "training_pairs": 79705,
+  "validation_pairs": 30083,
+  "bank_pairs": 12706,
+  "stereo_max_twist_difference_deg": 5.721279833976774e-05,
+  "stereo_max_feature_difference": 1.060197951263664e-06,
+  "global_center_deg": -0.914576216347777,
+  "training_twist_quantiles_deg": [
+    -15.098061235835202,
+    -1.1386549545899352,
+    13.172375671317342
+  ],
+  "validation": {
+    "zero": {
+      "mae_deg": 6.211882767163276,
+      "p90_abs_deg": 13.911470721073968,
+      "sign_correct": 0,
+      "sign_total": 6322
+    },
+    "global_center": {
+      "mae_deg": 6.13697015958773,
+      "p90_abs_deg": 13.579171517888735,
+      "sign_correct": 4355,
+      "sign_total": 6322
+    },
+    "conditional": {
+      "mae_deg": 4.786879635379716,
+      "p90_abs_deg": 10.101264845981374,
+      "sign_correct": 5674,
+      "sign_total": 6322
+    },
+    "median_sigma_deg": 12.000000000000002,
+    "radius_quantiles": [
+      1.7703526160278933,
+      3.3601686717946424,
+      4.689234328766936
+    ]
+  },
+  "command": "bash runs/2026-11-30_v7_rw_torso_prior/run.sh prior",
+  "exit_status": 0
+}
