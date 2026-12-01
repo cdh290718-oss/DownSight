@@ -1,0 +1,14 @@
+{
+  "base": "66bf7cc8b98c378d07ce07dc92ff728b342f481c",
+  "runner": "bash runs/2026-12-01_video004_early_arm/run.sh <stage>",
+  "completed_stages": ["early_init", "measure_early_arm", "polish", "transfer_roll", "hands", "inspect_ninth", "forearm 8 0 1 2 3 4 5 6 7 9", "forearm 8 --control", "summarize"],
+  "completed_exit_status": 0,
+  "local_outputs": "<WORKSPACE>/outputs/video004_early_arm",
+  "failed_attempts": [
+    {"stage": "early_init", "exit_status": 1, "message": "Neutral elbow basis inverse check failed in float32. Recomputed the basis in float64 and reran."},
+    {"stage": "polish", "exit_status": 1, "message": "Four frame groups stopped on a conflicting legacy evaluate module name. Renamed the experiment module and reran all four groups."},
+    {"stage": "forearm, pair 09", "exit_status": 1, "message": "Receipt serialization rejected a NumPy float32. Converted the recorded angle to float, reran, and checked the local OBJ against the recomputed vertices."}
+  ],
+  "scope": "Ten fixed stereo pairs, CPU inference, no ground truth pose used to select. Experiment code and derived outputs only. Machine-specific paths have been redacted.",
+  "artifacts": "Per-frame JSON files contain keypoint residuals, relative and absolute surface metrics, candidate scores, selection and rejection statistics, and mesh hashes. Original data, pose arrays and OBJ archives stay local."
+}

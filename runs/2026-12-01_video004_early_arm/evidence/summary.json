@@ -1,0 +1,127 @@
+{
+  "aggregate": {
+    "original": {
+      "plane_deg": 31.06004594726602,
+      "body_px": 10.902544446536874,
+      "count": 762,
+      "deep": 619,
+      "sharp": 0
+    },
+    "control": {
+      "plane_deg": 28.867873203191337,
+      "body_px": 10.936909981575992,
+      "count": 697,
+      "deep": 527,
+      "sharp": 7
+    },
+    "hinge": {
+      "plane_deg": 28.075503208174375,
+      "body_px": 11.027280087691645,
+      "count": 674,
+      "deep": 505,
+      "sharp": 10
+    },
+    "hand_original": {
+      "plane_deg": 31.06004594726602,
+      "body_px": 10.902544446536874,
+      "count": 762,
+      "deep": 612,
+      "sharp": 33
+    },
+    "hand_selected": {
+      "plane_deg": 28.075503208174375,
+      "body_px": 11.027280087691645,
+      "count": 683,
+      "deep": 542,
+      "sharp": 35
+    }
+  },
+  "after_wilor_whole_mesh": {
+    "D v3": {
+      "total": 4820,
+      "hand_internal": 257,
+      "hand_external": 109
+    },
+    "Early hinge": {
+      "total": 4830,
+      "hand_internal": 257,
+      "hand_external": 109
+    }
+  },
+  "changed": [
+    "v004_01",
+    "v004_02",
+    "v004_03",
+    "v004_04",
+    "v004_05",
+    "v004_06",
+    "v004_08",
+    "v004_10"
+  ],
+  "observations": 18,
+  "palm_max_deg": 3.3415538633209483e-06,
+  "fit": {
+    "sources": {
+      "baseline": "a3ed3096cfb36568047a2cfaa1072655258ccc01e6f001cda96d6a4b61e00c67",
+      "prepared": "d26fea5277088b8ebdd217cc3f1af9358ae46eb7b378222de1924c1d656f1401",
+      "protocol": "de02f6e6dbd43246df944c98ebf150f726708d2dd4dc7558940c5804444efc22",
+      "cameras": [
+        "ed03f360490830791a5a17abf4c443d807b26b79111e45ed5b40791e001d7930",
+        "106498ed7cb27fcfd9842c7e7f12967ecae2bb8359a06aa991122ce9bf79f87d"
+      ],
+      "baseline_selection": "3b9e9508a994e62f14e02a635c10cea914eb87159c36779e665a019b1547c6b3"
+    },
+    "initialization_sha256": "dd3f4593664cf7e1c64ab95b7ff9d86b917fcc2dada81f7b898ae1722524c851",
+    "seeds": [
+      [
+        0,
+        0
+      ],
+      [
+        65,
+        -65
+      ],
+      [
+        -65,
+        65
+      ]
+    ],
+    "modes": [
+      "control",
+      "hinge"
+    ],
+    "steps": 1800,
+    "checkpoints": [
+      600,
+      1200,
+      1800
+    ],
+    "parameters_sha256": "3dc3f9b6fcff05c4cd5956e19854e9906ce09a52e1595b32e97b2413c8e7dcef",
+    "exit_status": 0
+  },
+  "twist_adopted": [
+    "v004_08",
+    "v004_09"
+  ],
+  "twist_aggregate": {
+    "original": {
+      "plane_deg": 31.06004594726602,
+      "body_px": 10.902544446536874,
+      "count": 762,
+      "deep": 612,
+      "sharp": 33
+    },
+    "final": {
+      "plane_deg": 17.95472444349426,
+      "body_px": 11.00119941002662,
+      "count": 592,
+      "deep": 468,
+      "sharp": 41
+    }
+  },
+  "twist_mesh": {
+    "total": 4471,
+    "hand_internal": 165,
+    "hand_external": 19
+  }
+}
