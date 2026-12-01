@@ -1,0 +1,22 @@
+{
+  "baseline_commit": "dc27078cdcf2832cc71b212bae71f2d5e21d161b",
+  "worktree": "Contains new diagnostic files and pre-existing unrelated changes. Existing changes are excluded from publication.",
+  "workspace": "<WORKSPACE>",
+  "case": "Video 004 v004_09 and adjacent synchronized timestamps",
+  "runner": "bash runs/2026-12-01_video004_arm_cause/run.sh",
+  "stages": [
+    {"args": ["sample"], "exit_status": 0, "result": "Extracted 12 synchronized neighboring pairs and confirmed the exact center pair against the archive."},
+    {"args": ["detect"], "exit_status": 1, "error": "FileNotFoundError: <OUTPUT>/evidence/frames.json", "result": "The archived detector reads its input manifest under evidence. The wrapper was corrected to write the sample manifest to that location before retrying."},
+    {"args": ["detect"], "exit_status": 0, "result": "Archived RW20000 detector inferred 24 images, retaining its weights and flip setting."},
+    {"args": ["diagnose"], "exit_status": 0, "result": "Verified both rotation mechanisms, projected detections and fixed-pose skin response."},
+    {"args": ["skin_dq"], "exit_status": 0, "result": "Compared LBS and DQ at the original joint rotations."},
+    {"args": ["temporal"], "exit_status": 0, "result": "Verified detector replay and measured 12 stereo timestamps."}
+  ],
+  "clean_output_replay": {
+    "output_variable": "DOWNSIGHT_ARM_AUDIT_RUN=video004_arm_cause_20261201_replay",
+    "stages": ["sample", "detect", "diagnose", "skin_dq", "temporal"],
+    "exit_status_by_stage": [0, 0, 0, 0, 0],
+    "verified": "All numerical evidence and image content matched the original execution. Renamed one boolean field in the diagnosis to state the two fixed endpoints explicitly."
+  },
+  "redaction": "Machine-specific paths are represented as <WORKSPACE> and <OUTPUT>. The full console and raw diagnostic intermediates stay in the workspace. The detector failure and retry are both listed."
+}

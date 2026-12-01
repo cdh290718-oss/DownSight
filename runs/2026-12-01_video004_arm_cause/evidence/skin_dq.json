@@ -1,0 +1,144 @@
+{
+  "standard": {
+    "loss": 0.042020839402898254,
+    "feasible": true,
+    "terms": {
+      "dv3": 0.005654642358422279,
+      "collision": 303.05164203729976,
+      "shape": 0.0,
+      "hinge": 35.08300149789804
+    },
+    "pixels": {
+      "body_px": 9.444089232313111,
+      "shoulder_px": 6.5225191079502,
+      "elbow_px": 9.914696344534088,
+      "wrist_px": 3.556375160433141,
+      "n": 24,
+      "sum_sq_px": 2140.579714269419
+    },
+    "shoulder": {
+      "left": {
+        "count": 76,
+        "arm_trunk": 69,
+        "deep_count": 58,
+        "max_depth_mm": 5.9429011849500295,
+        "depth_above_mm": 115.2777916248229,
+        "unique_contact_area_mm2": 5521.442221610983,
+        "deep_contact_area_mm2": 4342.880607681111,
+        "stretch_p95_pct": 27.12210368869612,
+        "compression_p95_pct": 29.87233910268696,
+        "fold_p95_deg": 35.67096719347621,
+        "new_sharp_edges": 0
+      },
+      "right": {
+        "count": 93,
+        "arm_trunk": 82,
+        "deep_count": 85,
+        "max_depth_mm": 5.566102904484617,
+        "depth_above_mm": 142.80800389794945,
+        "unique_contact_area_mm2": 7449.370273000449,
+        "deep_contact_area_mm2": 6932.087476895849,
+        "stretch_p95_pct": 43.67713595300082,
+        "compression_p95_pct": 26.36588191531818,
+        "fold_p95_deg": 31.780253955102623,
+        "new_sharp_edges": 0
+      }
+    },
+    "elbow": {
+      "left": {
+        "flexion_deg": -72.65275326196787,
+        "side_bend_deg": -60.92908568740677,
+        "twist_deg": -21.791172392050076,
+        "hinge_to_stereo_plane_deg": 114.32966972069855
+      },
+      "right": {
+        "flexion_deg": -72.4305660041159,
+        "side_bend_deg": -55.76686566634826,
+        "twist_deg": -11.130239211559653,
+        "hinge_to_stereo_plane_deg": 125.55192522107896
+      }
+    },
+    "arm_motion_mm": 0.0,
+    "wrist_orientation_change_deg": {
+      "left": 0.0,
+      "right": 0.0
+    }
+  },
+  "dq": {
+    "loss": 0.044275142999991406,
+    "feasible": true,
+    "terms": {
+      "dv3": 0.005654642358422279,
+      "collision": 271.98791455550906,
+      "shape": 0.4984959079090032,
+      "hinge": 35.08300149789804
+    },
+    "pixels": {
+      "body_px": 9.444089232313111,
+      "shoulder_px": 6.5225191079502,
+      "elbow_px": 9.914696344534088,
+      "wrist_px": 3.556375160433141,
+      "n": 24,
+      "sum_sq_px": 2140.579714269419
+    },
+    "shoulder": {
+      "left": {
+        "count": 80,
+        "arm_trunk": 59,
+        "deep_count": 54,
+        "max_depth_mm": 4.408959144404013,
+        "depth_above_mm": 69.28556839633208,
+        "unique_contact_area_mm2": 5216.126980864117,
+        "deep_contact_area_mm2": 3954.7863576923273,
+        "stretch_p95_pct": 32.01154294640778,
+        "compression_p95_pct": 37.358785043293864,
+        "fold_p95_deg": 36.0512477016314,
+        "new_sharp_edges": 25
+      },
+      "right": {
+        "count": 101,
+        "arm_trunk": 81,
+        "deep_count": 74,
+        "max_depth_mm": 6.39911038983481,
+        "depth_above_mm": 103.09192983615695,
+        "unique_contact_area_mm2": 8617.963874012556,
+        "deep_contact_area_mm2": 6938.573629284661,
+        "stretch_p95_pct": 53.16259348721748,
+        "compression_p95_pct": 30.8106527296786,
+        "fold_p95_deg": 42.463601654957955,
+        "new_sharp_edges": 42
+      }
+    },
+    "elbow": {
+      "left": {
+        "flexion_deg": -72.65275326196787,
+        "side_bend_deg": -60.92908568740677,
+        "twist_deg": -21.791172392050076,
+        "hinge_to_stereo_plane_deg": 114.32966972069855
+      },
+      "right": {
+        "flexion_deg": -72.4305660041159,
+        "side_bend_deg": -55.76686566634826,
+        "twist_deg": -11.130239211559653,
+        "hinge_to_stereo_plane_deg": 125.55192522107896
+      }
+    },
+    "arm_motion_mm": 0.0,
+    "wrist_orientation_change_deg": {
+      "left": 0.0,
+      "right": 0.0
+    }
+  },
+  "single_bone_max_error_m": 7.771561172376096e-16,
+  "max_mesh_shift_mm": 28.823226532779422,
+  "identical_joint_matrices_and_centers": true,
+  "asset": {
+    "file": "assets/same_rotations_lbs_vs_dq.jpg",
+    "sha256": "428349374adf23dee2c0b0f97987d5af960c769309988db3d654a4b094e98f0c",
+    "size": [
+      700,
+      1024
+    ]
+  },
+  "exit_status": 0
+}

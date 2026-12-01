@@ -1,0 +1,99 @@
+{
+  "remote_base": "dc27078cdcf2832cc71b212bae71f2d5e21d161b",
+  "outgoing_commits_before_experiment": 0,
+  "files": {
+    "runs/2026-12-01_video004_arm_cause/assets/fixed_centres_rolls.jpg": {
+      "bytes": 189844,
+      "sha256": "1db167262e1fe2f4d10c6df57dba3d4f1aa4c6b33c6ef3996f3be3b6a3e1d2a9"
+    },
+    "runs/2026-12-01_video004_arm_cause/assets/fixed_rotations_skin_response.jpg": {
+      "bytes": 83422,
+      "sha256": "3ffc7c560cfa9a198fe3690817df9592a16d8e68720086f47928a97c4206a1e2"
+    },
+    "runs/2026-12-01_video004_arm_cause/assets/same_rotations_lbs_vs_dq.jpg": {
+      "bytes": 85769,
+      "sha256": "428349374adf23dee2c0b0f97987d5af960c769309988db3d654a4b094e98f0c"
+    },
+    "runs/2026-12-01_video004_arm_cause/assets/v004_09_detections_and_fit.jpg": {
+      "bytes": 199764,
+      "sha256": "fb3491362658b1652a3fc4a98fa8dead470798a2c090f3c8fa18bd8a08939d2b"
+    },
+    "runs/2026-12-01_video004_arm_cause/assets/v004_09_motion_window.jpg": {
+      "bytes": 302941,
+      "sha256": "57f815adbda84ad1502ef71002aa0bda3188e13d5fa6dacac02d1961d1301c7c"
+    },
+    "runs/2026-12-01_video004_arm_cause/audit_helpers.py": {
+      "bytes": 4129,
+      "sha256": "9f2250c65434cace4e067f9b4217f1440acf34b945272754631a8c9e7bcd3902"
+    },
+    "runs/2026-12-01_video004_arm_cause/brief.md": {
+      "bytes": 422,
+      "sha256": "74386cba85fec4965c0c6c0ada361d93a7c60a2b5703c56bdc4de3f080424502"
+    },
+    "runs/2026-12-01_video004_arm_cause/detect.py": {
+      "bytes": 561,
+      "sha256": "120348cc3de4f3546113aa73ddcec3a798adfe76b3643350a0bd95e9dc1e252c"
+    },
+    "runs/2026-12-01_video004_arm_cause/diagnose.py": {
+      "bytes": 8436,
+      "sha256": "e91ba2fc3dd503dcbdde9b478add4363e5f9e305937c7c165bff14189319dc24"
+    },
+    "runs/2026-12-01_video004_arm_cause/evidence/diagnosis.json": {
+      "bytes": 209822,
+      "sha256": "1b75361bd04e77184ce3bbb78d070f3767b38427e7ec23070eb73379757b51c6"
+    },
+    "runs/2026-12-01_video004_arm_cause/evidence/execution.json": {
+      "bytes": 1942,
+      "sha256": "1be05f09883b29b3b14957930977cada13ba2a198375ebd4d185d732eaaf07c0"
+    },
+    "runs/2026-12-01_video004_arm_cause/evidence/frames.json": {
+      "bytes": 5729,
+      "sha256": "fdda3e8f110af9de8b423270048ebe14ad782dd511d79a7c218c1a390ba50fa7"
+    },
+    "runs/2026-12-01_video004_arm_cause/evidence/skin_dq.json": {
+      "bytes": 4261,
+      "sha256": "cd796de2153c3bca3243a18c313b872e3d0584b8ce7ad58181465b5fb32c5763"
+    },
+    "runs/2026-12-01_video004_arm_cause/evidence/temporal.json": {
+      "bytes": 53668,
+      "sha256": "87901112644f8cfc976532566463a4468e529bad0c30eb3dac71b66590b3a53d"
+    },
+    "runs/2026-12-01_video004_arm_cause/report.md": {
+      "bytes": 5304,
+      "sha256": "38ffac41008b07dc2610b55cffe116c026b74f77ad2618ef672e25aea0ce6716"
+    },
+    "runs/2026-12-01_video004_arm_cause/review.md": {
+      "bytes": 308,
+      "sha256": "f2be69214317afe9e83db7be0fd1b4916b3f3a82117202db8c25b7e914dc2957"
+    },
+    "runs/2026-12-01_video004_arm_cause/run.sh": {
+      "bytes": 895,
+      "sha256": "9a2fe4bad225d60c1029ef0df123dc97194da274c7b2e18476f833d2d37f2c58"
+    },
+    "runs/2026-12-01_video004_arm_cause/sample.py": {
+      "bytes": 2875,
+      "sha256": "1b0f48f229a9cdcad8f7eb42699071665334f0ba6e11c86042d6657deb5ce3cf"
+    },
+    "runs/2026-12-01_video004_arm_cause/skin_dq.py": {
+      "bytes": 2845,
+      "sha256": "6e38d9efe0cef6b3aa7105e530c546b28408585f5f7f592d9dd64015307f5982"
+    },
+    "runs/2026-12-01_video004_arm_cause/temporal.py": {
+      "bytes": 6082,
+      "sha256": "5274ffc4ff663e26fcab08db4d5e1ba18b3b18a6edd8cc05f531d370bc41e3e5"
+    }
+  },
+  "existing_unrelated_worktree_changes_excluded": true,
+  "all_files_below_50_mb": true,
+  "derived_jpegs_no_exif": true,
+  "no_absolute_development_paths_or_credentials_found": true,
+  "datasets_raw_images_videos_weights_arrays_raw_output_provenance_patches_excluded": true,
+  "scope": "This run only; manifest excludes the self-referential receipt.",
+  "commands": [
+    "git ls-remote origin refs/heads/main",
+    "git diff --cached --check",
+    "git diff --cached --name-only",
+    "git show :<FILE>"
+  ],
+  "exit_status": 0
+}
