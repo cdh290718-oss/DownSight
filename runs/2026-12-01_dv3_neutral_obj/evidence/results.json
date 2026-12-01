@@ -1,0 +1,177 @@
+{
+  "frame": "v004_09",
+  "vertices": 10475,
+  "faces": 20908,
+  "neutral_body_betas_zero": true,
+  "neutral_body_pose_zero": true,
+  "flat_hand_mean": false,
+  "neutral_template_joint_max_gap_mm": 2.60770320892334e-05,
+  "arms_mm": {
+    "neutral": {
+      "L": [
+        267.557254784136,
+        253.06647273262905
+      ],
+      "R": [
+        274.87139386988576,
+        249.77927549338807
+      ]
+    },
+    "initial": {
+      "L": [
+        267.5572410189082,
+        253.06650561651244
+      ],
+      "R": [
+        274.8713577928729,
+        249.779188622519
+      ]
+    },
+    "adam_best": {
+      "L": [
+        267.5572302323987,
+        253.06651323494117
+      ],
+      "R": [
+        274.87141605641403,
+        249.77922888927918
+      ]
+    },
+    "dv3": {
+      "L": [
+        267.5572302323987,
+        253.06651323494117
+      ],
+      "R": [
+        274.87141605641403,
+        249.77922888927918
+      ]
+    }
+  },
+  "arm_length_max_change_mm": 8.687086906888908e-05,
+  "elbow_bending_deg": {
+    "neutral": {
+      "L": 22.699381841598047,
+      "R": 6.900923013466569
+    },
+    "initial": {
+      "L": 22.699385396311126,
+      "R": 6.90093232889513
+    },
+    "adam_best": {
+      "L": 58.97173066626695,
+      "R": 73.45795032894492
+    },
+    "dv3": {
+      "L": 58.97173066626695,
+      "R": 73.45795032894492
+    }
+  },
+  "shoulder_intersection_pairs": {
+    "neutral": 0,
+    "initial": 0,
+    "adam_best": 169,
+    "dv3": 169
+  },
+  "arm_reprojection_px": {
+    "initial": {
+      "cam3": {
+        "R_Shoulder": 12.516627983413454,
+        "R_Elbow": 181.65486446680606,
+        "R_Wrist": 427.95066638694635,
+        "L_Shoulder": 11.175590473904636,
+        "L_Elbow": 184.02897138117984,
+        "L_Wrist": 480.1993508061139
+      },
+      "cam4": {
+        "R_Shoulder": 13.638192681257163,
+        "R_Elbow": 238.93125330282365,
+        "R_Wrist": 524.317938048946,
+        "L_Shoulder": 7.7206086403456045,
+        "L_Elbow": 169.42797466962315,
+        "L_Wrist": 406.82129362922325
+      }
+    },
+    "adam_best": {
+      "cam3": {
+        "R_Shoulder": 7.38132353631025,
+        "R_Elbow": 3.2467997589391007,
+        "R_Wrist": 5.499524788071431,
+        "L_Shoulder": 8.339441382420565,
+        "L_Elbow": 5.526933641317521,
+        "L_Wrist": 2.161800313173297
+      },
+      "cam4": {
+        "R_Shoulder": 6.462590452132739,
+        "R_Elbow": 15.486299923246888,
+        "R_Wrist": 2.420965400859473,
+        "L_Shoulder": 2.0923221760474413,
+        "L_Elbow": 10.59667535025814,
+        "L_Wrist": 3.1324379361076584
+      }
+    },
+    "dv3": {
+      "cam3": {
+        "R_Shoulder": 7.38132353631025,
+        "R_Elbow": 3.2467997589391007,
+        "R_Wrist": 5.499524788071431,
+        "L_Shoulder": 8.339441382420565,
+        "L_Elbow": 5.526933641317521,
+        "L_Wrist": 2.161800313173297
+      },
+      "cam4": {
+        "R_Shoulder": 6.462590452132739,
+        "R_Elbow": 15.486299923246888,
+        "R_Wrist": 2.420965400859473,
+        "L_Shoulder": 2.0923221760474413,
+        "L_Elbow": 10.59667535025814,
+        "L_Wrist": 3.1324379361076584
+      }
+    }
+  },
+  "chosen_dv3": "baseline",
+  "init_head_residual_mm": 3.635594461174756e-05,
+  "neutral_vs_raw_template_max_vertex_difference_mm": 71.40820834251976,
+  "sources": {
+    "initialization_sha256": "dd3f4593664cf7e1c64ab95b7ff9d86b917fcc2dada81f7b898ae1722524c851",
+    "adam_archive_sha256": "0139b6a93d9c9bf07b1f2a8f8fe2944a99a13b8eb2437ce66cbf39f369fd3890",
+    "input_sha256": "d26fea5277088b8ebdd217cc3f1af9358ae46eb7b378222de1924c1d656f1401",
+    "body_fit_sha256": "a3ed3096cfb36568047a2cfaa1072655258ccc01e6f001cda96d6a4b61e00c67"
+  },
+  "obj": {
+    "neutral": {
+      "file": "dv3_neutral.obj",
+      "sha256": "b922fcda3d70e049e61543d1b5793bcd73a14b2c4a075a70ceedd0e5c5385751",
+      "max_readback_error_m": 4.999809247174802e-10
+    },
+    "initial": {
+      "file": "v004_09_before_projection_fit.obj",
+      "sha256": "e938aa48da8c25d5b1a66796ca7de3fdb7807265094ab87f4bb1ed981808853a",
+      "max_readback_error_m": 4.999752278855851e-10
+    },
+    "dv3": {
+      "file": "v004_09_original_dv3.obj",
+      "sha256": "4216578e71ed1a4fa97d337fc4d7e2324083b97b6a27af3b9b49026dd56b73bd",
+      "max_readback_error_m": 4.999944624994868e-10
+    }
+  },
+  "assets": {
+    "neutral": {
+      "file": "assets/dv3_neutral.jpg",
+      "sha256": "38fe2659debeebf8a09d9a7a724e1e56fa88f0a7d0d684e1ac2105dc11910e11",
+      "size": [
+        1050,
+        512
+      ]
+    },
+    "stages": {
+      "file": "assets/v004_09_fit_stages.jpg",
+      "sha256": "46a9166de458b60ebda8a6111410b9ec6a474681e3c1805787de8a2215c60ec0",
+      "size": [
+        1050,
+        1024
+      ]
+    }
+  },
+  "exit_status": 0
+}

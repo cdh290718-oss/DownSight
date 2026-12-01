@@ -1,0 +1,55 @@
+{
+  "remote_base": "dcf7acf2e1bed41c83d4ee35d0f0c5c3d2f9ea28",
+  "outgoing_commits_before_experiment": 0,
+  "files": {
+    "runs/2026-12-01_dv3_neutral_obj/assets/dv3_neutral.jpg": {
+      "bytes": 53708,
+      "sha256": "38fe2659debeebf8a09d9a7a724e1e56fa88f0a7d0d684e1ac2105dc11910e11"
+    },
+    "runs/2026-12-01_dv3_neutral_obj/assets/v004_09_fit_stages.jpg": {
+      "bytes": 126403,
+      "sha256": "46a9166de458b60ebda8a6111410b9ec6a474681e3c1805787de8a2215c60ec0"
+    },
+    "runs/2026-12-01_dv3_neutral_obj/brief.md": {
+      "bytes": 359,
+      "sha256": "6411262583a43ed524458e8460aea9cc071841cb81ed3f0f7518c08e27f2048e"
+    },
+    "runs/2026-12-01_dv3_neutral_obj/evidence/execution.json": {
+      "bytes": 1056,
+      "sha256": "dfc25f8838caa02645fb5d63052611dafd64d1b546ca5d3575007e8c5fd70d8b"
+    },
+    "runs/2026-12-01_dv3_neutral_obj/evidence/results.json": {
+      "bytes": 4724,
+      "sha256": "eaab2e4a813f8d1443f01195deea38a66e826eb74d25df0916a52970be0abff3"
+    },
+    "runs/2026-12-01_dv3_neutral_obj/render_obj.py": {
+      "bytes": 9351,
+      "sha256": "011032f0b4f219b6736c0d0af617d1db69a65c53d1e3bb7c93eb96564ea221da"
+    },
+    "runs/2026-12-01_dv3_neutral_obj/report.md": {
+      "bytes": 2485,
+      "sha256": "747ee5a60b35fe2062a4252ae08720e783791016884006a9448ffe88b950c819"
+    },
+    "runs/2026-12-01_dv3_neutral_obj/review.md": {
+      "bytes": 186,
+      "sha256": "172cba6760b9aceab239ff4ab5c9cf5b3508639c542fc5e67f25b6f8a4e1f708"
+    },
+    "runs/2026-12-01_dv3_neutral_obj/run.sh": {
+      "bytes": 548,
+      "sha256": "4946641eec1e3be6287cbfa9470377476b2a62ca73de10bfbb7399f01d4c37c8"
+    }
+  },
+  "existing_unrelated_worktree_changes_excluded": true,
+  "all_files_below_50_mb": true,
+  "derived_jpegs_no_exif": true,
+  "no_absolute_development_paths_or_credentials_found": true,
+  "datasets_raw_images_videos_weights_arrays_raw_output_provenance_patches_excluded": true,
+  "scope": "This run only; manifest excludes the self-referential receipt.",
+  "commands": [
+    "git ls-remote origin refs/heads/main",
+    "git diff --cached --check",
+    "git diff --cached --name-only",
+    "git show :<FILE>"
+  ],
+  "exit_status": 0
+}

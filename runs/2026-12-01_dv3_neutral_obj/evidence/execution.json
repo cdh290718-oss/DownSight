@@ -1,0 +1,32 @@
+{
+  "execution_head": "dcf7acf2e1bed41c83d4ee35d0f0c5c3d2f9ea28",
+  "worktree_dirty": true,
+  "command": "bash runs/2026-12-01_dv3_neutral_obj/run.sh",
+  "cpu": true,
+  "model": {
+    "identifier": "SMPLX_NEUTRAL.npz",
+    "sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+    "template_equal_to_loaded_layer": true
+  },
+  "adam_checkpoint_equals_selected": {
+    "body_pose": true,
+    "betas": true,
+    "global0": true,
+    "delta": true,
+    "translation": true
+  },
+  "results_sha256": "eaab2e4a813f8d1443f01195deea38a66e826eb74d25df0916a52970be0abff3",
+  "images_verified": 2,
+  "objs_verified": 3,
+  "verification_retry": {
+    "first_exit_status": 1,
+    "error": "ModuleNotFoundError: No module named 'config'",
+    "recovery": "Set up the backend before importing its config."
+  },
+  "warnings": [
+    "MMCV release warning from <BODY_ENV>.",
+    "SMPL backend reports ten shape coefficients."
+  ],
+  "redaction": "Machine paths and raw log omitted. Exact inputs are identified by their hashes.",
+  "exit_status": 0
+}
