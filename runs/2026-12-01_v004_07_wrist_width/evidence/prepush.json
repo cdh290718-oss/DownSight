@@ -1,0 +1,51 @@
+{
+  "remote_base": "23767930ce38be95e3ea27e0c68c20e5a1a929bd",
+  "outgoing_commits_before_experiment": 0,
+  "files": {
+    "runs/2026-12-01_v004_07_wrist_width/assets/wrist_comparison.jpg": {
+      "bytes": 341898,
+      "sha256": "c06dc07a8a9f4f798858566ac388cac3755d5811cfa84234d34a9ee3c0d72d1a"
+    },
+    "runs/2026-12-01_v004_07_wrist_width/brief.md": {
+      "bytes": 290,
+      "sha256": "c495e5c7c80efc2966182486e24e2ad72770c78b76ef2368c6fb709743dc487c"
+    },
+    "runs/2026-12-01_v004_07_wrist_width/evidence/execution.json": {
+      "bytes": 954,
+      "sha256": "b9c7e3b43633e51e3cce0de6209d6ebd583964a23db315be49fdf916938f11ba"
+    },
+    "runs/2026-12-01_v004_07_wrist_width/evidence/results.json": {
+      "bytes": 22058,
+      "sha256": "07f74c3215c053cddc9971c6b4de285ada9f17ba4a858eccc275789e47af7334"
+    },
+    "runs/2026-12-01_v004_07_wrist_width/report.md": {
+      "bytes": 2783,
+      "sha256": "5404b9251c713374b32e7738e6a7ead3851112ccc75fa9097be715201e82dcf5"
+    },
+    "runs/2026-12-01_v004_07_wrist_width/review.md": {
+      "bytes": 218,
+      "sha256": "45afedb1a426e09496461cbec438d264acc74229cdbcc0409c203ae672e82d8e"
+    },
+    "runs/2026-12-01_v004_07_wrist_width/run.sh": {
+      "bytes": 531,
+      "sha256": "b8c20553011d0d8bf721cc227a643f0754f4b5bf42f1d0b5a356ac8a7d14fdc6"
+    },
+    "runs/2026-12-01_v004_07_wrist_width/wrist.py": {
+      "bytes": 10061,
+      "sha256": "f825fd02a3e3df27e422c4c53d190ae03a19ffef732efaef995d832723ea061e"
+    }
+  },
+  "existing_unrelated_worktree_changes_excluded": true,
+  "all_files_below_50_mb": true,
+  "derived_jpegs_no_exif": true,
+  "no_absolute_development_paths_or_credentials_found": true,
+  "datasets_raw_images_videos_weights_arrays_raw_output_provenance_patches_excluded": true,
+  "scope": "This run only; manifest excludes the self-referential receipt.",
+  "commands": [
+    "git ls-remote origin refs/heads/main",
+    "git diff --cached --check",
+    "git diff --cached --name-only",
+    "git show :<FILE>"
+  ],
+  "exit_status": 0
+}

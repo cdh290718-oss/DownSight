@@ -1,0 +1,13 @@
+{
+  "baseline": "23767930ce38be95e3ea27e0c68c20e5a1a929bd",
+  "command": "bash runs/2026-12-01_v004_07_wrist_width/run.sh",
+  "scope": "One archived stereo pair. CPU. Baseline image hashes and exact mesh roundtrip matched their archived receipts.",
+  "passes": [
+    {"scope": "Before and after native WiLoR", "exit_status": 0},
+    {"scope": "Initial compensated rotation sweep with all elbow bounds", "exit_status": 0, "details": "The original side bend was already outside the nominal angle limit. All axial variants held that angle and thus failed the full elbow bounds."},
+    {"scope": "Fixed elbow direction and bounded forearm twist", "exit_status": 0},
+    {"scope": "Compensated rotation with whole mesh collision checks", "exit_status": 0}
+  ],
+  "local_out": "<WORKSPACE>/outputs/v004_07_wrist_width",
+  "redaction": "Machine paths and full logs stay in the workspace. Source photos, model parameters and original OBJ are not distributed."
+}
