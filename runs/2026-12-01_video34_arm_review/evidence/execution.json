@@ -1,0 +1,66 @@
+{
+  "baseline": "664dac0113f564dabbb74500fd131359b81cc54a",
+  "runner": "bash runs/2026-12-01_video34_arm_review/run.sh",
+  "stages": [
+    {
+      "args": [
+        "v003_04"
+      ],
+      "exit_status": 0
+    },
+    {
+      "args": [
+        "v004_07"
+      ],
+      "exit_status": 0
+    },
+    {
+      "args": [
+        "v003_07"
+      ],
+      "exit_status": 0
+    },
+    {
+      "args": [
+        "v003_07",
+        "--anchor"
+      ],
+      "exit_status": 0
+    },
+    {
+      "command": "PYTHONPATH=<WORKSPACE> python -B runs/2026-12-01_video34_arm_review/crop_hands.py",
+      "exit_status": 0
+    }
+  ],
+  "reruns": [
+    {
+      "reason": "An initial experiment passed native wrist indices to an interface taking side indices. Global wrist verification detected the mismatch. The corrected selector uses side indices and rejects residual palm error.",
+      "discarded_v003_04_palm_error_deg": {
+        "left": 2.3247473506791827e-14,
+        "right": 35.000000000000014
+      }
+    },
+    {
+      "reason": "Used the previous v003_07 early body with the original palms and tried compensating forearm rotations. The initial maximum displacement of 0.30 mm across the full hand failed. The final pass keeps wrist centers within 0.30 mm and allows full hand joint drift up to 1 mm.",
+      "strict_shortlist_candidates": 99,
+      "strict_adopted": null
+    },
+    {
+      "reason": "An initial crop invocation lacked the repository package path. The rerun set PYTHONPATH.",
+      "initial_exit_status": 1
+    }
+  ],
+  "v003_04_earlier_fit_shoulder_px": {
+    "original": 2.748873055939708,
+    "hinge_0_600": 11.64907734492281,
+    "hinge_0_1200": 10.56979923912745,
+    "hinge_0_1800": 10.170088065459309,
+    "hinge_1_600": 6.648187666184543,
+    "hinge_1_1200": 5.210652598404144,
+    "hinge_1_1800": 4.516246897280172,
+    "hinge_2_600": 8.269426922312306,
+    "hinge_2_1200": 5.740448254479616,
+    "hinge_2_1800": 4.9512428006421025
+  },
+  "publication_scope": "CPU. Inputs verified against archived pose, image and original-mesh SHA-256 receipts. Development path redacted. Original capture, weights and OBJ files remain in <WORKSPACE>/outputs."
+}
