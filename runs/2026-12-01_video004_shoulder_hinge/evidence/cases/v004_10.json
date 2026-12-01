@@ -1,0 +1,1688 @@
+{
+  "pair": "v004_10",
+  "variants": {
+    "original": {
+      "loss": 0.01629960147582425,
+      "feasible": true,
+      "terms": {
+        "dv3": 0.005358277354389429,
+        "collision": 85.88793830374195,
+        "shape": 0.0,
+        "hinge": 0.4616520181714808
+      },
+      "pixels": {
+        "body_px": 9.319233766557218,
+        "shoulder_px": 8.882902858976818,
+        "elbow_px": 6.184282284136762,
+        "wrist_px": 2.8014158241578984,
+        "n": 24,
+        "sum_sq_px": 2084.3548318977655
+      },
+      "shoulder": {
+        "left": {
+          "count": 29,
+          "arm_trunk": 25,
+          "deep_count": 24,
+          "max_depth_mm": 3.5360041420916852,
+          "depth_above_mm": 24.41909050121412,
+          "unique_contact_area_mm2": 4271.8746366157575,
+          "deep_contact_area_mm2": 3281.6112972769342,
+          "stretch_p95_pct": 41.09947953966109,
+          "compression_p95_pct": 28.420098069435817,
+          "fold_p95_deg": 27.075126660935815,
+          "new_sharp_edges": 0
+        },
+        "right": {
+          "count": 36,
+          "arm_trunk": 27,
+          "deep_count": 21,
+          "max_depth_mm": 2.232796495751343,
+          "depth_above_mm": 11.529028297160917,
+          "unique_contact_area_mm2": 4560.530426535069,
+          "deep_contact_area_mm2": 3441.6088750635668,
+          "stretch_p95_pct": 34.09769102248688,
+          "compression_p95_pct": 21.838550564459737,
+          "fold_p95_deg": 26.12790494671131,
+          "new_sharp_edges": 0
+        }
+      },
+      "elbow": {
+        "left": {
+          "flexion_deg": 6.16306293468005,
+          "side_bend_deg": -30.491198585342467,
+          "twist_deg": 26.801095100127544,
+          "hinge_to_stereo_plane_deg": 32.08868288093355
+        },
+        "right": {
+          "flexion_deg": 19.31031845886794,
+          "side_bend_deg": -6.4579999106585975,
+          "twist_deg": -15.244099411921429,
+          "hinge_to_stereo_plane_deg": 8.580779964662243
+        }
+      },
+      "wrist_angle_to_wilor_deg": {},
+      "whole_mesh": {
+        "total": 385,
+        "hand_internal": 0,
+        "hand_external": 0
+      }
+    },
+    "body_without_hinge": {
+      "loss": 0.00971851845662102,
+      "feasible": true,
+      "terms": {
+        "dv3": 0.00546802906319499,
+        "collision": 30.83844001770892,
+        "shape": 0.0156873607019338,
+        "hinge": 0.26300237300200313
+      },
+      "pixels": {
+        "body_px": 9.411315194941357,
+        "shoulder_px": 9.423502387700715,
+        "elbow_px": 6.200569570920362,
+        "wrist_px": 2.8457327973102275,
+        "n": 24,
+        "sum_sq_px": 2125.748488764818
+      },
+      "shoulder": {
+        "left": {
+          "count": 20,
+          "arm_trunk": 19,
+          "deep_count": 10,
+          "max_depth_mm": 2.008749581978251,
+          "depth_above_mm": 10.022058314460935,
+          "unique_contact_area_mm2": 3024.9064587262837,
+          "deep_contact_area_mm2": 1979.8561502672565,
+          "stretch_p95_pct": 41.29932297851073,
+          "compression_p95_pct": 29.977973840090456,
+          "fold_p95_deg": 25.32304412580119,
+          "new_sharp_edges": 1
+        },
+        "right": {
+          "count": 25,
+          "arm_trunk": 22,
+          "deep_count": 12,
+          "max_depth_mm": 3.462856730316836,
+          "depth_above_mm": 10.755784358360431,
+          "unique_contact_area_mm2": 3588.5023024749435,
+          "deep_contact_area_mm2": 2050.4563351946827,
+          "stretch_p95_pct": 37.19343928046723,
+          "compression_p95_pct": 22.439858755393004,
+          "fold_p95_deg": 26.914718579976448,
+          "new_sharp_edges": 3
+        }
+      },
+      "elbow": {
+        "left": {
+          "flexion_deg": 7.558378604477298,
+          "side_bend_deg": -28.0336395497251,
+          "twist_deg": -59.60725421997868,
+          "hinge_to_stereo_plane_deg": 26.83156999957073
+        },
+        "right": {
+          "flexion_deg": 17.745440224362145,
+          "side_bend_deg": -4.924843113274688,
+          "twist_deg": -1.8885679833108115,
+          "hinge_to_stereo_plane_deg": 10.81059054259466
+        }
+      },
+      "wrist_angle_to_wilor_deg": {},
+      "whole_mesh": {
+        "total": 360,
+        "hand_internal": 0,
+        "hand_external": 0
+      }
+    },
+    "body_with_hinge": {
+      "loss": 0.009428209023896728,
+      "feasible": true,
+      "terms": {
+        "dv3": 0.005510115530341864,
+        "collision": 28.557832414107256,
+        "shape": 0.018791447854516103,
+        "hinge": 0.19320453062385423
+      },
+      "pixels": {
+        "body_px": 9.461636951024364,
+        "shoulder_px": 9.709834708094142,
+        "elbow_px": 6.256635286872293,
+        "wrist_px": 2.760362440658797,
+        "n": 24,
+        "sum_sq_px": 2148.541771031751
+      },
+      "shoulder": {
+        "left": {
+          "count": 22,
+          "arm_trunk": 21,
+          "deep_count": 9,
+          "max_depth_mm": 2.0243163051420634,
+          "depth_above_mm": 9.598093081938266,
+          "unique_contact_area_mm2": 3371.1696247144205,
+          "deep_contact_area_mm2": 1802.2842010029442,
+          "stretch_p95_pct": 41.466008041210635,
+          "compression_p95_pct": 29.94029069244648,
+          "fold_p95_deg": 25.299702294006313,
+          "new_sharp_edges": 1
+        },
+        "right": {
+          "count": 25,
+          "arm_trunk": 22,
+          "deep_count": 11,
+          "max_depth_mm": 3.523952461835702,
+          "depth_above_mm": 11.128427999719783,
+          "unique_contact_area_mm2": 3503.50804842063,
+          "deep_contact_area_mm2": 1832.7820312746524,
+          "stretch_p95_pct": 37.238694722680556,
+          "compression_p95_pct": 22.198071130509923,
+          "fold_p95_deg": 27.027650982686545,
+          "new_sharp_edges": 3
+        }
+      },
+      "elbow": {
+        "left": {
+          "flexion_deg": 8.011572161371639,
+          "side_bend_deg": -26.473532764858987,
+          "twist_deg": -67.42183139221186,
+          "hinge_to_stereo_plane_deg": 25.8338906958698
+        },
+        "right": {
+          "flexion_deg": 17.68312212011776,
+          "side_bend_deg": -4.907308762802964,
+          "twist_deg": -0.801861107409711,
+          "hinge_to_stereo_plane_deg": 10.84664145554407
+        }
+      },
+      "wrist_angle_to_wilor_deg": {},
+      "whole_mesh": {
+        "total": 372,
+        "hand_internal": 0,
+        "hand_external": 0
+      }
+    },
+    "wilor_direct": {
+      "loss": 0.017574122578187114,
+      "feasible": true,
+      "terms": {
+        "dv3": 0.005374327767640352,
+        "collision": 95.21760639062498,
+        "shape": 0.011575876557164827,
+        "hinge": 0.4616520181714808
+      },
+      "pixels": {
+        "body_px": 9.319233766557218,
+        "shoulder_px": 8.882902858976818,
+        "elbow_px": 6.184282284136762,
+        "wrist_px": 2.8014158241578984,
+        "n": 24,
+        "sum_sq_px": 2084.3548318977655
+      },
+      "shoulder": {
+        "left": {
+          "count": 29,
+          "arm_trunk": 28,
+          "deep_count": 27,
+          "max_depth_mm": 3.1344263088098683,
+          "depth_above_mm": 21.346427910410473,
+          "unique_contact_area_mm2": 4271.8746366157575,
+          "deep_contact_area_mm2": 4074.173585620324,
+          "stretch_p95_pct": 41.542397509046225,
+          "compression_p95_pct": 28.457767458970917,
+          "fold_p95_deg": 26.819507050707895,
+          "new_sharp_edges": 3
+        },
+        "right": {
+          "count": 34,
+          "arm_trunk": 28,
+          "deep_count": 20,
+          "max_depth_mm": 3.4090896439676666,
+          "depth_above_mm": 13.591063985883505,
+          "unique_contact_area_mm2": 4243.895548628443,
+          "deep_contact_area_mm2": 3149.965402264447,
+          "stretch_p95_pct": 33.70678743517992,
+          "compression_p95_pct": 22.064766342429177,
+          "fold_p95_deg": 26.028694590011337,
+          "new_sharp_edges": 3
+        }
+      },
+      "elbow": {
+        "left": {
+          "flexion_deg": 6.16306293468005,
+          "side_bend_deg": -30.491198585342467,
+          "twist_deg": 26.801095100127544,
+          "hinge_to_stereo_plane_deg": 32.08868288093355
+        },
+        "right": {
+          "flexion_deg": 19.31031845886794,
+          "side_bend_deg": -6.4579999106585975,
+          "twist_deg": -15.244099411921429,
+          "hinge_to_stereo_plane_deg": 8.580779964662243
+        }
+      },
+      "wrist_angle_to_wilor_deg": {
+        "left": 0.0,
+        "right": 0.0
+      },
+      "whole_mesh": {
+        "total": 388,
+        "hand_internal": 0,
+        "hand_external": 0
+      }
+    },
+    "corrected_wilor_direct": {
+      "loss": 0.013498220830941886,
+      "feasible": true,
+      "terms": {
+        "dv3": 0.005538490600883961,
+        "collision": 61.67003158039841,
+        "shape": 0.024472517566859774,
+        "hinge": 0.19320453062385423
+      },
+      "pixels": {
+        "body_px": 9.461636951024364,
+        "shoulder_px": 9.709834708094142,
+        "elbow_px": 6.256635286872293,
+        "wrist_px": 2.760362440658797,
+        "n": 24,
+        "sum_sq_px": 2148.541771031751
+      },
+      "shoulder": {
+        "left": {
+          "count": 19,
+          "arm_trunk": 17,
+          "deep_count": 16,
+          "max_depth_mm": 2.2546152202860856,
+          "depth_above_mm": 12.851771637530062,
+          "unique_contact_area_mm2": 3086.599879412818,
+          "deep_contact_area_mm2": 2750.914503805204,
+          "stretch_p95_pct": 43.08202078309744,
+          "compression_p95_pct": 28.545987580879018,
+          "fold_p95_deg": 25.53994413360248,
+          "new_sharp_edges": 0
+        },
+        "right": {
+          "count": 25,
+          "arm_trunk": 24,
+          "deep_count": 23,
+          "max_depth_mm": 2.782396952689226,
+          "depth_above_mm": 17.550145227622686,
+          "unique_contact_area_mm2": 3555.6836169800176,
+          "deep_contact_area_mm2": 3279.68701818836,
+          "stretch_p95_pct": 38.94974604870618,
+          "compression_p95_pct": 22.4100357141938,
+          "fold_p95_deg": 27.103768383725104,
+          "new_sharp_edges": 1
+        }
+      },
+      "elbow": {
+        "left": {
+          "flexion_deg": 8.011572161371639,
+          "side_bend_deg": -26.473532764858987,
+          "twist_deg": -67.42183139221186,
+          "hinge_to_stereo_plane_deg": 25.8338906958698
+        },
+        "right": {
+          "flexion_deg": 17.68312212011776,
+          "side_bend_deg": -4.907308762802964,
+          "twist_deg": -0.801861107409711,
+          "hinge_to_stereo_plane_deg": 10.84664145554407
+        }
+      },
+      "wrist_angle_to_wilor_deg": {
+        "left": 0.0,
+        "right": 0.0
+      },
+      "whole_mesh": {
+        "total": 381,
+        "hand_internal": 4,
+        "hand_external": 2
+      }
+    },
+    "final": {
+      "loss": 0.01013005844238407,
+      "feasible": true,
+      "terms": {
+        "dv3": 0.005643100012093782,
+        "collision": 33.98287722729724,
+        "shape": 0.016862762635191427,
+        "hinge": 0.15029819010350504
+      },
+      "pixels": {
+        "body_px": 9.496748759100564,
+        "shoulder_px": 9.523315331953711,
+        "elbow_px": 6.638973951013451,
+        "wrist_px": 3.204753523145895,
+        "n": 24,
+        "sum_sq_px": 2164.517687843474
+      },
+      "shoulder": {
+        "left": {
+          "count": 22,
+          "arm_trunk": 21,
+          "deep_count": 8,
+          "max_depth_mm": 2.792523742636938,
+          "depth_above_mm": 9.162728130712901,
+          "unique_contact_area_mm2": 3365.5973919856574,
+          "deep_contact_area_mm2": 1398.054557067197,
+          "stretch_p95_pct": 44.05854190182477,
+          "compression_p95_pct": 29.764387902684632,
+          "fold_p95_deg": 24.96736138814761,
+          "new_sharp_edges": 2
+        },
+        "right": {
+          "count": 28,
+          "arm_trunk": 24,
+          "deep_count": 17,
+          "max_depth_mm": 3.3476619253483766,
+          "depth_above_mm": 18.223663154191602,
+          "unique_contact_area_mm2": 3724.088863398066,
+          "deep_contact_area_mm2": 2375.098589511232,
+          "stretch_p95_pct": 36.455067443053466,
+          "compression_p95_pct": 22.48768989499309,
+          "fold_p95_deg": 26.792436555801938,
+          "new_sharp_edges": 1
+        }
+      },
+      "elbow": {
+        "left": {
+          "flexion_deg": 7.277023067960042,
+          "side_bend_deg": -25.371360612076636,
+          "twist_deg": -17.158093299908735,
+          "hinge_to_stereo_plane_deg": 25.00598858589401
+        },
+        "right": {
+          "flexion_deg": 18.56009333699246,
+          "side_bend_deg": -5.872886229053776,
+          "twist_deg": -7.998768457900046,
+          "hinge_to_stereo_plane_deg": 7.690789375203991
+        }
+      },
+      "wrist_angle_to_wilor_deg": {
+        "left": 1.6338751956312338e-14,
+        "right": 1.6658900165301184e-14
+      },
+      "whole_mesh": {
+        "total": 374,
+        "hand_internal": 0,
+        "hand_external": 0
+      }
+    }
+  },
+  "hinge_stereo": [
+    {
+      "weight": 0.7561881689381103,
+      "normal": [
+        0.569356136747996,
+        0.5599553392762351,
+        0.6018999979759376
+      ],
+      "bend_deg": 24.737134425153474,
+      "ray_gap_mm": 9.569918353312318,
+      "reprojection_px": 6.959369885354188
+    },
+    {
+      "weight": 0.8373191620381594,
+      "normal": [
+        0.8752588202556058,
+        -0.11912339881519454,
+        -0.46875538761648516
+      ],
+      "bend_deg": 34.38381053379715,
+      "ray_gap_mm": 14.000288229371433,
+      "reprojection_px": 6.482116538892592
+    }
+  ],
+  "hand_sources": {
+    "left": {
+      "source": "cam3",
+      "confidence": 0.711034893989563,
+      "candidates": {
+        "3": 0.711034893989563
+      },
+      "source_sha256": "4f548f2ab4b9896088a0d18927467981e927aae0084be306f71d0f3296167413",
+      "wrist_rotation_error": 3.22851840817151e-08,
+      "finger_rotation_error": 1.3464753434444532e-07
+    },
+    "right": {
+      "source": "cam3",
+      "confidence": 0.7266865372657776,
+      "candidates": {
+        "3": 0.7266865372657776
+      },
+      "source_sha256": "84694ea2c28e3fe92acafeb53d6c45e5efdbf5d9f2f2b0276dacf558610ec21b",
+      "wrist_rotation_error": 5.4595993281836286e-08,
+      "finger_rotation_error": 1.1083884843277048e-07
+    }
+  },
+  "missing_hand_sides": [],
+  "hand_fallback": false,
+  "controlled": true,
+  "hand_body_fraction": 1.0,
+  "inputs": {
+    "baseline": {
+      "baseline": "a3ed3096cfb36568047a2cfaa1072655258ccc01e6f001cda96d6a4b61e00c67",
+      "prepared": "d26fea5277088b8ebdd217cc3f1af9358ae46eb7b378222de1924c1d656f1401",
+      "protocol": "de02f6e6dbd43246df944c98ebf150f726708d2dd4dc7558940c5804444efc22",
+      "cameras": [
+        "ed03f360490830791a5a17abf4c443d807b26b79111e45ed5b40791e001d7930",
+        "106498ed7cb27fcfd9842c7e7f12967ecae2bb8359a06aa991122ce9bf79f87d"
+      ],
+      "baseline_selection": "3b9e9508a994e62f14e02a635c10cea914eb87159c36779e665a019b1547c6b3"
+    },
+    "body_fits": [
+      {
+        "clip": "003",
+        "selected_sha256": "ba3ee28b1b4828d2446cce9e58bdec1b0dc8d4fb7879279ca2510e758b199c08",
+        "steps": 20000,
+        "feasible": 10,
+        "strict_converged": 1
+      },
+      {
+        "clip": "004",
+        "selected_sha256": "a3ed3096cfb36568047a2cfaa1072655258ccc01e6f001cda96d6a4b61e00c67",
+        "steps": 20000,
+        "feasible": 10,
+        "strict_converged": 0
+      }
+    ],
+    "direct_obj": "51fde6f936597ebb138697c76396eb974051ad2f686d9e788fc3bfdc3551fa8e"
+  },
+  "candidate_search": {
+    "body_nohinge": 66,
+    "body_hinge": 66,
+    "hand": 66
+  },
+  "optimization": {
+    "body_without_hinge": {
+      "start": 1,
+      "step": 55,
+      "traces": [
+        {
+          "seed_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "first_gradient_norm": [
+            0.058355530798864005,
+            0.016499292771118307
+          ],
+          "acceptable_checkpoints": 5,
+          "endpoints": [
+            {
+              "step": 0,
+              "loss": 0.01566482995083846,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.319233766557218,
+                "shoulder_px": 8.882902858976818,
+                "elbow_px": 6.184282284136762,
+                "wrist_px": 2.8014158241578984,
+                "n": 24,
+                "sum_sq_px": 2084.3548318977655
+              },
+              "shoulder": {
+                "left": {
+                  "count": 29,
+                  "arm_trunk": 25,
+                  "deep_count": 24,
+                  "max_depth_mm": 3.5360041420916852,
+                  "depth_above_mm": 24.41909050121412,
+                  "unique_contact_area_mm2": 4271.8746366157575,
+                  "deep_contact_area_mm2": 3281.6112972769342,
+                  "stretch_p95_pct": 41.09947953966109,
+                  "compression_p95_pct": 28.420098069435817,
+                  "fold_p95_deg": 27.075126660935815,
+                  "new_sharp_edges": 0
+                },
+                "right": {
+                  "count": 36,
+                  "arm_trunk": 27,
+                  "deep_count": 21,
+                  "max_depth_mm": 2.232796495751343,
+                  "depth_above_mm": 11.529028297160917,
+                  "unique_contact_area_mm2": 4560.530426535069,
+                  "deep_contact_area_mm2": 3441.6088750635668,
+                  "stretch_p95_pct": 34.09769102248688,
+                  "compression_p95_pct": 21.838550564459737,
+                  "fold_p95_deg": 26.12790494671131,
+                  "new_sharp_edges": 0
+                }
+              }
+            },
+            {
+              "step": 100,
+              "loss": 0.011066366069717004,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.68384267459793,
+                "shoulder_px": 9.551462212635911,
+                "elbow_px": 8.18625462612864,
+                "wrist_px": 2.8855141122973205,
+                "n": 24,
+                "sum_sq_px": 2250.643414712736
+              },
+              "shoulder": {
+                "left": {
+                  "count": 34,
+                  "arm_trunk": 29,
+                  "deep_count": 16,
+                  "max_depth_mm": 3.685590456775015,
+                  "depth_above_mm": 18.08174481074627,
+                  "unique_contact_area_mm2": 4370.896370690263,
+                  "deep_contact_area_mm2": 2449.5740080888754,
+                  "stretch_p95_pct": 40.53302076998151,
+                  "compression_p95_pct": 29.72864951457086,
+                  "fold_p95_deg": 26.76863383084169,
+                  "new_sharp_edges": 0
+                },
+                "right": {
+                  "count": 32,
+                  "arm_trunk": 25,
+                  "deep_count": 10,
+                  "max_depth_mm": 2.4918225586978737,
+                  "depth_above_mm": 12.842510634670287,
+                  "unique_contact_area_mm2": 4319.346818293365,
+                  "deep_contact_area_mm2": 2056.526793223156,
+                  "stretch_p95_pct": 34.78517065079147,
+                  "compression_p95_pct": 22.222412878838394,
+                  "fold_p95_deg": 26.439826070860853,
+                  "new_sharp_edges": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "seed_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -100.0,
+            0.0
+          ],
+          "first_gradient_norm": [
+            0.15501036550078168,
+            0.009678255793325048
+          ],
+          "acceptable_checkpoints": 12,
+          "endpoints": [
+            {
+              "step": 0,
+              "loss": 0.012176076605724034,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.319233766557218,
+                "shoulder_px": 8.882902858976818,
+                "elbow_px": 6.184282284136762,
+                "wrist_px": 2.8014158241578984,
+                "n": 24,
+                "sum_sq_px": 2084.3548318977655
+              },
+              "shoulder": {
+                "left": {
+                  "count": 25,
+                  "arm_trunk": 24,
+                  "deep_count": 16,
+                  "max_depth_mm": 2.664553882315455,
+                  "depth_above_mm": 15.339926897205476,
+                  "unique_contact_area_mm2": 3661.6105617426388,
+                  "deep_contact_area_mm2": 2748.7898273382707,
+                  "stretch_p95_pct": 39.18413076879674,
+                  "compression_p95_pct": 28.905183556219093,
+                  "fold_p95_deg": 25.926850929497466,
+                  "new_sharp_edges": 0
+                },
+                "right": {
+                  "count": 25,
+                  "arm_trunk": 22,
+                  "deep_count": 19,
+                  "max_depth_mm": 2.9988846657371395,
+                  "depth_above_mm": 16.548304217508058,
+                  "unique_contact_area_mm2": 3378.096100857166,
+                  "deep_contact_area_mm2": 2648.0483609253797,
+                  "stretch_p95_pct": 37.28046629500885,
+                  "compression_p95_pct": 21.061776268073785,
+                  "fold_p95_deg": 27.030190542610953,
+                  "new_sharp_edges": 2
+                }
+              }
+            },
+            {
+              "step": 100,
+              "loss": 0.009059218546369084,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.450513170099038,
+                "shoulder_px": 9.570202081373912,
+                "elbow_px": 6.377222974761025,
+                "wrist_px": 2.743353338242473,
+                "n": 24,
+                "sum_sq_px": 2143.492780277169
+              },
+              "shoulder": {
+                "left": {
+                  "count": 19,
+                  "arm_trunk": 19,
+                  "deep_count": 10,
+                  "max_depth_mm": 2.12189231431755,
+                  "depth_above_mm": 9.744932012351056,
+                  "unique_contact_area_mm2": 3110.6383562551573,
+                  "deep_contact_area_mm2": 1979.8561502672565,
+                  "stretch_p95_pct": 41.638477246497715,
+                  "compression_p95_pct": 29.489164727589866,
+                  "fold_p95_deg": 25.456810135484623,
+                  "new_sharp_edges": 1
+                },
+                "right": {
+                  "count": 25,
+                  "arm_trunk": 22,
+                  "deep_count": 9,
+                  "max_depth_mm": 3.133835809191429,
+                  "depth_above_mm": 9.674732168545257,
+                  "unique_contact_area_mm2": 3588.5023024749435,
+                  "deep_contact_area_mm2": 1786.2424016309321,
+                  "stretch_p95_pct": 37.13524340185972,
+                  "compression_p95_pct": 22.74964264708371,
+                  "fold_p95_deg": 26.92715277312851,
+                  "new_sharp_edges": 4
+                }
+              }
+            }
+          ]
+        },
+        {
+          "seed_deg": [
+            0.0,
+            0.0,
+            12.162964512089786,
+            1.840707239365538,
+            0.0,
+            0.0
+          ],
+          "first_gradient_norm": [
+            0.1664913330298231,
+            0.02981918588958009
+          ],
+          "acceptable_checkpoints": 15,
+          "endpoints": [
+            {
+              "step": 0,
+              "loss": 0.014848800360750602,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.319233766557211,
+                "shoulder_px": 8.882902858976818,
+                "elbow_px": 6.184282284136706,
+                "wrist_px": 2.8014158241578935,
+                "n": 24,
+                "sum_sq_px": 2084.3548318977623
+              },
+              "shoulder": {
+                "left": {
+                  "count": 28,
+                  "arm_trunk": 26,
+                  "deep_count": 17,
+                  "max_depth_mm": 2.805298222499521,
+                  "depth_above_mm": 16.436480689143668,
+                  "unique_contact_area_mm2": 4397.842185992446,
+                  "deep_contact_area_mm2": 2552.117317117044,
+                  "stretch_p95_pct": 42.98770567705108,
+                  "compression_p95_pct": 29.476161511676267,
+                  "fold_p95_deg": 25.576158588097655,
+                  "new_sharp_edges": 0
+                },
+                "right": {
+                  "count": 36,
+                  "arm_trunk": 27,
+                  "deep_count": 27,
+                  "max_depth_mm": 2.749634702301987,
+                  "depth_above_mm": 16.1454378120757,
+                  "unique_contact_area_mm2": 4503.842649380999,
+                  "deep_contact_area_mm2": 3678.3132618273276,
+                  "stretch_p95_pct": 34.432153945133926,
+                  "compression_p95_pct": 21.932059089579738,
+                  "fold_p95_deg": 26.628131743197144,
+                  "new_sharp_edges": 0
+                }
+              }
+            },
+            {
+              "step": 100,
+              "loss": 0.010471788812212862,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.453015997645785,
+                "shoulder_px": 9.341966076662592,
+                "elbow_px": 6.712651898386842,
+                "wrist_px": 2.7812903914116767,
+                "n": 24,
+                "sum_sq_px": 2144.628274841931
+              },
+              "shoulder": {
+                "left": {
+                  "count": 23,
+                  "arm_trunk": 18,
+                  "deep_count": 10,
+                  "max_depth_mm": 2.0201619721545403,
+                  "depth_above_mm": 7.130400166356019,
+                  "unique_contact_area_mm2": 3499.4719207193107,
+                  "deep_contact_area_mm2": 1882.4686863690017,
+                  "stretch_p95_pct": 41.41730535862811,
+                  "compression_p95_pct": 28.996006743496604,
+                  "fold_p95_deg": 25.49942007490263,
+                  "new_sharp_edges": 0
+                },
+                "right": {
+                  "count": 31,
+                  "arm_trunk": 26,
+                  "deep_count": 18,
+                  "max_depth_mm": 2.606143163069091,
+                  "depth_above_mm": 19.65091751446939,
+                  "unique_contact_area_mm2": 4192.841823580509,
+                  "deep_contact_area_mm2": 2765.497893731397,
+                  "stretch_p95_pct": 36.83788945955353,
+                  "compression_p95_pct": 22.29921142956548,
+                  "fold_p95_deg": 27.07196875878678,
+                  "new_sharp_edges": 0
+                }
+              }
+            }
+          ]
+        },
+        {
+          "seed_deg": [
+            0.0,
+            0.0,
+            22.114480931072336,
+            3.3467404352100685,
+            0.0,
+            0.0
+          ],
+          "first_gradient_norm": [
+            0.14474847610571914,
+            0.026631304793321476
+          ],
+          "acceptable_checkpoints": 1,
+          "endpoints": [
+            {
+              "step": 0,
+              "loss": 0.015424586214821267,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.319233766557213,
+                "shoulder_px": 8.882902858976818,
+                "elbow_px": 6.18428228413673,
+                "wrist_px": 2.801415824157904,
+                "n": 24,
+                "sum_sq_px": 2084.3548318977637
+              },
+              "shoulder": {
+                "left": {
+                  "count": 23,
+                  "arm_trunk": 23,
+                  "deep_count": 15,
+                  "max_depth_mm": 2.7785847764202565,
+                  "depth_above_mm": 21.692076298441407,
+                  "unique_contact_area_mm2": 3809.3494713295504,
+                  "deep_contact_area_mm2": 2589.752727039475,
+                  "stretch_p95_pct": 45.26803094628289,
+                  "compression_p95_pct": 28.843479925312444,
+                  "fold_p95_deg": 25.45448939420568,
+                  "new_sharp_edges": 3
+                },
+                "right": {
+                  "count": 38,
+                  "arm_trunk": 29,
+                  "deep_count": 24,
+                  "max_depth_mm": 4.1776096564424705,
+                  "depth_above_mm": 24.719261419928614,
+                  "unique_contact_area_mm2": 4648.405838084731,
+                  "deep_contact_area_mm2": 3288.1278628364175,
+                  "stretch_p95_pct": 34.85935163103142,
+                  "compression_p95_pct": 21.881920508911158,
+                  "fold_p95_deg": 27.129779157560602,
+                  "new_sharp_edges": 1
+                }
+              }
+            },
+            {
+              "step": 100,
+              "loss": 0.010529672289529831,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.611613053408403,
+                "shoulder_px": 10.068253827154216,
+                "elbow_px": 7.02520281678403,
+                "wrist_px": 2.7360475878640105,
+                "n": 24,
+                "sum_sq_px": 2217.1945317228196
+              },
+              "shoulder": {
+                "left": {
+                  "count": 5,
+                  "arm_trunk": 5,
+                  "deep_count": 2,
+                  "max_depth_mm": 0.6146308747206835,
+                  "depth_above_mm": 0.029261749441366947,
+                  "unique_contact_area_mm2": 1045.703683380822,
+                  "deep_contact_area_mm2": 562.4440540170785,
+                  "stretch_p95_pct": 45.57619073772698,
+                  "compression_p95_pct": 30.922839326835927,
+                  "fold_p95_deg": 24.298538444659616,
+                  "new_sharp_edges": 4
+                },
+                "right": {
+                  "count": 37,
+                  "arm_trunk": 32,
+                  "deep_count": 17,
+                  "max_depth_mm": 3.316049623478176,
+                  "depth_above_mm": 17.403386493656676,
+                  "unique_contact_area_mm2": 4183.114246686948,
+                  "deep_contact_area_mm2": 2862.702606261145,
+                  "stretch_p95_pct": 39.101604474104356,
+                  "compression_p95_pct": 22.203457154058036,
+                  "fold_p95_deg": 27.492176463142123,
+                  "new_sharp_edges": 4
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "body_with_hinge": {
+      "start": 1,
+      "step": 75,
+      "traces": [
+        {
+          "seed_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "first_gradient_norm": [
+            0.05884989887916837,
+            0.015716603226897337
+          ],
+          "acceptable_checkpoints": 3,
+          "endpoints": [
+            {
+              "step": 0,
+              "loss": 0.01629960147582425,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.319233766557218,
+                "shoulder_px": 8.882902858976818,
+                "elbow_px": 6.184282284136762,
+                "wrist_px": 2.8014158241578984,
+                "n": 24,
+                "sum_sq_px": 2084.3548318977655
+              },
+              "shoulder": {
+                "left": {
+                  "count": 29,
+                  "arm_trunk": 25,
+                  "deep_count": 24,
+                  "max_depth_mm": 3.5360041420916852,
+                  "depth_above_mm": 24.41909050121412,
+                  "unique_contact_area_mm2": 4271.8746366157575,
+                  "deep_contact_area_mm2": 3281.6112972769342,
+                  "stretch_p95_pct": 41.09947953966109,
+                  "compression_p95_pct": 28.420098069435817,
+                  "fold_p95_deg": 27.075126660935815,
+                  "new_sharp_edges": 0
+                },
+                "right": {
+                  "count": 36,
+                  "arm_trunk": 27,
+                  "deep_count": 21,
+                  "max_depth_mm": 2.232796495751343,
+                  "depth_above_mm": 11.529028297160917,
+                  "unique_contact_area_mm2": 4560.530426535069,
+                  "deep_contact_area_mm2": 3441.6088750635668,
+                  "stretch_p95_pct": 34.09769102248688,
+                  "compression_p95_pct": 21.838550564459737,
+                  "fold_p95_deg": 26.12790494671131,
+                  "new_sharp_edges": 0
+                }
+              }
+            },
+            {
+              "step": 100,
+              "loss": 0.011391181445965603,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.691725536733255,
+                "shoulder_px": 9.301238720378697,
+                "elbow_px": 8.560534078311704,
+                "wrist_px": 2.7734475033979495,
+                "n": 24,
+                "sum_sq_px": 2254.30905310482
+              },
+              "shoulder": {
+                "left": {
+                  "count": 34,
+                  "arm_trunk": 29,
+                  "deep_count": 16,
+                  "max_depth_mm": 3.5874322810916124,
+                  "depth_above_mm": 17.233562537292826,
+                  "unique_contact_area_mm2": 4454.54279010103,
+                  "deep_contact_area_mm2": 2449.5740080888754,
+                  "stretch_p95_pct": 39.82550085346199,
+                  "compression_p95_pct": 29.57781916194118,
+                  "fold_p95_deg": 26.844444332483786,
+                  "new_sharp_edges": 0
+                },
+                "right": {
+                  "count": 30,
+                  "arm_trunk": 23,
+                  "deep_count": 10,
+                  "max_depth_mm": 2.502853418671556,
+                  "depth_above_mm": 12.814188818358588,
+                  "unique_contact_area_mm2": 4229.703844052917,
+                  "deep_contact_area_mm2": 2056.526793223156,
+                  "stretch_p95_pct": 34.748297369700154,
+                  "compression_p95_pct": 22.428519061418704,
+                  "fold_p95_deg": 26.45616534170348,
+                  "new_sharp_edges": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "seed_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -100.0,
+            0.0
+          ],
+          "first_gradient_norm": [
+            0.1542459100073284,
+            0.010860683829278937
+          ],
+          "acceptable_checkpoints": 14,
+          "endpoints": [
+            {
+              "step": 0,
+              "loss": 0.012810848130709821,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.319233766557218,
+                "shoulder_px": 8.882902858976818,
+                "elbow_px": 6.184282284136762,
+                "wrist_px": 2.8014158241578984,
+                "n": 24,
+                "sum_sq_px": 2084.3548318977655
+              },
+              "shoulder": {
+                "left": {
+                  "count": 25,
+                  "arm_trunk": 24,
+                  "deep_count": 16,
+                  "max_depth_mm": 2.664553882315455,
+                  "depth_above_mm": 15.339926897205476,
+                  "unique_contact_area_mm2": 3661.6105617426388,
+                  "deep_contact_area_mm2": 2748.7898273382707,
+                  "stretch_p95_pct": 39.18413076879674,
+                  "compression_p95_pct": 28.905183556219093,
+                  "fold_p95_deg": 25.926850929497466,
+                  "new_sharp_edges": 0
+                },
+                "right": {
+                  "count": 25,
+                  "arm_trunk": 22,
+                  "deep_count": 19,
+                  "max_depth_mm": 2.9988846657371395,
+                  "depth_above_mm": 16.548304217508058,
+                  "unique_contact_area_mm2": 3378.096100857166,
+                  "deep_contact_area_mm2": 2648.0483609253797,
+                  "stretch_p95_pct": 37.28046629500885,
+                  "compression_p95_pct": 21.061776268073785,
+                  "fold_p95_deg": 27.030190542610953,
+                  "new_sharp_edges": 2
+                }
+              }
+            },
+            {
+              "step": 100,
+              "loss": 0.00957034780726822,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.444741176446316,
+                "shoulder_px": 9.651832751880631,
+                "elbow_px": 6.200994112388618,
+                "wrist_px": 2.7421059617594232,
+                "n": 24,
+                "sum_sq_px": 2140.875261361453
+              },
+              "shoulder": {
+                "left": {
+                  "count": 20,
+                  "arm_trunk": 19,
+                  "deep_count": 10,
+                  "max_depth_mm": 2.013877217513415,
+                  "depth_above_mm": 10.074643137597821,
+                  "unique_contact_area_mm2": 3024.9064587262837,
+                  "deep_contact_area_mm2": 1979.8561502672565,
+                  "stretch_p95_pct": 41.41826787106939,
+                  "compression_p95_pct": 30.005220649606223,
+                  "fold_p95_deg": 25.27747579592978,
+                  "new_sharp_edges": 1
+                },
+                "right": {
+                  "count": 25,
+                  "arm_trunk": 22,
+                  "deep_count": 11,
+                  "max_depth_mm": 3.405432868264782,
+                  "depth_above_mm": 10.891551679596141,
+                  "unique_contact_area_mm2": 3503.50804842063,
+                  "deep_contact_area_mm2": 1832.7820312746524,
+                  "stretch_p95_pct": 37.22314175801556,
+                  "compression_p95_pct": 22.218831765684687,
+                  "fold_p95_deg": 27.031595016324715,
+                  "new_sharp_edges": 4
+                }
+              }
+            }
+          ]
+        },
+        {
+          "seed_deg": [
+            0.0,
+            0.0,
+            12.162964512089786,
+            1.840707239365538,
+            0.0,
+            0.0
+          ],
+          "first_gradient_norm": [
+            0.16676328388878625,
+            0.030835813669900954
+          ],
+          "acceptable_checkpoints": 12,
+          "endpoints": [
+            {
+              "step": 0,
+              "loss": 0.015131866884370819,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.319233766557211,
+                "shoulder_px": 8.882902858976818,
+                "elbow_px": 6.184282284136706,
+                "wrist_px": 2.8014158241578935,
+                "n": 24,
+                "sum_sq_px": 2084.3548318977623
+              },
+              "shoulder": {
+                "left": {
+                  "count": 28,
+                  "arm_trunk": 26,
+                  "deep_count": 17,
+                  "max_depth_mm": 2.805298222499521,
+                  "depth_above_mm": 16.436480689143668,
+                  "unique_contact_area_mm2": 4397.842185992446,
+                  "deep_contact_area_mm2": 2552.117317117044,
+                  "stretch_p95_pct": 42.98770567705108,
+                  "compression_p95_pct": 29.476161511676267,
+                  "fold_p95_deg": 25.576158588097655,
+                  "new_sharp_edges": 0
+                },
+                "right": {
+                  "count": 36,
+                  "arm_trunk": 27,
+                  "deep_count": 27,
+                  "max_depth_mm": 2.749634702301987,
+                  "depth_above_mm": 16.1454378120757,
+                  "unique_contact_area_mm2": 4503.842649380999,
+                  "deep_contact_area_mm2": 3678.3132618273276,
+                  "stretch_p95_pct": 34.432153945133926,
+                  "compression_p95_pct": 21.932059089579738,
+                  "fold_p95_deg": 26.628131743197144,
+                  "new_sharp_edges": 0
+                }
+              }
+            },
+            {
+              "step": 100,
+              "loss": 0.012882733869378429,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.563314821982003,
+                "shoulder_px": 9.613073681594928,
+                "elbow_px": 7.2534380458966305,
+                "wrist_px": 2.762051127317785,
+                "n": 24,
+                "sum_sq_px": 2194.9677692241758
+              },
+              "shoulder": {
+                "left": {
+                  "count": 21,
+                  "arm_trunk": 20,
+                  "deep_count": 12,
+                  "max_depth_mm": 1.7124617876516472,
+                  "depth_above_mm": 7.8393389863261795,
+                  "unique_contact_area_mm2": 3278.36085965526,
+                  "deep_contact_area_mm2": 2071.1494035140554,
+                  "stretch_p95_pct": 43.492625653209146,
+                  "compression_p95_pct": 31.64652076853053,
+                  "fold_p95_deg": 25.40978126755605,
+                  "new_sharp_edges": 1
+                },
+                "right": {
+                  "count": 41,
+                  "arm_trunk": 28,
+                  "deep_count": 20,
+                  "max_depth_mm": 4.035679465662663,
+                  "depth_above_mm": 20.769324498985355,
+                  "unique_contact_area_mm2": 4677.641937956462,
+                  "deep_contact_area_mm2": 3068.9559981366815,
+                  "stretch_p95_pct": 36.37944999484275,
+                  "compression_p95_pct": 22.721479056589022,
+                  "fold_p95_deg": 27.068244065870953,
+                  "new_sharp_edges": 4
+                }
+              }
+            }
+          ]
+        },
+        {
+          "seed_deg": [
+            0.0,
+            0.0,
+            22.114480931072336,
+            3.3467404352100685,
+            0.0,
+            0.0
+          ],
+          "first_gradient_norm": [
+            0.14449702961385663,
+            0.026647568039466215
+          ],
+          "acceptable_checkpoints": 1,
+          "endpoints": [
+            {
+              "step": 0,
+              "loss": 0.015561671913444134,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.319233766557213,
+                "shoulder_px": 8.882902858976818,
+                "elbow_px": 6.18428228413673,
+                "wrist_px": 2.801415824157904,
+                "n": 24,
+                "sum_sq_px": 2084.3548318977637
+              },
+              "shoulder": {
+                "left": {
+                  "count": 23,
+                  "arm_trunk": 23,
+                  "deep_count": 15,
+                  "max_depth_mm": 2.7785847764202565,
+                  "depth_above_mm": 21.692076298441407,
+                  "unique_contact_area_mm2": 3809.3494713295504,
+                  "deep_contact_area_mm2": 2589.752727039475,
+                  "stretch_p95_pct": 45.26803094628289,
+                  "compression_p95_pct": 28.843479925312444,
+                  "fold_p95_deg": 25.45448939420568,
+                  "new_sharp_edges": 3
+                },
+                "right": {
+                  "count": 38,
+                  "arm_trunk": 29,
+                  "deep_count": 24,
+                  "max_depth_mm": 4.1776096564424705,
+                  "depth_above_mm": 24.719261419928614,
+                  "unique_contact_area_mm2": 4648.405838084731,
+                  "deep_contact_area_mm2": 3288.1278628364175,
+                  "stretch_p95_pct": 34.85935163103142,
+                  "compression_p95_pct": 21.881920508911158,
+                  "fold_p95_deg": 27.129779157560602,
+                  "new_sharp_edges": 1
+                }
+              }
+            },
+            {
+              "step": 100,
+              "loss": 0.011254500508723014,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.872722458636003,
+                "shoulder_px": 10.9651036413577,
+                "elbow_px": 7.801241734636244,
+                "wrist_px": 2.7643363074878557,
+                "n": 24,
+                "sum_sq_px": 2339.295569886138
+              },
+              "shoulder": {
+                "left": {
+                  "count": 14,
+                  "arm_trunk": 12,
+                  "deep_count": 3,
+                  "max_depth_mm": 1.1936319392632881,
+                  "depth_above_mm": 1.0800149503553502,
+                  "unique_contact_area_mm2": 2437.6783488046926,
+                  "deep_contact_area_mm2": 900.0588459249168,
+                  "stretch_p95_pct": 45.131251682533915,
+                  "compression_p95_pct": 30.29699938346426,
+                  "fold_p95_deg": 24.5239100305349,
+                  "new_sharp_edges": 4
+                },
+                "right": {
+                  "count": 39,
+                  "arm_trunk": 30,
+                  "deep_count": 18,
+                  "max_depth_mm": 3.0948794613532082,
+                  "depth_above_mm": 19.017709262481908,
+                  "unique_contact_area_mm2": 4786.096523951647,
+                  "deep_contact_area_mm2": 2698.7139466930207,
+                  "stretch_p95_pct": 38.653898818289356,
+                  "compression_p95_pct": 22.472771613687026,
+                  "fold_p95_deg": 27.648288458344275,
+                  "new_sharp_edges": 4
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "final": {
+      "start": 1,
+      "step": 40,
+      "traces": [
+        {
+          "seed_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "first_gradient_norm": [
+            0.09588612888230257,
+            0.03483676836589133
+          ],
+          "acceptable_checkpoints": 13,
+          "endpoints": [
+            {
+              "step": 0,
+              "loss": 0.013498220830941886,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.461636951024364,
+                "shoulder_px": 9.709834708094142,
+                "elbow_px": 6.256635286872293,
+                "wrist_px": 2.760362440658797,
+                "n": 24,
+                "sum_sq_px": 2148.541771031751
+              },
+              "shoulder": {
+                "left": {
+                  "count": 19,
+                  "arm_trunk": 17,
+                  "deep_count": 16,
+                  "max_depth_mm": 2.2546152202860856,
+                  "depth_above_mm": 12.851771637530062,
+                  "unique_contact_area_mm2": 3086.599879412818,
+                  "deep_contact_area_mm2": 2750.914503805204,
+                  "stretch_p95_pct": 43.08202078309744,
+                  "compression_p95_pct": 28.545987580879018,
+                  "fold_p95_deg": 25.53994413360248,
+                  "new_sharp_edges": 0
+                },
+                "right": {
+                  "count": 25,
+                  "arm_trunk": 24,
+                  "deep_count": 23,
+                  "max_depth_mm": 2.782396952689226,
+                  "depth_above_mm": 17.550145227622686,
+                  "unique_contact_area_mm2": 3555.6836169800176,
+                  "deep_contact_area_mm2": 3279.68701818836,
+                  "stretch_p95_pct": 38.94974604870618,
+                  "compression_p95_pct": 22.4100357141938,
+                  "fold_p95_deg": 27.103768383725104,
+                  "new_sharp_edges": 1
+                }
+              }
+            },
+            {
+              "step": 100,
+              "loss": 0.011287830883387492,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.560349052253196,
+                "shoulder_px": 10.263347621958687,
+                "elbow_px": 6.291051919916798,
+                "wrist_px": 2.7200254694699173,
+                "n": 24,
+                "sum_sq_px": 2193.6065760220463
+              },
+              "shoulder": {
+                "left": {
+                  "count": 18,
+                  "arm_trunk": 17,
+                  "deep_count": 11,
+                  "max_depth_mm": 2.1414382389656286,
+                  "depth_above_mm": 11.08326302793441,
+                  "unique_contact_area_mm2": 2954.13266354798,
+                  "deep_contact_area_mm2": 2169.8580877958443,
+                  "stretch_p95_pct": 44.335656155782985,
+                  "compression_p95_pct": 28.184940227086884,
+                  "fold_p95_deg": 25.52223600828604,
+                  "new_sharp_edges": 1
+                },
+                "right": {
+                  "count": 25,
+                  "arm_trunk": 24,
+                  "deep_count": 13,
+                  "max_depth_mm": 3.0467262784041265,
+                  "depth_above_mm": 18.237760679311165,
+                  "unique_contact_area_mm2": 3647.907655709046,
+                  "deep_contact_area_mm2": 2162.256327011486,
+                  "stretch_p95_pct": 38.2634870915262,
+                  "compression_p95_pct": 22.863248802199454,
+                  "fold_p95_deg": 27.025327403817222,
+                  "new_sharp_edges": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "seed_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            59.99999999999999,
+            0.0
+          ],
+          "first_gradient_norm": [
+            0.15759951468682662,
+            0.01928258620884301
+          ],
+          "acceptable_checkpoints": 18,
+          "endpoints": [
+            {
+              "step": 0,
+              "loss": 0.011779835759806439,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.461636951024364,
+                "shoulder_px": 9.709834708094142,
+                "elbow_px": 6.256635286872293,
+                "wrist_px": 2.760362440658806,
+                "n": 24,
+                "sum_sq_px": 2148.541771031751
+              },
+              "shoulder": {
+                "left": {
+                  "count": 23,
+                  "arm_trunk": 21,
+                  "deep_count": 12,
+                  "max_depth_mm": 2.626460793521436,
+                  "depth_above_mm": 8.273593000979485,
+                  "unique_contact_area_mm2": 3498.064607850496,
+                  "deep_contact_area_mm2": 2266.644636380757,
+                  "stretch_p95_pct": 42.59268968871692,
+                  "compression_p95_pct": 29.592269571827266,
+                  "fold_p95_deg": 25.597516246850507,
+                  "new_sharp_edges": 2
+                },
+                "right": {
+                  "count": 25,
+                  "arm_trunk": 22,
+                  "deep_count": 14,
+                  "max_depth_mm": 2.152257748065695,
+                  "depth_above_mm": 12.352183096870721,
+                  "unique_contact_area_mm2": 3645.190079629012,
+                  "deep_contact_area_mm2": 2326.1470780961154,
+                  "stretch_p95_pct": 35.539469184584284,
+                  "compression_p95_pct": 21.859237483649785,
+                  "fold_p95_deg": 26.177117107950863,
+                  "new_sharp_edges": 1
+                }
+              }
+            },
+            {
+              "step": 100,
+              "loss": 0.010710448505453345,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.408111314083145,
+                "shoulder_px": 9.36732694954587,
+                "elbow_px": 6.29324651099974,
+                "wrist_px": 2.7629908393775366,
+                "n": 24,
+                "sum_sq_px": 2124.3014039563027
+              },
+              "shoulder": {
+                "left": {
+                  "count": 27,
+                  "arm_trunk": 25,
+                  "deep_count": 7,
+                  "max_depth_mm": 2.746797909883078,
+                  "depth_above_mm": 11.206935871296828,
+                  "unique_contact_area_mm2": 4140.565012488635,
+                  "deep_contact_area_mm2": 1367.5755964526652,
+                  "stretch_p95_pct": 44.18774459770714,
+                  "compression_p95_pct": 29.866840836325416,
+                  "fold_p95_deg": 25.016557501681273,
+                  "new_sharp_edges": 1
+                },
+                "right": {
+                  "count": 34,
+                  "arm_trunk": 30,
+                  "deep_count": 17,
+                  "max_depth_mm": 3.1900867214340285,
+                  "depth_above_mm": 20.623203553480362,
+                  "unique_contact_area_mm2": 3961.0208597579003,
+                  "deep_contact_area_mm2": 2547.4593033762476,
+                  "stretch_p95_pct": 36.72059974158444,
+                  "compression_p95_pct": 22.003524363037474,
+                  "fold_p95_deg": 26.74513842245902,
+                  "new_sharp_edges": 1
+                }
+              }
+            }
+          ]
+        },
+        {
+          "seed_deg": [
+            0.0,
+            0.0,
+            11.993156878014844,
+            7.538733148306735,
+            0.0,
+            0.0
+          ],
+          "first_gradient_norm": [
+            0.10793526850791436,
+            0.02303043030820138
+          ],
+          "acceptable_checkpoints": 8,
+          "endpoints": [
+            {
+              "step": 0,
+              "loss": 0.013171947698186599,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.461636951024364,
+                "shoulder_px": 9.709834708094142,
+                "elbow_px": 6.256635286872298,
+                "wrist_px": 2.760362440658792,
+                "n": 24,
+                "sum_sq_px": 2148.541771031751
+              },
+              "shoulder": {
+                "left": {
+                  "count": 15,
+                  "arm_trunk": 15,
+                  "deep_count": 14,
+                  "max_depth_mm": 2.043639389363473,
+                  "depth_above_mm": 14.49430950451999,
+                  "unique_contact_area_mm2": 2693.6013950887163,
+                  "deep_contact_area_mm2": 2513.107662183645,
+                  "stretch_p95_pct": 44.58251839348832,
+                  "compression_p95_pct": 28.693929497754567,
+                  "fold_p95_deg": 24.56622902497536,
+                  "new_sharp_edges": 3
+                },
+                "right": {
+                  "count": 29,
+                  "arm_trunk": 24,
+                  "deep_count": 18,
+                  "max_depth_mm": 4.221763291353773,
+                  "depth_above_mm": 22.985344369729653,
+                  "unique_contact_area_mm2": 3860.829279145897,
+                  "deep_contact_area_mm2": 2707.5093526648925,
+                  "stretch_p95_pct": 39.767739869731415,
+                  "compression_p95_pct": 22.410344249050674,
+                  "fold_p95_deg": 28.367546488913902,
+                  "new_sharp_edges": 5
+                }
+              }
+            },
+            {
+              "step": 100,
+              "loss": 0.010010028568725297,
+              "feasible": true,
+              "pixels": {
+                "body_px": 9.48724918052987,
+                "shoulder_px": 9.709524227273235,
+                "elbow_px": 6.494807454338584,
+                "wrist_px": 2.7387096796041615,
+                "n": 24,
+                "sum_sq_px": 2160.189528323153
+              },
+              "shoulder": {
+                "left": {
+                  "count": 5,
+                  "arm_trunk": 5,
+                  "deep_count": 1,
+                  "max_depth_mm": 1.04251977736696,
+                  "depth_above_mm": 0.44251977736696013,
+                  "unique_contact_area_mm2": 1045.703683380822,
+                  "deep_contact_area_mm2": 332.9967851499737,
+                  "stretch_p95_pct": 45.81110616377862,
+                  "compression_p95_pct": 30.21414595985884,
+                  "fold_p95_deg": 24.534690075015433,
+                  "new_sharp_edges": 5
+                },
+                "right": {
+                  "count": 27,
+                  "arm_trunk": 24,
+                  "deep_count": 17,
+                  "max_depth_mm": 3.7323758296993117,
+                  "depth_above_mm": 22.930152767515274,
+                  "unique_contact_area_mm2": 3773.427561495987,
+                  "deep_contact_area_mm2": 2462.1127176878563,
+                  "stretch_p95_pct": 40.64632143871387,
+                  "compression_p95_pct": 20.5097206755264,
+                  "fold_p95_deg": 26.762922672686173,
+                  "new_sharp_edges": 3
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "used_original_fallback": false
+    }
+  },
+  "steps": 100,
+  "pose_sha256": "af9e5faaa554235d36ca706529e8aa4d63fdad550f79767881ac3b3796513dbb",
+  "elapsed_seconds": 112.24443871900439,
+  "exit_status": 0,
+  "rendered": {
+    "obj": {
+      "path": "v004_10_cam3_m.obj",
+      "sha256": "c9d6accf6f4c1c174ee9c13be7b78778696d8cee66771d18e44385c28da38db8"
+    },
+    "mesh_projection": {
+      "name": "v004_10_mesh.jpg",
+      "sha256": "307bc27f05bd353d06efb30204ebbbacc2485116675724a7138f1860337383b4",
+      "size": [
+        2560,
+        3104
+      ]
+    },
+    "full_render": {
+      "name": "v004_10_obj.jpg",
+      "sha256": "8a1ed945627f2d21f46e2ca060f83d6954f0988ab26697be44d6dc52eb76b3da",
+      "size": [
+        700,
+        2064
+      ]
+    },
+    "visible_pixels": {
+      "Original D v3": [
+        {
+          "Body": 208184,
+          "Head": 25519,
+          "Left hand": 1924,
+          "Right hand": 3331
+        },
+        {
+          "Body": 199132,
+          "Head": 23696,
+          "Left hand": 2151,
+          "Right hand": 3295
+        }
+      ],
+      "Constrained body": [
+        {
+          "Body": 208045,
+          "Head": 25171,
+          "Left hand": 3848,
+          "Right hand": 2965
+        },
+        {
+          "Body": 197680,
+          "Head": 23611,
+          "Left hand": 4038,
+          "Right hand": 3077
+        }
+      ],
+      "Original + WiLoR": [
+        {
+          "Body": 208976,
+          "Head": 25820,
+          "Left hand": 7183,
+          "Right hand": 5589
+        },
+        {
+          "Body": 199560,
+          "Head": 24016,
+          "Left hand": 6226,
+          "Right hand": 6912
+        }
+      ],
+      "Constrained + WiLoR": [
+        {
+          "Body": 208940,
+          "Head": 25504,
+          "Left hand": 7108,
+          "Right hand": 5574
+        },
+        {
+          "Body": 198957,
+          "Head": 23842,
+          "Left hand": 6101,
+          "Right hand": 6870
+        }
+      ]
+    }
+  }
+}

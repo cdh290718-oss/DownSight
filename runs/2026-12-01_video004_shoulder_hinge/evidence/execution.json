@@ -1,0 +1,148 @@
+{
+  "execution_head": "f040223d403ed08c0757189620dbc5f7034c40c1",
+  "worktree_dirty": true,
+  "stages": [
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_09 --smoke",
+      "exit_status": 1,
+      "error": "RuntimeError: expected scalar type Float but found Double",
+      "recovery": "Cast kinematics to the archived D v3 projection dtype."
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_09 --smoke",
+      "exit_status": 0,
+      "steps": 12,
+      "initial_weights": {
+        "collision": 0.0025,
+        "shape": 0.012,
+        "hinge": 0.0025
+      }
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_01",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_02",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_03",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_04",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_05",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_06",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_07",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_08",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_09",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_10",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_01 --controlled",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_02 --controlled",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_03 --controlled",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_04 --controlled",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_05 --controlled",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_06 --controlled",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_07 --controlled",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_08 --controlled",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_09 --controlled",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_10 --controlled",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh score",
+      "exit_status": 1,
+      "error": "AttributeError: partially initialized module 'fit' has no attribute 'Problem'",
+      "recovery": "Rename the arm fitter module to avoid shadowing a legacy D v3 module."
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh score",
+      "exit_status": 0,
+      "guard": "External hand crossings only"
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh fit v004_10 --controlled",
+      "exit_status": 0,
+      "guard": "Internal and external hand crossings"
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh audit_prior",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-01_video004_shoulder_hinge/run.sh score",
+      "exit_status": 0,
+      "guard": "Internal and external hand crossings"
+    }
+  ],
+  "case10_extra_guard": {
+    "before_internal": 30,
+    "after_internal": 0,
+    "before_shoulder": 32,
+    "after_shoulder": 50
+  },
+  "render_hashes_verified": 20,
+  "archive_hash_verified": true,
+  "checks": [
+    "Standard mesh forward pass parity",
+    "Archived direct WiLoR OBJ parity",
+    "Frozen root and non-arm parameters",
+    "Exact camera-frame WiLoR orientation and missing side fallback"
+  ],
+  "warnings": [
+    "MMCV release warning from <BODY_ENV>.",
+    "SMPL backend reports ten shape coefficients.",
+    "PyTorch scatter_reduce API is marked beta."
+  ],
+  "redaction": "Absolute paths and environment warning locations elided. Commands, exceptions, exit codes and numerical outcomes retained.",
+  "exit_status": 0
+}
