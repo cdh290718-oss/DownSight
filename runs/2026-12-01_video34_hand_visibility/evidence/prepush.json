@@ -1,0 +1,67 @@
+{
+  "remote_base": "7c1055afab38743bdff293137f7cdac8b842289e",
+  "outgoing_commits_before_experiment": 0,
+  "files": {
+    "runs/2026-12-01_video34_hand_visibility/assets/video003_01_05.jpg": {
+      "bytes": 497188,
+      "sha256": "62c8e5319a8c4bee4139dfbd09cb25fe1a0a3bca3fdebc29bf09f310b8215ed7"
+    },
+    "runs/2026-12-01_video34_hand_visibility/assets/video003_06_10.jpg": {
+      "bytes": 464325,
+      "sha256": "a1635f0f6245af737bf4b6b4e1f4dfc270dd3904c9cbd15e8ff83f0ce5eadccc"
+    },
+    "runs/2026-12-01_video34_hand_visibility/assets/video004_01_05.jpg": {
+      "bytes": 538835,
+      "sha256": "a59190212e2b801240532d5151620b70846880f8f78e1b1216de11d91cacd356"
+    },
+    "runs/2026-12-01_video34_hand_visibility/assets/video004_06_10.jpg": {
+      "bytes": 525938,
+      "sha256": "11a4aeebb33145aae3c3f343924a1ae804bbaaf3ec144c811a3da57f9f88f969"
+    },
+    "runs/2026-12-01_video34_hand_visibility/brief.md": {
+      "bytes": 241,
+      "sha256": "88b0bc89afd59471033ab12b07a782234f2c3ed3f949d05a302af2e6419031b2"
+    },
+    "runs/2026-12-01_video34_hand_visibility/contact.py": {
+      "bytes": 1721,
+      "sha256": "ae8c94452a9afc05044fc4f65c2778df567399e819a29b9e73437319519bec78"
+    },
+    "runs/2026-12-01_video34_hand_visibility/evidence/contact.json": {
+      "bytes": 417,
+      "sha256": "95da09e4e3e0ca83357999d0a598b60c51e1293b346fdb11dcb00314b945c68b"
+    },
+    "runs/2026-12-01_video34_hand_visibility/evidence/execution.json": {
+      "bytes": 740,
+      "sha256": "0048bc4d6c8fd89dc853246b2e02fcdfd5c3209a4208e83fa0d4a86896a82a9f"
+    },
+    "runs/2026-12-01_video34_hand_visibility/evidence/results.json": {
+      "bytes": 11970,
+      "sha256": "592b2ba68d8237b11777d66e2dc340883027a19961614de53d63c62ad065e2f3"
+    },
+    "runs/2026-12-01_video34_hand_visibility/report.md": {
+      "bytes": 3682,
+      "sha256": "3e41bdc132e0a8a45a3c48f28738cf0eb73536a2b399aead8bcd3ee46d887e4b"
+    },
+    "runs/2026-12-01_video34_hand_visibility/review.md": {
+      "bytes": 190,
+      "sha256": "61897a09b5e344cea5041d6730b267f337c50bbd117136066e2ff57b20b63eef"
+    },
+    "runs/2026-12-01_video34_hand_visibility/summarize.py": {
+      "bytes": 2543,
+      "sha256": "e679b2c1992ba49384d33dc9e7ce09a49ee89736416c1b6944f866a21131781c"
+    }
+  },
+  "existing_unrelated_worktree_changes_excluded": true,
+  "all_files_below_50_mb": true,
+  "derived_jpegs_no_exif": true,
+  "no_absolute_development_paths_or_credentials_found": true,
+  "datasets_raw_images_videos_weights_arrays_raw_output_provenance_patches_excluded": true,
+  "scope": "This run only; manifest excludes the self-referential receipt.",
+  "commands": [
+    "git ls-remote origin refs/heads/main",
+    "git diff --cached --check",
+    "git diff --cached --name-only",
+    "git show :<FILE>"
+  ],
+  "exit_status": 0
+}
