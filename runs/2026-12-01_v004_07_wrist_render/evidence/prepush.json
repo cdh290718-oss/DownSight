@@ -1,0 +1,55 @@
+{
+  "remote_base": "ec3849c46008b88f588f00a13ac95bd5a6ed24d3",
+  "outgoing_commits_before_experiment": 0,
+  "files": {
+    "runs/2026-12-01_v004_07_wrist_render/assets/v004_07_mesh.jpg": {
+      "bytes": 827258,
+      "sha256": "0ab717140be5f6c4135d5c660a14d26765ddc4ebf5ff1d2e554c3e09df47a8eb"
+    },
+    "runs/2026-12-01_v004_07_wrist_render/assets/v004_07_obj.jpg": {
+      "bytes": 88275,
+      "sha256": "faf478382e02c040eb7d5fcc05c02f2c38eecd636222e8304be7daa24c0655b1"
+    },
+    "runs/2026-12-01_v004_07_wrist_render/brief.md": {
+      "bytes": 257,
+      "sha256": "ffd825a97078d7ff76a76a7100faf9a8c7194c8b6700579d10709b1f3249cb57"
+    },
+    "runs/2026-12-01_v004_07_wrist_render/evidence/execution.json": {
+      "bytes": 510,
+      "sha256": "012f3523e9287f6188e2471b7eb60472871d5d363c00d698761126bdd7b8343c"
+    },
+    "runs/2026-12-01_v004_07_wrist_render/evidence/results.json": {
+      "bytes": 1596,
+      "sha256": "70c2c5066603ab6157270eaa166acdb60cac8e1168978e880353ae7b1e2bff3f"
+    },
+    "runs/2026-12-01_v004_07_wrist_render/render.py": {
+      "bytes": 3910,
+      "sha256": "e61d3cbc3bbfd4256c8f754725dfd6448faff812a5feea6c53c30da7129aa567"
+    },
+    "runs/2026-12-01_v004_07_wrist_render/report.md": {
+      "bytes": 1123,
+      "sha256": "7919fac71f4b90cc361283ca5f47387a28fba99b09160b38b88c5cad1169e2e2"
+    },
+    "runs/2026-12-01_v004_07_wrist_render/review.md": {
+      "bytes": 113,
+      "sha256": "ff290bdf3068dc591ca5522198c5072bfe1ebdee56532d9b2924082dcafba3b6"
+    },
+    "runs/2026-12-01_v004_07_wrist_render/run.sh": {
+      "bytes": 534,
+      "sha256": "dcc91bbde60d4bb4c693806d37cf34e3d5598b48ab8795e99ce2d15e06a0fe87"
+    }
+  },
+  "existing_unrelated_worktree_changes_excluded": true,
+  "all_files_below_50_mb": true,
+  "derived_jpegs_no_exif": true,
+  "no_absolute_development_paths_or_credentials_found": true,
+  "datasets_raw_images_videos_weights_arrays_raw_output_provenance_patches_excluded": true,
+  "scope": "This run only; manifest excludes the self-referential receipt.",
+  "commands": [
+    "git ls-remote origin refs/heads/main",
+    "git diff --cached --check",
+    "git diff --cached --name-only",
+    "git show :<FILE>"
+  ],
+  "exit_status": 0
+}
