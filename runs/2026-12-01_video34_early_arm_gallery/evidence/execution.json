@@ -1,0 +1,23 @@
+{
+  "baseline": "c38d1a85b2dd823877b2f73327c394521af85408",
+  "command_prefix": "bash runs/2026-12-01_video34_early_arm_gallery/run.sh",
+  "stages": [
+    {"arguments": ["003", "early_init"], "exit": 0},
+    {"arguments": ["003", "measure_early_arm"], "exit": 0, "verification": "Reran measurement and compared the evaluation SHA-256."},
+    {"arguments": ["003", "forearm"], "exit": 0, "groups_zero_based": [[0,1,2],[3,4,5],[6,7],[8,9]]},
+    {"arguments": ["003", "forearm", "--control"], "exit": 0, "groups_zero_based": [[0,1,2],[3,4,5],[6,7],[8,9]]},
+    {"arguments": ["003", "gallery"], "exit": 0},
+    {"arguments": ["004", "gallery"], "exit": 0, "verification": "Reran with shorter fallback labels in the images."},
+    {"arguments": ["004", "early_init"], "exit": 0, "verification": "Replay checkpoints compared byte for byte with the archived Video 004 training checkpoints."}
+  ],
+  "recovered": {"exit": 143, "detail": "The batch session for Video 003 pairs 04 to 06 returned 143 despite producing the subgroup receipts. Reran the affected group under both settings and compared all six SHA-256 hashes."},
+  "verification": {
+    "exported_obj_readbacks": 20,
+    "frame_views": 40,
+    "overviews": 2,
+    "checks": ["Raster files and OBJ hashes match their case receipts.", "Final and baseline metrics coincide for fallback cases.", "Video 004 final picks and joint and surface totals match the preceding committed results."],
+    "exit": 0
+  },
+  "local_artifacts": "<WORKSPACE>/outputs/video34_early_arm_gallery/<CLIP>",
+  "redaction": "The workspace path is replaced by <WORKSPACE>. Full console logs, floating point parameters, checkpoints and OBJ files are kept locally."
+}
