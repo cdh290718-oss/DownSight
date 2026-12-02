@@ -1,0 +1,102 @@
+{
+  "method_id": "golden-d-2d-v9h",
+  "name": "黄金 D v9h",
+  "status": "frozen_arm_hand_research_method",
+  "parent_manifest": "configs/golden_d.2d-v8h.json",
+  "architecture": "docs/downsight/golden-d-v9h/README.md",
+  "implementation": "runss/2026-12-02_golden_d_v9h/v9h.py",
+  "launcher": "runss/2026-12-02_golden_d_v9h/run.sh",
+  "verification": "runss/2026-12-02_golden_d_v9h/evidence/compatibility.json",
+  "source_reference_commits": [
+    "17e4fe1",
+    "5479c50"
+  ],
+  "routing": {
+    "selected_candidate": "v8h_selected",
+    "fallback": "screen each shoulder after attachment; require arm_trunk, deep_count, absolute_over60 all positive"
+  },
+  "coarse": {
+    "axes": [
+      "collar",
+      "upper_arm",
+      "forearm"
+    ],
+    "caps_deg": [
+      60,
+      145,
+      100
+    ],
+    "grid_step_deg": [
+      10,
+      5
+    ],
+    "ranking": "sum of side-normalized arm_trunk, absolute_over60 and deep_contact_area_mm2"
+  },
+  "fine": {
+    "side": "flagged side with largest remaining arm_trunk",
+    "offset_grids_deg": [
+      [
+        -10,
+        10,
+        2
+      ],
+      [
+        -4,
+        4,
+        1
+      ]
+    ],
+    "ranking": [
+      "mean local wrist angle over matched hands",
+      "sharp edges and weighted elbow axis deviation",
+      "offset tuple"
+    ],
+    "whole_mesh_counts": [
+      "total",
+      "hand_internal",
+      "hand_external"
+    ]
+  },
+  "locked_files": [
+    {
+      "path": "configs/golden_d.2d-v8h.json",
+      "sha256": "7bab439bd8eb69dc56184257c102856091928b9a3641e0f2e48da1074b605758"
+    },
+    {
+      "path": "runss/2026-12-02_golden_d_v9h/v9h.py",
+      "sha256": "8608fa446c44c45382ddd13fe1156d802fb0419b7b857ef8d43f15eb46e62d7f"
+    },
+    {
+      "path": "runss/2026-12-02_golden_d_v9h/replay.py",
+      "sha256": "280e46ab98fac32d1470ae675c16e0d96c6b913ffb2238e0c4b77f8e427150af"
+    },
+    {
+      "path": "runss/2026-12-02_golden_d_v9h/run.sh",
+      "sha256": "dc442a048dee835b434e198d599f7d244cac2076f791f1d15f8baf0fdbdae5d4"
+    },
+    {
+      "path": "runss/2026-12-02_golden_d_v9h/check.py",
+      "sha256": "d1d57dd675c1c7ccfa5e9f284973e6d91ee3aa75cd704a01d9f7ab4a3b7c92db"
+    },
+    {
+      "path": "runss/2026-12-02_golden_d_v9h/evidence/compatibility.json",
+      "sha256": "c6d7c83b7a3dfb73db685021a1ec1884941699e967e85b843a8d27cabda4c0e3"
+    },
+    {
+      "path": "runs/2026-12-02_video003_v8h_5s/paths_local.py",
+      "sha256": "1e8c6a4bd2ababf1f2c4c339d08a32d5cfc58c32fbc367c1237c1a719eea04ce"
+    },
+    {
+      "path": "runs/2026-12-02_video003_v8h_5s/finish.py",
+      "sha256": "af4b387f1fb487b494942d7ea3749d3a83da54d7cb74470287167e852495e194"
+    },
+    {
+      "path": "runss/2026-12-02_video004_new_arms/arm_job.py",
+      "sha256": "466805b8166363642420db666ce52136974c140310066b896636b1a1b829f46b"
+    },
+    {
+      "path": "runss/2026-12-02_video004_new_arms/body_job.py",
+      "sha256": "d58532cc4bb70a5d13e0445a386d09d86612827a33172968631adacf428eccce"
+    }
+  ]
+}

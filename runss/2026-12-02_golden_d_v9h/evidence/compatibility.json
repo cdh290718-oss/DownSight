@@ -1,0 +1,136 @@
+{
+  "baseline": "2677b3478072e53744776e52b3fee45d70146329",
+  "worktree_dirty": true,
+  "frames": {
+    "v003_f0274": {
+      "v8h_choice": 1,
+      "status": "v8h_selected",
+      "matched_hands": [
+        "left",
+        "right"
+      ],
+      "v8h_sha256": "e22dc42bc0e33f06696e3fd9794a1008db30ba481e02f1f30c04e54d353c6ad6",
+      "v9h_sha256": "e22dc42bc0e33f06696e3fd9794a1008db30ba481e02f1f30c04e54d353c6ad6",
+      "v8h_trials_sha256": "1c24f0027ffb975cf39f277ea6f72880cd48d6fe83723648936a6fe25874e0fd",
+      "body_input_sha256": "2aba3bd5f4774a011309b5aaa4cffdfc884b2616a260748c225e92af4464a8f7",
+      "command": "bash runss/2026-12-02_golden_d_v9h/run.sh replay 274",
+      "exit_status": 0
+    },
+    "v003_f0276": {
+      "v8h_choice": null,
+      "status": "refined",
+      "matched_hands": [
+        "left",
+        "right"
+      ],
+      "v8h_sha256": "80ea533ed5f4c4d260cbe74f4a9cc53c478c16322937fd67348ff6f1b16dba53",
+      "v9h_sha256": "7c30b0837ed044c32ba93615097a3b7ee0d80b2744643259cacfbc0d00549047",
+      "v8h_trials_sha256": "26358fc3a04ce9730c6249e623fa8c6c567de859458df6b04d3b24dd2ba32bd3",
+      "body_input_sha256": "2aba3bd5f4774a011309b5aaa4cffdfc884b2616a260748c225e92af4464a8f7",
+      "command": "bash runss/2026-12-02_golden_d_v9h/run.sh replay 276",
+      "exit_status": 0,
+      "v8h_arm_trunk": [
+        77,
+        76
+      ],
+      "v9h_arm_trunk": [
+        13,
+        47
+      ],
+      "v9h_over60": [
+        19,
+        17
+      ],
+      "pixels": [
+        9.310023036203466,
+        9.310022705037765
+      ],
+      "joint_delta_mm": 4.214684851431544e-05,
+      "palm_delta_deg": {
+        "left": 2.5887365238920027e-06,
+        "right": 6.920524688463827e-06
+      }
+    },
+    "v003_f0277": {
+      "v8h_choice": null,
+      "status": "refined",
+      "matched_hands": [
+        "left",
+        "right"
+      ],
+      "v8h_sha256": "ef7248d2df28155227360482f28811759bcf8ee1d06a9b74ecf5be611d7e78c6",
+      "v9h_sha256": "29ad2571da0fb1022228ed2ea047b4a227c4531cdde9746d1e47d93e3f92a3ce",
+      "v8h_trials_sha256": "a0234e63a96f0d3a6709d61a3831ef4edd89885e24c291693f3427cb6ffa8d15",
+      "body_input_sha256": "2aba3bd5f4774a011309b5aaa4cffdfc884b2616a260748c225e92af4464a8f7",
+      "command": "bash runss/2026-12-02_golden_d_v9h/run.sh replay 277",
+      "exit_status": 0,
+      "v8h_arm_trunk": [
+        74,
+        70
+      ],
+      "v9h_arm_trunk": [
+        12,
+        50
+      ],
+      "v9h_over60": [
+        15,
+        17
+      ],
+      "pixels": [
+        9.641700994096507,
+        9.641700874929994
+      ],
+      "joint_delta_mm": 8.560065396272636e-05,
+      "palm_delta_deg": {
+        "left": 3.992389708177224e-06,
+        "right": 7.004745692099132e-06
+      },
+      "reference_refined_sha256": "29ad2571da0fb1022228ed2ea047b4a227c4531cdde9746d1e47d93e3f92a3ce"
+    },
+    "v003_f0278": {
+      "v8h_choice": null,
+      "status": "repaired",
+      "matched_hands": [
+        "left",
+        "right"
+      ],
+      "v8h_sha256": "2a41ac978675dd0a852b5995f82543b73016047656af78594e8d82b49e16f4ad",
+      "v9h_sha256": "a87e41a2fe24bd6e09cff9ff9e52e793714c92fa50463946cb27220e085b0bfb",
+      "v8h_trials_sha256": "7a8a77a8f618fbb42dd95cdfd9676df7b2a02d42fd65b9887da97b56ff3a0efc",
+      "body_input_sha256": "2aba3bd5f4774a011309b5aaa4cffdfc884b2616a260748c225e92af4464a8f7",
+      "command": "bash runss/2026-12-02_golden_d_v9h/run.sh replay 278",
+      "exit_status": 0,
+      "v8h_arm_trunk": [
+        80,
+        67
+      ],
+      "v9h_arm_trunk": [
+        21,
+        52
+      ],
+      "v9h_over60": [
+        14,
+        18
+      ],
+      "pixels": [
+        9.858898351192677,
+        9.858898326372678
+      ],
+      "joint_delta_mm": 0.00013493575355792806,
+      "palm_delta_deg": {
+        "left": 8.651318453164829e-07,
+        "right": 4.702109290300346e-06
+      }
+    }
+  },
+  "screen_only": {
+    "v8h_selected": 100,
+    "fallback": 190,
+    "both_shoulders_flagged": 190
+  },
+  "runtime_warnings": [
+    "MMCV deprecation",
+    "SMPL ten shape coefficients",
+    "PyTorch scatter_reduce beta API"
+  ]
+}
