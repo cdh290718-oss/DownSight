@@ -1,0 +1,11 @@
+{
+  "baseline_at_start": "493e954460d794f7e4de774f273d6908f8aef525",
+  "main_at_render_check": "851d42686709331a77fbef7d7d38ec5868a50815",
+  "input_run_commit": "8aecd70",
+  "worktree_dirty": true,
+  "commands": [
+    {"command": "python <RUN>/locate.py", "exit": 0},
+    {"command": "PYTHONPATH=. OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 <body_python> -Bu <RUN>/diagnose.py 003", "exit": 0}
+  ],
+  "warnings": ["MMCV deprecation notice", "SMPL layer using 10 shape coefficients"]
+}
