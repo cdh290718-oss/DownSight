@@ -2,12 +2,13 @@
 
 DownSight 探索从头戴下视双目图像恢复人体姿态与体型。
 
-**当前黄金 D 为 `golden-d-2d-v7`。** 从双目自动肩点估计三维肩中点，用肩髋初始朝向把标准体型的肩到 Head 偏移转到相机坐标，再用估计 Head 运行原 v3 身体拟合。每对同步鱼眼图像共享一具 SMPL-X 人体。
+**当前黄金 D 身体研究基线为 `golden-d-2d-v7`。** 从双目自动肩点估计三维肩中点，用肩髋初始朝向把标准体型的肩到 Head 偏移转到相机坐标，再用估计 Head 运行原 v3 身体拟合。每对同步鱼眼图像共享一具 SMPL-X 人体。
 
 [黄金 D v7 架构与运行](docs/downsight/golden-d-v7/README.md) · [当前版本清单](configs/golden_d.current.json) · [冻结 100 对评测](runs/2026-11-29_v3_midshoulder_head100/report.md) · [v7 定版核验](runs/2026-11-29_golden_d_v7/report.md) · [原 EgoSMPLX 部署入口](README_LEGACY.md)
 
 | 版本 | 识别特征 | 用途 |
 |---|---|---|
+| **黄金 D v8h** | 双目肘轴与肩部几何筛选，WiLoR 接腕，按腕部局部旋转选解 | [手臂与手部定版](docs/downsight/golden-d-v8h/README.md) |
 | 黄金 D v7 | 双目自动肩中点推算 Head，原 v3 身体拟合 | [当前身体研究基线](docs/downsight/golden-d-v7/README.md) |
 | 黄金 D v5 | v4 身体，WiLoR 固定指姿，双目只转腕 | [手部研究归档](docs/downsight/golden-d-v5/README.md) |
 | 黄金 D v4 | v3 起步，完整双目轮廓，手指、踝及前脚掌在身体阶段固定 | [v5 的身体阶段](docs/downsight/golden-d-v4/README.md) |

@@ -1,0 +1,46 @@
+{
+  "baseline": "7ef3b3817279d0da306bb19a34cf2ebe289e0031",
+  "manifest_sha256": "7bab439bd8eb69dc56184257c102856091928b9a3641e0f2e48da1074b605758",
+  "files_checked": 25,
+  "worktree": "Release files and index entries; unrelated pre-existing changes",
+  "commands": [
+    {
+      "command": "bash runss/2026-12-02_golden_d_v8h/run.sh check",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_golden_d_v8h/run.sh replay 003",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_golden_d_v8h/run.sh replay 004",
+      "exit_status": 0
+    }
+  ],
+  "replays": [
+    {
+      "method_id": "golden-d-2d-v8h",
+      "clip": "003",
+      "exit_status": 0,
+      "reference_sha256": "ef950022b5c77350ca80519c2247887a892f222965726443d05af09ca87deade",
+      "selected": {
+        "v003_new01": null,
+        "v003_new02": null,
+        "v003_new03": 14,
+        "v003_new04": null
+      }
+    },
+    {
+      "method_id": "golden-d-2d-v8h",
+      "clip": "004",
+      "exit_status": 0,
+      "reference_sha256": "b59ba27efe16f2e686d0de3e2c32bde96188e713f83d36961f1dd918c86a8b39",
+      "selected": {
+        "v004_new01": 2,
+        "v004_new02": 12,
+        "v004_new03": null,
+        "v004_new04": 0
+      }
+    }
+  ]
+}

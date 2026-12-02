@@ -1,0 +1,175 @@
+{
+  "method_id": "golden-d-2d-v8h",
+  "name": "黄金 D v8h",
+  "suffix": "h = hand",
+  "status": "frozen_arm_hand_research_method",
+  "source_commit": "7ef3b3817279d0da306bb19a34cf2ebe289e0031",
+  "architecture": "docs/downsight/golden-d-v8h/README.md",
+  "body_manifest": "configs/golden_d.2d-v7.json",
+  "body": "mean-shape SMPL-X, triangulated shoulder midpoint Head and v3 body/candidates",
+  "arm": {
+    "seeds_deg": [
+      [
+        0,
+        0
+      ],
+      [
+        65,
+        -65
+      ],
+      [
+        -65,
+        65
+      ]
+    ],
+    "steps": 1800,
+    "checkpoints": [
+      600,
+      1200,
+      1800
+    ],
+    "distal_twists_deg": [
+      "original",
+      -85,
+      -45,
+      0,
+      45,
+      85
+    ],
+    "hinge_prior_weight": 0.018,
+    "absolute_fold_count_veto": false
+  },
+  "hands": {
+    "source": "wrist-matched perspective WiLoR",
+    "detector_confidence_min": 0.2,
+    "box_margin_diagonal_fraction": 0.15,
+    "box_margin_px": [
+      12,
+      48
+    ],
+    "target": "physical-camera palm orientation and MANO finger rotations",
+    "fallback": "retain incoming wrist and finger local pose for each unmatched hand"
+  },
+  "selector": {
+    "eligibility": "archived local feasibility and per-side geometry gates before and after attachment",
+    "ranking": [
+      "mean local wrist rotation magnitude in degrees over matched hands (zero matched: constant zero)",
+      "existing sharp-edge and reliability-weighted elbow-axis score",
+      "candidate index"
+    ],
+    "final_gate": "total, hand_internal and hand_external intersection counts each <= original body with same hand observations",
+    "fallback": "original v3-selected body plus same per-hand WiLoR attachment"
+  },
+  "implementation": "runss/2026-12-02_arm_wrist_rank/rank.py",
+  "launcher": "runss/2026-12-02_golden_d_v8h/run.sh",
+  "reference": {
+    "clips": [
+      "003",
+      "004"
+    ],
+    "pairs": 8,
+    "report": "runss/2026-12-02_arm_wrist_rank/report.md"
+  },
+  "locked_files": [
+    {
+      "path": "configs/golden_d.2d-v7.json",
+      "sha256": "06c63fa3b31d4f3d17c61f028a5e95a7e78963aa28c2c18b2b3f66b67290de7c"
+    },
+    {
+      "path": "configs/golden_d.2d-v3.json",
+      "sha256": "c38dc072ff9d4b77a3d9da8ab0020e5dbdfefd47e7ee1153da3cdbfcc909323a"
+    },
+    {
+      "path": "runs/2026-11-25_realvideo4_dv3/detect.py",
+      "sha256": "9a5fa19a64ff475c8ecd7016661cbc8058a6e01a932599d31072206efdf25db0"
+    },
+    {
+      "path": "runs/2026-11-29_video003_midshoulder_native_wilor/fit.py",
+      "sha256": "0fbced0699cb6c5534c9a8476a8fc8d248261ddcf275a5b2e9a45bf733e2241f"
+    },
+    {
+      "path": "runs/2026-11-29_video34_dv3_wrist_gated/predict_hands.py",
+      "sha256": "7cbaab4f86d0cd7408ad24cfdd262b25ec63fb4ae57d515bf90959342c4a3bed"
+    },
+    {
+      "path": "runs/2026-11-29_video34_dv3_wrist_gated/render_results.py",
+      "sha256": "b3fdca6d75dbbe602f48557e6b3ab0e09c97195ffd25d43c9cdb7e915b5f0a8c"
+    },
+    {
+      "path": "runs/2026-11-29_video003_midshoulder_native_wilor/export_results.py",
+      "sha256": "cc6968b3fe5a1ea03654d6f5e3e7921c67bae8ce87dcfad4b4e1eceef660ae2f"
+    },
+    {
+      "path": "runs/2026-11-27_hand_pose_transfer/transfer.py",
+      "sha256": "90ff5e092f3d50599972ec4e704063b96a3234cfe8e14903cebc62037d433e43"
+    },
+    {
+      "path": "runs/2026-12-01_video004_shoulder_hinge/geometry_terms.py",
+      "sha256": "3758bccaa954e744ccd14101aa430b8d3dcb2c0578f1b3691300c1014a2595ea"
+    },
+    {
+      "path": "runs/2026-12-01_video004_shoulder_hinge/fit_arms.py",
+      "sha256": "5caf6d10f78ad0ce5c0bd7455874e003679c78c9955d5d08bb19271ef057cc96"
+    },
+    {
+      "path": "runs/2026-11-24_elbow_limits/limits.py",
+      "sha256": "28aa1fc4a2c1422d1390e48f6b9d68067499c08202634224ffeab1b0dad6726b"
+    },
+    {
+      "path": "runs/2026-12-01_video34_early_arm_gallery/early_init.py",
+      "sha256": "b707f9cfe978e71a789e0946c7bf05e09131366a29da0a8d53e3a7773ba554cd"
+    },
+    {
+      "path": "runs/2026-12-01_video34_early_arm_gallery/measure_early_arm.py",
+      "sha256": "bd768985c0cea2e0f633d643dad1e247cc8364a11ea2eff88aea4533ba02f259"
+    },
+    {
+      "path": "runss/2026-12-02_video004_new_arms/body_job.py",
+      "sha256": "d58532cc4bb70a5d13e0445a386d09d86612827a33172968631adacf428eccce"
+    },
+    {
+      "path": "runss/2026-12-02_video004_new_arms/arm_job.py",
+      "sha256": "466805b8166363642420db666ce52136974c140310066b896636b1a1b829f46b"
+    },
+    {
+      "path": "runss/2026-12-02_arm_fold_tolerance/select_arms.py",
+      "sha256": "74e6ab4ec30c20b2f746ad588c449df7bc1a51f9801ef9861173c6c926598e90"
+    },
+    {
+      "path": "runss/2026-12-02_arm_fold_tolerance/selector.py",
+      "sha256": "cfb049cb64f6bf292370402065a8b24d203efa3d430b80cf845d0c690453b7c7"
+    },
+    {
+      "path": "runss/2026-12-02_arm_no_fold_gate/replay.py",
+      "sha256": "dfe041ccf00b6e811bb962b6dd2606856da08511ac07596d6c487b070a6dbe01"
+    },
+    {
+      "path": "egosmplx_pipeline/wilor_predict.py",
+      "sha256": "67040371870919b2d5d1c24d4bd766b63b20fc6ae03b51b9a35878c18c32bd4b"
+    },
+    {
+      "path": "runss/2026-12-02_arm_wrist_rank/rank.py",
+      "sha256": "5ce175de54d3fac724e948d7f301a3e791e16abac245e58f7e36f3c792412d78"
+    },
+    {
+      "path": "runss/2026-12-02_arm_wrist_rank/evidence/video003.json",
+      "sha256": "ef950022b5c77350ca80519c2247887a892f222965726443d05af09ca87deade"
+    },
+    {
+      "path": "runss/2026-12-02_arm_wrist_rank/evidence/video004.json",
+      "sha256": "b59ba27efe16f2e686d0de3e2c32bde96188e713f83d36961f1dd918c86a8b39"
+    },
+    {
+      "path": "runss/2026-12-02_golden_d_v8h/check.py",
+      "sha256": "50345d257ecdd96d8aa44b797491214854797a80d4f1e4b77fce65f0e69f161a"
+    },
+    {
+      "path": "runss/2026-12-02_golden_d_v8h/run.sh",
+      "sha256": "1f2b10ab48f208cf4f816cd1e05384f1c0f4a69fe73a07835b2b1b8ba70e5de6"
+    },
+    {
+      "path": "runss/2026-12-02_golden_d_v8h/replay.py",
+      "sha256": "725839bb7cdca646ee5e05355f730b177461be2e6dd360beff21359f04c10470"
+    }
+  ]
+}
