@@ -1,0 +1,23 @@
+{
+  "first_command": "ffmpeg -v error -xerror -i <MP4> -f null -",
+  "first_exit_status": 0,
+  "first_null_muxer_warning": "Application provided invalid, non monotonically increasing dts to muxer in stream 0: 219 >= 219",
+  "checked_command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-xerror",
+    "-i",
+    "outputs/video003_v8h_5s/video003_v8h_first5s.mp4",
+    "-fps_mode",
+    "passthrough",
+    "-enc_time_base",
+    "1:60000",
+    "-f",
+    "null",
+    "-"
+  ],
+  "exit_status": 0,
+  "stderr": "",
+  "independent_opencv_decode_count": 290
+}
