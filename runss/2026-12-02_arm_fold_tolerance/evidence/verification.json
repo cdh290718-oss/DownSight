@@ -1,0 +1,111 @@
+{
+  "baseline": "437941a8b667d7c4a4ed737c0889fcd59a3a2b30",
+  "examples": [
+    {
+      "pair": "v003_new01",
+      "changed": false,
+      "strict": null,
+      "relaxed": null
+    },
+    {
+      "pair": "v003_new02",
+      "changed": false,
+      "strict": null,
+      "relaxed": null
+    },
+    {
+      "pair": "v003_new03",
+      "changed": true,
+      "strict": null,
+      "relaxed": 4
+    },
+    {
+      "pair": "v003_new04",
+      "changed": false,
+      "strict": null,
+      "relaxed": null
+    },
+    {
+      "pair": "v004_new01",
+      "changed": false,
+      "strict": 18,
+      "relaxed": 18
+    },
+    {
+      "pair": "v004_new02",
+      "changed": false,
+      "strict": 23,
+      "relaxed": 23
+    },
+    {
+      "pair": "v004_new03",
+      "changed": false,
+      "strict": null,
+      "relaxed": null
+    },
+    {
+      "pair": "v004_new04",
+      "changed": false,
+      "strict": null,
+      "relaxed": null
+    }
+  ],
+  "equal_axis_same_start": [
+    {
+      "index": 12,
+      "twist": "original",
+      "right_axis_deg": 8.777108105293514,
+      "right_wrist_rotation_deg": 25.032596588134766,
+      "shoulder_intersections": 37
+    },
+    {
+      "index": 13,
+      "twist": -85.0,
+      "right_axis_deg": 8.777108105293514,
+      "right_wrist_rotation_deg": 72.29165649414062,
+      "shoulder_intersections": 27
+    },
+    {
+      "index": 14,
+      "twist": -45.0,
+      "right_axis_deg": 8.777108105293514,
+      "right_wrist_rotation_deg": 33.08755874633789,
+      "shoulder_intersections": 25
+    },
+    {
+      "index": 15,
+      "twist": 0.0,
+      "right_axis_deg": 8.777108105293514,
+      "right_wrist_rotation_deg": 16.222583770751953,
+      "shoulder_intersections": 33
+    },
+    {
+      "index": 16,
+      "twist": 45.0,
+      "right_axis_deg": 8.777108105293514,
+      "right_wrist_rotation_deg": 58.926483154296875,
+      "shoulder_intersections": 36
+    },
+    {
+      "index": 17,
+      "twist": 85.0,
+      "right_axis_deg": 8.777108105293514,
+      "right_wrist_rotation_deg": 98.57184600830078,
+      "shoulder_intersections": 39
+    }
+  ],
+  "source_trial_sha256": "934860fbefef27e9bfe244445cc0ee1ba57ed4ad6d88e7994505967b31e7bf1e",
+  "commands": [
+    {
+      "command": "bash runss/2026-12-02_arm_fold_tolerance/run.sh 003",
+      "cwd": "repository root",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_arm_fold_tolerance/run.sh 004",
+      "cwd": "repository root",
+      "exit_status": 0
+    }
+  ],
+  "exit_status": 0
+}
