@@ -1,0 +1,65 @@
+{
+  "pose_sha256": "8227d666c79861db828ecf2073640cabb0f0f78c4dc5b126ddd5a232e7230556",
+  "pair_manifest_sha256": "3ececba087f78f393cbb9b99755a305f74720d37509d33d0aa1f60b224a8735f",
+  "camera_sha256": [
+    "ed03f360490830791a5a17abf4c443d807b26b79111e45ed5b40791e001d7930",
+    "106498ed7cb27fcfd9842c7e7f12967ecae2bb8359a06aa991122ce9bf79f87d"
+  ],
+  "frame_count": 290,
+  "color_categories": [
+    "Body",
+    "Head",
+    "Left hand",
+    "Right hand"
+  ],
+  "mean_visible_pixels_by_eye_category": [
+    [
+      276740.3344827586,
+      2367.1793103448276,
+      7443.017241379311,
+      8044.996551724138
+    ],
+    [
+      268298.5103448276,
+      1762.4275862068966,
+      6499.134482758621,
+      8090.379310344828
+    ]
+  ],
+  "max_transform_roundtrip_m": 1.3322676295501878e-15,
+  "observations_per_eye": [
+    3480,
+    3480
+  ],
+  "joint_rmse_px_by_eye": {
+    "previous": [
+      17.485447019424548,
+      17.840180224558157
+    ],
+    "standing": [
+      32.075732200988014,
+      35.52038286032928
+    ]
+  },
+  "native_sources": [
+    {
+      "eye": "left",
+      "decoded": 792,
+      "csv": 791,
+      "max_residual_ms": 0.032200000000037754,
+      "tail": "last measured clock plus final container PTS interval",
+      "video_sha256": "19ed5b5234b63cf85883e475572e8a8cbedb8cbeef1ce759f260c5bf20955f35",
+      "csv_sha256": "64e0fe697d6793c82956d3596a3e358c74b2d97dd9bab6af6799d07ea1edbde0"
+    },
+    {
+      "eye": "right",
+      "decoded": 815,
+      "csv": 814,
+      "max_residual_ms": 0.033099999999564034,
+      "tail": "last measured clock plus final container PTS interval",
+      "video_sha256": "56ded5b06a54adbc94414fe45b124645b27ba5bc56d5e2d0f9f8cb2c37ba84da",
+      "csv_sha256": "9a809dc400c02276f579491492cf20d71bb2cb649848fd1a8463e9458dc88f79"
+    }
+  ],
+  "exit_status": 0
+}
