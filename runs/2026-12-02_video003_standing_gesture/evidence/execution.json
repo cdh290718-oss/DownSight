@@ -1,0 +1,23 @@
+{
+  "start_base": "0381f5bcebb545781277d540e09499ba29b74110",
+  "publication_parent": "17e4fe1bea4ce1a134d74c2938fa2795a65cce6c",
+  "input_experiment": "851d426",
+  "dirty": true,
+  "command": "bash runs/2026-12-02_video003_standing_gesture/run.sh",
+  "first_exit_status": 1,
+  "first_error": "ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 3 is different from 8)",
+  "correction": "Transpose only the last two axes of each rotation matrix in a joint batch.",
+  "final_exit_status": 0,
+  "source_image_checks": [
+    "first",
+    "reference",
+    "last"
+  ],
+  "visual_inspection_zero_based": [
+    0,
+    145,
+    277
+  ],
+  "contour_scanlines_per_height_band": 9,
+  "decoded_count": 290
+}
