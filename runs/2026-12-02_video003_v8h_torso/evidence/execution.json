@@ -1,0 +1,73 @@
+{
+  "baseline": "493e954460d794f7e4de774f273d6908f8aef525",
+  "command": "bash runs/2026-12-02_video003_v8h_torso/run.sh",
+  "worktree_dirty": true,
+  "first_attempt": {
+    "exit_status": 1,
+    "error": "AssertionError",
+    "failed_check": "assert np.max(floor_error)<.01"
+  },
+  "shared_plane_with_translation_without_clavicle": {
+    "exit_status": 0,
+    "metrics": {
+      "frames": 290,
+      "source_pose_sha256": "606acf5939cf23dd3444d34b5f5936725f8888e59468ddc24cda38862b3823a1",
+      "gain": 0.15,
+      "display_lean_gain": 0.35,
+      "max_ground_translation_mm": 1.3515087283418612,
+      "baseline_spine_p95_deg": {
+        "3": 27.61673138740926,
+        "6": 37.840993785318375,
+        "9": 46.33788486614842
+      },
+      "patch_vertex_counts": {
+        "chest": 99,
+        "abdomen": 76
+      },
+      "region_metrics": {
+        "previous": {
+          "chest": {
+            "internal_distance_spread_rms_mm": 18.990765011400175,
+            "pelvis_frame_center_range_mm": 178.42193250934244,
+            "display_center_range_mm": 140.17979094018605
+          },
+          "abdomen": {
+            "internal_distance_spread_rms_mm": 24.394694518689054,
+            "pelvis_frame_center_range_mm": 61.26976190341851,
+            "display_center_range_mm": 68.98854456685798
+          }
+        },
+        "stable": {
+          "chest": {
+            "internal_distance_spread_rms_mm": 4.986043092645344,
+            "pelvis_frame_center_range_mm": 85.65013557906786,
+            "display_center_range_mm": 50.9584541307584
+          },
+          "abdomen": {
+            "internal_distance_spread_rms_mm": 11.832649078929915,
+            "pelvis_frame_center_range_mm": 30.5153435708754,
+            "display_center_range_mm": 43.67464393868341
+          }
+        }
+      },
+      "display_pelvis_tilt_p05_p95_deg": [
+        4.496324215995067,
+        25.165955294927123
+      ],
+      "wrist_mm": {
+        "median": 8.33000234328132e-05,
+        "p95": 39.97468590430457,
+        "max": 53.749993024946306
+      },
+      "max_palm_delta_deg": 6.502306275652784e-06,
+      "max_abs_floor_mm": 0.0,
+      "exit_status": 0
+    }
+  },
+  "final_exit_status": 0,
+  "visual_inspection_frames": [
+    0,
+    110,
+    275
+  ]
+}

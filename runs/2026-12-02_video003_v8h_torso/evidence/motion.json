@@ -1,0 +1,55 @@
+{
+  "frames": 290,
+  "source_pose_sha256": "606acf5939cf23dd3444d34b5f5936725f8888e59468ddc24cda38862b3823a1",
+  "gain": 0.15,
+  "clavicle_cap_deg": 14.999999999999998,
+  "display_lean_gain": 0.35,
+  "max_ground_translation_mm": 1.3515087283418612,
+  "baseline_spine_p95_deg": {
+    "3": 27.61673138740926,
+    "6": 37.840993785318375,
+    "9": 46.33788486614842
+  },
+  "patch_vertex_counts": {
+    "chest": 99,
+    "abdomen": 76
+  },
+  "region_metrics": {
+    "previous": {
+      "chest": {
+        "internal_distance_spread_rms_mm": 18.990765011400175,
+        "pelvis_frame_center_range_mm": 178.42193250934244,
+        "display_center_range_mm": 140.17979094018605
+      },
+      "abdomen": {
+        "internal_distance_spread_rms_mm": 24.394694518689054,
+        "pelvis_frame_center_range_mm": 61.26976190341851,
+        "display_center_range_mm": 68.98854456685798
+      }
+    },
+    "stable": {
+      "chest": {
+        "internal_distance_spread_rms_mm": 5.704947846671256,
+        "pelvis_frame_center_range_mm": 85.38958028194081,
+        "display_center_range_mm": 51.47513402502066
+      },
+      "abdomen": {
+        "internal_distance_spread_rms_mm": 11.812643864787917,
+        "pelvis_frame_center_range_mm": 30.409092882257532,
+        "display_center_range_mm": 43.4969321770301
+      }
+    }
+  },
+  "display_pelvis_tilt_p05_p95_deg": [
+    4.496324215995067,
+    25.165955294927123
+  ],
+  "wrist_mm": {
+    "median": 8.33000234328132e-05,
+    "p95": 6.9794209292221385,
+    "max": 24.30122652130786
+  },
+  "max_palm_delta_deg": 6.502306275652784e-06,
+  "max_abs_floor_mm": 0.0,
+  "exit_status": 0
+}
