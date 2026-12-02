@@ -1,0 +1,45 @@
+{
+  "baseline_commit": "af19044bfdfecb893edc5b30108a0a5ff0dbda2f",
+  "run_command": "bash runss/2026-12-02_video003_new_arms/execute.sh",
+  "stage_exit_codes": {
+    "sample": 0,
+    "detect": 0,
+    "prepare": 0,
+    "fit": 0,
+    "select": 0,
+    "seed": 0,
+    "hands": 0,
+    "early": 0,
+    "measure": 0,
+    "control_0": 0,
+    "control_1": 0,
+    "control_2": 0,
+    "control_3": 0,
+    "hinge_0": 0,
+    "hinge_1": 0,
+    "hinge_2": 0,
+    "hinge_3": 0,
+    "render": 0,
+    "diagnose": 0,
+    "inspect_starts": 0,
+    "rejected_example": 0
+  },
+  "verify_command": "python -B runss/2026-12-02_video003_new_arms/verify.py",
+  "exit_status": 0,
+  "archived_sources": {
+    "body_job.py": "d58532cc4bb70a5d13e0445a386d09d86612827a33172968631adacf428eccce",
+    "arm_job.py": "466805b8166363642420db666ce52136974c140310066b896636b1a1b829f46b",
+    "diagnose.py": "868b46fee750fc57cdf9888042053659fcb867df78d07b4268ee22ee1084703b"
+  },
+  "private_trial_receipts": {
+    "v003_new01_control_forearm.json": "b1eb388ea7ca69a1040a539706865d52ae6997582421169cdc18627959e8b72a",
+    "v003_new01_forearm.json": "ee084b2d984979465e2718d77aee03b54b69c911e065ac5777669bbdf69632d9",
+    "v003_new02_control_forearm.json": "7abad4e6dfc8fceabc05f7e371b0f4a2b75a4d12da935420510e19d83ded26f2",
+    "v003_new02_forearm.json": "7abad4e6dfc8fceabc05f7e371b0f4a2b75a4d12da935420510e19d83ded26f2",
+    "v003_new03_control_forearm.json": "b40d0d196aafe5f56b014283dc70307c59cdc1f4051c41c83721c199f3fe6a23",
+    "v003_new03_forearm.json": "d5c515ac7367131c33437b3b82b13061a044314c2903c46fd121c9a01ef8e6a7",
+    "v003_new04_control_forearm.json": "01a241f3d4918af54b3e8b542938e81d324fb9b04753caf1778ca3115b03dcd1",
+    "v003_new04_forearm.json": "fbdf463587cb9d9ce1736c8030db47a52aa3917df5b4c0ade496f25966030004"
+  },
+  "worktree": "New run and index entry; pre-existing unrelated changes."
+}
