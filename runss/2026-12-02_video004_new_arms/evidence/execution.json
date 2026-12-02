@@ -1,0 +1,98 @@
+{
+  "baseline": "0cdc832c278a69fc0556f529f867eea30de3b3bc",
+  "working_tree": "new experiment files; unrelated pre-existing tracked and untracked changes",
+  "commands": [
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh sample",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh detect",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh prepare",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh fit",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh select",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh seed",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh hands",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh early",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh measure",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh hinge 0",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh hinge 1",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh hinge 2",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh hinge 3",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh control 0",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh control 1",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh control 2",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh control 3",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh render",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_video004_new_arms/run.sh diagnose",
+      "exit_status": 0
+    }
+  ],
+  "initial_failure": {
+    "stage": "early",
+    "exit_status": 1,
+    "error": "ImportError: cannot import name aggregate from gallery",
+    "recovery": "Load the archived early-arm gallery by its exact repository-relative file path; reran successfully prior to selection."
+  },
+  "artifacts": {
+    "v004_new01_control_forearm.json": "4b8db7a1d1dec2934620b694f39e698165d62cfbea1a9d399cdf37c41f9b79e4",
+    "v004_new01_forearm.json": "359b88af40800a2c5c5d9c379e2a72efad247c6c0d7952e0a82b810571b784d0",
+    "v004_new02_control_forearm.json": "9f2e6cd0834015a7322ca1a01c524232718bd4b6a7eb67335607b5df8980cf3d",
+    "v004_new02_forearm.json": "e1e3afbbed461dc7715953f1850809a2bcf36fa9def3a7595f8ec0710e888a93",
+    "v004_new03_control_forearm.json": "3f97de10ac80bec96fec5238894b7900c69202e0bd76f9ea83f427ed189bf409",
+    "v004_new03_forearm.json": "5a4262ee4c144a308d07627652e25be22ef61552d2de6aaf0a9718cc863265a8",
+    "v004_new04_control_forearm.json": "fae8e904955874bb3c4f64da5171c36572485f0b16cdb53b25cb1d3ce5bfeaff",
+    "v004_new04_forearm.json": "a5ff9378f26c500e100a54c6446dd47f33a0b9d9ee0e3a93fcf20c4b8693d9ac"
+  }
+}
