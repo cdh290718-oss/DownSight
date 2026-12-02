@@ -5,3 +5,4 @@
 | 2026-12-02 | [Video 004 新抽四对，检验双臂旋转选解](2026-12-02_video004_new_arms/report.md) | [四对正侧面总览](2026-12-02_video004_new_arms/assets/overview.jpg) |
 | 2026-12-02 | [Video 003 新抽四对，复核双臂旋转选解](2026-12-02_video003_new_arms/report.md) | [四对正侧面总览](2026-12-02_video003_new_arms/assets/overview.jpg) |
 | 2026-12-02 | [Video 003、004 八对，放宽肩部折角筛选](2026-12-02_arm_fold_tolerance/report.md) | [第 03 对新旧选解](2026-12-02_arm_fold_tolerance/assets/v003_new03_obj.jpg) |
+| 2026-12-02 | [去掉肩部折角边数硬条件，八对复核](2026-12-02_arm_no_fold_gate/report.md) | [Video 004 新抽第 04 对正侧面](2026-12-02_arm_no_fold_gate/assets/v004_new04_obj.jpg) |

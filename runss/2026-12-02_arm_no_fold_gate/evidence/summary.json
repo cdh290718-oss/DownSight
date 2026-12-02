@@ -1,0 +1,72 @@
+{
+  "v003_new03_local": [
+    {
+      "index": 4,
+      "previously_passed": true,
+      "right_axis_deg": 7.806754008875408,
+      "right_shoulder_intersections": 32,
+      "right_wrist_deg": 58.073326110839844,
+      "score": 31.45775967466304
+    },
+    {
+      "index": 14,
+      "previously_passed": true,
+      "right_axis_deg": 8.777108105293514,
+      "right_shoulder_intersections": 21,
+      "right_wrist_deg": 33.08755874633789,
+      "score": 38.8764679433426
+    },
+    {
+      "index": 16,
+      "previously_passed": true,
+      "right_axis_deg": 8.777108105293514,
+      "right_shoulder_intersections": 32,
+      "right_wrist_deg": 58.926483154296875,
+      "score": 32.8764679433426
+    },
+    {
+      "index": 22,
+      "previously_passed": false,
+      "right_axis_deg": 7.414395891289745,
+      "right_shoulder_intersections": 42,
+      "right_wrist_deg": 57.715518951416016,
+      "score": 38.30292424015405
+    }
+  ],
+  "command": [
+    "bash runss/2026-12-02_arm_no_fold_gate/run.sh 003",
+    "bash runss/2026-12-02_arm_no_fold_gate/run.sh 004"
+  ],
+  "exit_codes": [
+    0,
+    0
+  ],
+  "summary": {
+    "003": {
+      "hinge": {
+        "changed": [],
+        "locally_eligible_before": 3,
+        "locally_eligible_after": 4
+      },
+      "control": {
+        "changed": [],
+        "locally_eligible_before": 0,
+        "locally_eligible_after": 0
+      }
+    },
+    "004": {
+      "hinge": {
+        "changed": [
+          "v004_new04"
+        ],
+        "locally_eligible_before": 60,
+        "locally_eligible_after": 63
+      },
+      "control": {
+        "changed": [],
+        "locally_eligible_before": 0,
+        "locally_eligible_after": 0
+      }
+    }
+  }
+}
