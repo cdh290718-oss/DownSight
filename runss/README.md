@@ -9,3 +9,4 @@
 | 2026-12-02 | [八对手臂候选按腕部局部旋转排序](2026-12-02_arm_wrist_rank/report.md) | [Video 003 新 03 正侧面](2026-12-02_arm_wrist_rank/assets/v003_new03_obj.jpg) |
 | 2026-12-02 | [黄金 D v8h 手臂与手部定版](../docs/downsight/golden-d-v8h/README.md) | [八对归档核验](2026-12-02_golden_d_v8h/report.md) |
 | 2026-12-02 | [Video 003 五秒原片的肩部折痕定位](2026-12-02_v003_shoulder_frame/report.md) | [接手前后肩部放大](2026-12-02_v003_shoulder_frame/assets/shoulders.jpg) |
+| 2026-12-02 | [Video 003 第 277 帧和邻帧的回退双肩修复](2026-12-02_v003_shoulder_repair/report.md) | [第 277 帧肩部放大对照](2026-12-02_v003_shoulder_repair/assets/v003_f0277.jpg) |

@@ -1,0 +1,45 @@
+{
+  "baseline": "0381f5bcebb545781277d540e09499ba29b74110",
+  "worktree_dirty": true,
+  "input_batch": "video003_v8h_5s/b0260",
+  "command": "bash runss/2026-12-02_v003_shoulder_repair/run.sh 277 276 278",
+  "exit_status": 0,
+  "selection": {
+    "fold_deg": 60,
+    "deep_proxy_mm": 0.6,
+    "grid_steps_deg": [
+      10,
+      5
+    ],
+    "search_caps_deg": [
+      60,
+      145,
+      100
+    ]
+  },
+  "earlier_attempts": {
+    "upper_and_forearm_only": {
+      "276": "unresolved",
+      "277": "unresolved",
+      "278": "unresolved"
+    },
+    "with_collar_10deg_only": {
+      "276": "repaired",
+      "277": "unresolved",
+      "278": "repaired"
+    }
+  },
+  "warnings": [
+    "MMCV deprecation notice",
+    "SMPL model uses ten shape coefficients",
+    "scatter_reduce beta API"
+  ],
+  "files": {
+    "v003_f0276.jpg": "7cb2bc29b06c8e3bb07fa84315c6760b14b9dc14c538b3bffb6452b987133819",
+    "v003_f0276_full.jpg": "a460a8ac28db29af6195e24ff82cd7498dedee7cac451d133e4c8aa2dfeb76d6",
+    "v003_f0277.jpg": "8208ddbb529abec00436bd70dae253ec37ded1b7e8cf26f66e0bd0c31d679c8c",
+    "v003_f0277_full.jpg": "b892d310307d54bd71a4c97225a8ca84ec87bb69df62862cccb30b94179360e2",
+    "v003_f0278.jpg": "8fa1a59483df356aaa27a9867f3939fbd2b9fff96f45e4b0be3a2bcd2b7f35c3",
+    "v003_f0278_full.jpg": "fa10bacd121d358e39a55801f3d6453b6942639ec58de2f5faa56dadc79bb954"
+  }
+}
