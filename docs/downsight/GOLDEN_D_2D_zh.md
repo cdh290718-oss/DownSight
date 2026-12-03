@@ -2,6 +2,14 @@
 
 当前默认身体研究基线为 **`golden-d-2d-v7`**。用自动双肩中点和肩髋初始朝向估计 Head，再运行原 v3 的身体拟合与候选搜索。[v7 架构与运行](golden-d-v7/README.md) · [当前清单](../../configs/golden_d.current.json) · [v5 手部归档](golden-d-v5/README.md)
 
+## 默认正侧面展示
+
+黄金 D 的全身展示使用脚底对齐的正交正、侧视角，带地面网格和足底阴影。每组由第一具网格的双脚跟和前脚掌估计平面，组内网格共用刚体变换和尺度。脚底平面是展示参照。拟合及双目投影使用相机坐标中的姿态和网格。新图集将按行排列的网格、SMPL-X 三角面和原正面朝向传给 `render_floor_views`。[共用渲染器](../../egosmplx_pipeline/golden_d_views.py) · [腕角实验样例](../../runs/2026-12-02_arm_wrist_floor_views/report.md)
+
+- v7 拟合为每个成功选解输出 `floor_views/` 中的正侧面图，`floor_views.json` 给出帧对到文件的映射。
+- v8h 回放在 `assets/` 生成各帧的 `*_obj.jpg`，换解帧使用上下排对照。
+- v9h 回放生成 `floor_views.jpg`，上排为 v8h，下排为 v9h。
+
 ## 历史连续拟合基线 v1 与 v2
 
 v2 的归档参考实现取冻结集运行器的 RW20000 条件。[v2 图解](golden-d-v2/README.md) · [v2 清单](../../configs/golden_d.2d-v2.json) · [v2 拟合入口](../../runs/2026-11-19_rw_frozen200_free12/run_fit.py)

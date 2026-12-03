@@ -1,0 +1,100 @@
+{
+  "baseline": "8cf2fcaff6c762a86d3204fdb3d5df3b77553cc4",
+  "worktree_dirty": true,
+  "reference_commit": "6ce841e16acf42cfb930ef17f7da773968a7fe0e",
+  "scope": "default Golden D v7, v8h and v9h presentation",
+  "sample_sha256": "b95ebb96d96311293e89fa48850a339229091bc099316c2700f0edfb1d6c1b45",
+  "repeat_v9h_277_image_identical": true,
+  "commands": [
+    {
+      "command": "bash runs/2026-11-29_golden_d_v7/run.sh replay check",
+      "exit_status": 0,
+      "log_excerpt": [
+        "Verified v7 and inherited v3 file hashes"
+      ]
+    },
+    {
+      "command": "bash runs/2026-11-29_golden_d_v7/run.sh method <LOCAL_OUTPUT>/v7_input.json <LOCAL_OUTPUT>/v7",
+      "exit_status": 0,
+      "log_excerpt": [
+        "step 20000 / 20000 feasible 1 / 1 mean loss 0.002770049497485161 elapsed_s 105.0",
+        "DONE 1 fits"
+      ]
+    },
+    {
+      "command": "bash runss/2026-12-02_golden_d_v8h/run.sh replay 003",
+      "exit_status": 0,
+      "log_excerpt": [
+        "WARNING: You are using a SMPL model, with only 10 shape coefficients.",
+        "v003_new01 None None",
+        "v003_new02 None None",
+        "v003_new03 4 14",
+        "v003_new04 None None",
+        "outputs/golden_d_v8h_replay/003__lc86rlg/verified.json"
+      ]
+    },
+    {
+      "command": "bash runss/2026-12-02_golden_d_v8h/run.sh replay 004",
+      "exit_status": 0,
+      "log_excerpt": [
+        "WARNING: You are using a SMPL model, with only 10 shape coefficients.",
+        "v004_new01 18 2",
+        "v004_new02 23 12",
+        "v004_new03 None None",
+        "v004_new04 0 0",
+        "outputs/golden_d_v8h_replay/004_0s_8gzm4/verified.json"
+      ]
+    },
+    {
+      "command": "bash runss/2026-12-02_golden_d_v9h/run.sh replay 274",
+      "exit_status": 0,
+      "log_excerpt": [
+        "outputs/golden_d_v9h/v003_f0274_trb4i_bc/receipt.json"
+      ]
+    },
+    {
+      "command": "bash runss/2026-12-02_golden_d_v9h/run.sh replay 277",
+      "exit_status": 143,
+      "log_excerpt": [
+        "WARNING: You are using a SMPL model, with only 10 shape coefficients.",
+        "<WORKSPACE>:158: UserWarning: scatter_reduce() is in beta and the API may change at any time. (Triggered internally at  <WORKSPACE>",
+        "  occupied = torch.zeros_like(self.face_area_mm2).scatter_reduce("
+      ]
+    },
+    {
+      "command": "bash runss/2026-12-02_golden_d_v9h/run.sh replay 277",
+      "exit_status": 0,
+      "log_excerpt": [
+        "outputs/golden_d_v9h/v003_f0277_tmdhu_0r/receipt.json"
+      ]
+    },
+    {
+      "command": "python -B -m pytest -q -p no:cacheprovider",
+      "exit_status": 1,
+      "log_excerpt": [
+        "<WORKSPACE>: No module named pytest"
+      ]
+    },
+    {
+      "command": "<BODY_PYTHON> -B -m unittest discover -s tests",
+      "exit_status": 0,
+      "log_excerpt": [
+        "..........................",
+        "----------------------------------------------------------------------",
+        "Ran 26 tests in 0.103s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 PYTHONPATH=<WORKSPACE> python -B runs/2026-12-03_golden_d_floor_views/verify.py",
+      "exit_status": 0,
+      "log_excerpt": [
+        "v9h verified 37 parent and extension file pins",
+        "v003_f0274 v8h_selected verified",
+        "v9h verified 37 parent and extension file pins",
+        "v003_f0277 refined verified"
+      ]
+    }
+  ]
+}

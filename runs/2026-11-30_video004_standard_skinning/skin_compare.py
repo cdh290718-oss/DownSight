@@ -21,11 +21,12 @@ read, write, sha, mat = position.read, position.write, position.sha, position.ma
 audit = balance.audit
 
 
-def render(key, meshes, faces, root, labels, poses, photos, cameras, grids):
-    bases = (root, root @ mat([0., np.pi/2, 0.]))
-    coords = [np.vstack(list(meshes.values())) @ basis for basis in bases]
-    centers = [(v.min(0) + v.max(0))*.5 for v in coords]
-    zoom = min(min(315/np.ptp(v[:, 0]), 440/np.ptp(v[:, 1])) for v in coords)
+def render(key, meshes, faces, root, labels, poses, photos, cameras, grids, *, full_view=None):
+    if full_view is None:
+        bases = (root, root @ mat([0., np.pi/2, 0.]))
+        coords = [np.vstack(list(meshes.values())) @ basis for basis in bases]
+        centers = [(v.min(0) + v.max(0))*.5 for v in coords]
+        zoom = min(min(315/np.ptp(v[:, 0]), 440/np.ptp(v[:, 1])) for v in coords)
     side_panels, stereo_panels, pixels = [], [], {}
     for name, vertices in meshes.items():
         scene = proj.make_scene(vertices, faces)
@@ -39,6 +40,8 @@ def render(key, meshes, faces, root, labels, poses, photos, cameras, grids):
             eyes.append(proj.header(overlay, f'{key} cam{i+3}  {name}', zip(proj.CATEGORIES, proj.COLORS)))
             pixels[name].append(count)
         stereo_panels.append(np.hstack(eyes))
+        if full_view is not None:
+            continue
         panels = []
         for label, basis, center in zip(('front', 'side'), bases, centers):
             image = src.free_render(vertices, faces, basis, center, zoom)
@@ -46,8 +49,9 @@ def render(key, meshes, faces, root, labels, poses, photos, cameras, grids):
             proj.label(image, f'{name} | {label}', (14, 25))
             panels.append(image)
         side_panels.append(np.hstack(panels))
+    presentation = full_view(meshes, faces, root) if full_view is not None else np.vstack(side_panels)
     return dict(mesh_projection=proj.save(key+'_mesh', np.vstack(stereo_panels)),
-                full_render=proj.save(key+'_obj', np.vstack(side_panels)), visible_pixels=pixels)
+                full_render=proj.save(key+'_obj', presentation), visible_pixels=pixels)
 
 
 def main():

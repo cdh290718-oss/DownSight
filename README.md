@@ -6,6 +6,8 @@ DownSight 探索从头戴下视双目图像恢复人体姿态与体型。
 
 [黄金 D v7 架构与运行](docs/downsight/golden-d-v7/README.md) · [当前版本清单](configs/golden_d.current.json) · [冻结 100 对评测](runs/2026-11-29_v3_midshoulder_head100/report.md) · [v7 定版核验](runs/2026-11-29_golden_d_v7/report.md) · [原 EgoSMPLX 部署入口](README_LEGACY.md)
 
+黄金 D 的全身正、侧面展示默认按脚底对齐，带地面网格与阴影。同一帧的候选共用取景、尺度及参考平面。[展示说明与样例](docs/downsight/GOLDEN_D_2D_zh.md#默认正侧面展示)
+
 | 版本 | 识别特征 | 用途 |
 |---|---|---|
 | **黄金 D v9h** | 沿用 v8h 选解，对回退身体做双肩表面修复与细化 | [架构、接入与回放](docs/downsight/golden-d-v9h/README.md) |

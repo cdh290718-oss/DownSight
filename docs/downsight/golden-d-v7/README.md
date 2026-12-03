@@ -66,6 +66,8 @@ v7 的方法范围是上述身体阶段。轮廓细化、WiLoR 手姿、持续�
 
 双肩观测缺失或三角化退化时，入口报出对应帧。输出目录必须是新目录。运行写入 Head 和根朝向准备结果、Adam 检查点、最终 `selected.npz` 及标明每帧选解状态和参数索引的 `selection.json`。存在无法取得可行检查点的帧时退出码为 2，已经取得的可行选解仍会写出。
 
+每个成功选解同时生成脚底对齐的正、侧面对照图，见输出目录中的 `floor_views/` 和帧对索引 `floor_views.json`。[展示说明](../GOLDEN_D_2D_zh.md#默认正侧面展示)
+
 ```bash
 run=runs/2026-11-29_golden_d_v7
 bash "$run/run.sh" replay check

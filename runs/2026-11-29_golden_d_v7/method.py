@@ -7,6 +7,8 @@ import cv2
 import numpy as np
 import torch
 
+from egosmplx_pipeline.golden_d_views import write_floor_views
+
 RUN = Path(__file__).resolve().parent
 ROOT = RUN.parents[1]
 sys.path.insert(0, str(RUN.parent / '2026-11-29_v3_midshoulder_head100'))
@@ -94,6 +96,37 @@ def select(rows, path, model, camera, camera_paths, images_by_pair, cfg):
     return report
 
 
+def render_selected(output, model, status):
+    """Render the committed selection with the same SMPL-X inputs as v7 scoring."""
+    selected = [row for row in status if row['status'] == 'ok']
+    if not selected:
+        return
+    folder = output/'floor_views'
+    folder.mkdir()
+    layer = model.layer['neutral'].eval()
+    faces = np.asarray(model.face, np.int32)
+    fixed = {key: torch.zeros(1, size) for key, size in [
+        ('left_hand_pose', 45), ('right_hand_pose', 45), ('jaw_pose', 3),
+        ('leye_pose', 3), ('reye_pose', 3), ('expression', 10)]}
+    display = {}
+    with np.load(output/'selected.npz') as params, torch.no_grad():
+        for row in selected:
+            i = row['index']
+            result = layer(**fixed, **{
+                name: torch.as_tensor(params[key][i], dtype=torch.float32).reshape(1, -1)
+                for name, key in [('global_orient', 'global0'), ('body_pose', 'body_pose'),
+                                  ('betas', 'betas')]})
+            delta = cv2.Rodrigues(params['delta'][i].reshape(3))[0]
+            root = delta @ cv2.Rodrigues(params['global0'][i].reshape(3))[0]
+            pivot = result.joints[0, 0].numpy()
+            mesh = ((result.vertices[0].numpy() - pivot) @ delta.T +
+                    pivot + params['translation'][i].reshape(3))
+            path = folder/f'{i:06d}.jpg'
+            write_floor_views(path, {'v7': mesh}, faces, root)
+            display[row['pair']] = str(path.relative_to(output))
+    write(output/'floor_views.json', display)
+
+
 def run(inputs, output):
     data = read(inputs)
     def relative_to_input(path):
@@ -139,6 +172,7 @@ def run(inputs, output):
     code = 0 if all(r['status']=='ok' for r in status) else 2
     write(output/'selection.json',dict(method_id='golden-d-2d-v7', rows=status,
           selected_sha256=sha(path) if path.exists() else None, exit_status=code))
+    render_selected(output, model, status)
     return code
 
 

@@ -50,6 +50,8 @@ Video 003、004 各取四对独立单帧。相对于上一轮已取消折角边�
 
 ## 文件校验与归档回放
 
+回放的 `assets/*_obj.jpg` 使用脚底对齐的正侧面。换解样本的两排共用展示参考面与尺度，原鱼眼叠加图见 `assets/*_mesh.jpg`。[展示说明](../GOLDEN_D_2D_zh.md#默认正侧面展示)
+
 从仓库根目录运行。第一条只需 Python 3 标准库，核对公开清单的 SHA-256。后两条在具备既有 EgoSMPLX、SMPL-X 环境和开发机归档输入时，分别重建四对候选的接腕与最终排序，并逐帧和冻结结果比对。
 
 ```bash
@@ -59,4 +61,4 @@ bash "$run/run.sh" replay 003
 bash "$run/run.sh" replay 004
 ```
 
-回放每次写入 `outputs/golden_d_v8h_replay/` 的新子目录，`verified.json` 记录每对选择的候选序号，`null` 表示回退。详细指标在 `evidence/`；相对上一轮换解的帧另有 OBJ 和渲染。回放从归档的双目观测、身体检查点、候选记录和 WiLoR 输出开始。处理新数据需要先提供同一坐标约定、同步标定和前级检测结果；当前回放命令支持的归档编号为 003、004。上游原图检测和身体准备的入口、模型权重摘要及相机输入见以下记录。[前级运行顺序](../../../runss/2026-12-02_video003_new_arms/execute.sh) · [身体检测权重摘要](../../../runss/2026-12-02_video003_new_arms/evidence/detection.json) · [标定与身体输入摘要](../../../runss/2026-12-02_video003_new_arms/evidence/inputs.json) · [WiLoR 权重与逐手来源](../../../runss/2026-12-02_video003_new_arms/evidence/hands.json) · [本次版本核验](../../../runss/2026-12-02_golden_d_v8h/report.md)
+回放每次写入 `outputs/golden_d_v8h_replay/` 的新子目录，`verified.json` 记录每对选择的候选序号，`null` 表示回退。详细指标在 `evidence/`；换解帧另有 OBJ 和双目叠加图。回放从归档的双目观测、身体检查点、候选记录和 WiLoR 输出开始。处理新数据需要先提供同一坐标约定、同步标定和前级检测结果；当前回放命令支持的归档编号为 003、004。上游原图检测和身体准备的入口、模型权重摘要及相机输入见以下记录。[前级运行顺序](../../../runss/2026-12-02_video003_new_arms/execute.sh) · [身体检测权重摘要](../../../runss/2026-12-02_video003_new_arms/evidence/detection.json) · [标定与身体输入摘要](../../../runss/2026-12-02_video003_new_arms/evidence/inputs.json) · [WiLoR 权重与逐手来源](../../../runss/2026-12-02_video003_new_arms/evidence/hands.json) · [本次版本核验](../../../runss/2026-12-02_golden_d_v8h/report.md)

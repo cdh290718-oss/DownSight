@@ -7,6 +7,8 @@ from pathlib import Path
 
 import numpy as np
 
+from egosmplx_pipeline.golden_d_views import write_floor_views
+
 ROOT = Path(__file__).resolve().parents[2]
 RUN = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser()
@@ -89,6 +91,9 @@ def main():
                    body_input_sha256=sha(OUT/'fit/0/selected.npz'),v8h_trials_sha256=sha(OUT/(key+'_forearm.json')))
     if selected is not None:
         assert receipt['v8h_sha256']==receipt['v9h_sha256']
+    meshes = {'v8h': mesh(incoming)[0], 'v9h': mesh(output)[0]}
+    root = mat(original[21]) @ mat(pack['global0'])
+    write_floor_views(dest/'floor_views.jpg', meshes, faces, root)
     write(dest/'receipt.json',receipt)
     print((dest/'receipt.json').relative_to(ROOT), flush=True)
 

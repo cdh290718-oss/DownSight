@@ -1,6 +1,7 @@
 """Rank the previous feasible poses by local wrist rotation and recheck the full mesh."""
 import sys
 from pathlib import Path
+from egosmplx_pipeline.golden_d_views import render_floor_views
 RUN=Path(__file__).resolve().parent
 BASE=RUN.parent/'2026-12-02_arm_no_fold_gate'
 sys.path.insert(0,str(BASE))
@@ -95,6 +96,7 @@ def main():
             assert abs(np.rad2deg(np.linalg.norm(pose[19+j]))-m['sides'][s]['wrist_local_deg'])<1e-4
         row=dict(previous=previous,choice=choice,matched=sides,palm_delta_deg=palm,local_candidates=len(ranked),
                  checks=checks,before=record['after'],after=dict(metrics=m,full=full))
+        root = mat(original[21]) @ mat(pack['global0'])
         if previous!=choice:
             path=DEST/(key+'_final.obj')
             cone.KEY=key
@@ -105,9 +107,10 @@ def main():
             row['obj_sha256']=sha(path)
             imgs=[cv2.imread(str(OUT/'images'/f'{key}_{s}.png')) for s in SIDES]
             row['render']=cone.base.render(key,{'Previous':v0,'Wrist rank':v1},faces,
-                   mat(original[21])@mat(pack['global0']),labels,c['views'],imgs,list(map(read,ref.cameras())),grids)
+                   root,labels,c['views'],imgs,list(map(read,ref.cameras())),grids,full_view=render_floor_views)
         else:
             assert np.array_equal(verts,v0)
+            row['full_render'] = proj.save(key+'_obj', render_floor_views({'v8h': verts}, faces, root))
         report[key]=row
         print(key,previous,choice,flush=True)
     write(RUN/'evidence'/f'video{CLIP}.json',dict(cases=report,input_sha256=sha(BASE/'evidence'/f'video{CLIP}.json'),exit_status=0))
