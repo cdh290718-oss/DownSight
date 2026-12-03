@@ -1,0 +1,76 @@
+{
+  "frames": 792,
+  "statuses": {
+    "unresolved": 326,
+    "refined": 83,
+    "repaired": 50,
+    "v8h_selected": 333
+  },
+  "videos": {
+    "original": {
+      "path": "outputs/video003_v9h_full/video003_v9h_original.mp4",
+      "sha256": "a4b0c14d0b49139843dd2aeee14c5096340f5a4f208c0b6078de6fc12c87d996",
+      "frames": 792,
+      "stream": {
+        "width": 860,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 820701
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    },
+    "standing": {
+      "path": "outputs/video003_v9h_full/video003_v9h_standing.mp4",
+      "sha256": "7fd0971a96f5c8a13591107ef78db16403ff347a966a68fcd224cb9fdc99e084",
+      "frames": 792,
+      "stream": {
+        "width": 860,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 820701
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    }
+  },
+  "exit_status": 0,
+  "timing_from_successful_launch": {
+    "original_video": {
+      "utc": "2026-12-03T11:50:17.845771+00:00",
+      "elapsed_seconds": 7874.039569139481
+    },
+    "both_videos": {
+      "utc": "2026-12-03T11:52:06.800349+00:00",
+      "elapsed_seconds": 7982.994146347046
+    },
+    "final_verification": {
+      "utc": "2026-12-03T11:52:07.731938+00:00",
+      "elapsed_seconds": 7983.925735712051
+    }
+  },
+  "source_code_commit": "2b961ae369cc2b35ee65e17e910a8678eeea7719",
+  "publication_parent": "a8884f13e617b0d8e3c8d20bea7d59d34557a483",
+  "checks": {
+    "referenced_frames_zero_based": [
+      274,
+      276,
+      277,
+      278
+    ],
+    "independent_decode_samples_zero_based": [
+      0,
+      395,
+      791
+    ],
+    "whole_video_hashes_recomputed": true,
+    "pipeline_exit_status": 0,
+    "verification_command": "python -B runs/2026-12-03_video003_v9h_full/verify.py",
+    "execution_logs": [
+      "outputs/video003_v9h_full/v9hfirst_retry.log",
+      "outputs/video003_v9h_full/v9hlater.log",
+      "outputs/video003_v9h_full/finalize.log",
+      "outputs/video003_v9h_full/verify.log"
+    ]
+  }
+}
