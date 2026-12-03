@@ -19,8 +19,8 @@ os.environ['V8H_BATCH'] = f'b{frame//20*20:04}'
 sys.path[:0] = [str(ROOT/'runs/2026-12-02_video003_v8h_5s'),str(ROOT/'runss/2026-12-02_video004_new_arms')]
 from paths_local import OUT, SIDES, read, sha, write
 import arm_job
-from fit_arms import elbow_model, prior, mat, rv, proj, full_counts
-import v9h
+from fit_arms import elbow_model, prior, mat, rv, proj
+import fast_cpu as v9h
 
 
 def main():
@@ -75,7 +75,7 @@ def main():
                 angles[2] = archive['base']['elbow'][s]['twist_deg'] if twist=='original' else twist
                 pose[17+i] = rv(elbow.compose(angles))
             posed = attach(pose)
-            counts = full_counts(mesh(posed)[0],faces,parts)
+            counts = v9h.whole_counts(mesh(posed)[0],faces,parts)
             if all(v<=archive['whole_mesh_base'][k] for k,v in counts.items()):
                 selected,incoming = index,posed
                 break

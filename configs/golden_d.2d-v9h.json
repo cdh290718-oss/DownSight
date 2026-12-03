@@ -4,7 +4,7 @@
   "status": "frozen_arm_hand_research_method",
   "parent_manifest": "configs/golden_d.2d-v8h.json",
   "architecture": "docs/downsight/golden-d-v9h/README.md",
-  "implementation": "runss/2026-12-02_golden_d_v9h/v9h.py",
+  "implementation": "runss/2026-12-02_golden_d_v9h/fast_cpu.py",
   "launcher": "runss/2026-12-02_golden_d_v9h/run.sh",
   "verification": "runss/2026-12-02_golden_d_v9h/evidence/compatibility.json",
   "source_reference_commits": [
@@ -68,11 +68,11 @@
     },
     {
       "path": "runss/2026-12-02_golden_d_v9h/replay.py",
-      "sha256": "fd1286c42ac5f4082277dbcd707c2c1b9a7467747d31d87efc3ee809cfc17d79"
+      "sha256": "b9a2a991ff539705d57b616bcf7e8150ed0f8207f27f7d0f7063666f26c00a88"
     },
     {
       "path": "runss/2026-12-02_golden_d_v9h/run.sh",
-      "sha256": "dc442a048dee835b434e198d599f7d244cac2076f791f1d15f8baf0fdbdae5d4"
+      "sha256": "b86bb08283d61007864d58d985026b0821f9d659ce1f0fda3cb5cd342db5dba9"
     },
     {
       "path": "runss/2026-12-02_golden_d_v9h/check.py",
@@ -97,6 +97,27 @@
     {
       "path": "runss/2026-12-02_video004_new_arms/body_job.py",
       "sha256": "d58532cc4bb70a5d13e0445a386d09d86612827a33172968631adacf428eccce"
+    },
+    {
+      "path": "runss/2026-12-02_golden_d_v9h/fast_cpu.py",
+      "sha256": "bb5f8343091f6be7de549d26af69071baf9b5eba2a8c7b707a13eb8958561cea"
+    },
+    {
+      "path": "runss/2026-12-02_golden_d_v9h/collision_cpu.py",
+      "sha256": "253b91862337e73c8f5b251a9b9ce23f16704946d254d5dabb083fadd1f7e594"
+    },
+    {
+      "path": "runss/2026-12-03_v9h_cpu/batch.py",
+      "sha256": "885246d688c11174b24cfd13130566e83263ee476251847412be446fc9203c71"
+    },
+    {
+      "path": "runss/2026-12-03_v9h_cpu/rw.py",
+      "sha256": "e1cc38f112e644b0a0905d237f8396bf811a5342ca343da81b3bd553b47c352b"
+    },
+    {
+      "path": "runss/2026-12-03_v9h_cpu/run.sh",
+      "sha256": "67bfbb41534179303d37052c94b5775df4c4788d67af9586cc3fe5a0486d68c9"
     }
-  ]
+  ],
+  "reference_implementation": "runss/2026-12-02_golden_d_v9h/v9h.py"
 }

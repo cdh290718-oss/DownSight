@@ -3,8 +3,9 @@ set -eu
 r=runss/2026-12-02_golden_d_v9h
 case "${1:-}" in
  check) shift; exec python -B "$r/check.py" "$@" ;;
+ rw100) shift; python -B "$r/check.py"; exec python -B runss/2026-12-03_v9h_cpu/batch.py "$@" ;;
  replay) shift ;;
- *) echo "Usage: run.sh check | replay FRAME" >&2; exit 2 ;;
+ *) echo "Usage: run.sh check | replay FRAME | rw100 NEW_OUTPUT_DIRECTORY" >&2; exit 2 ;;
 esac
 python -B "$r/check.py"
 o="$PWD/outputs/golden_d_v9h"

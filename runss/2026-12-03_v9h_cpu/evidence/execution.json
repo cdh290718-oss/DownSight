@@ -1,0 +1,72 @@
+{
+  "base": "3dfca12a71c66c6ad656fc0d33fee949e4a17b09",
+  "workspace_dirty": true,
+  "commands": [
+    {
+      "command": "python runss/2026-12-03_v9h_cpu/batch.py outputs/v9h_cpu_20261203/final100",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-03_v9h_cpu/run.sh 0 <fresh_solo> pair009",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-03_v9h_cpu/run.sh 3 <reference> pair052 --reference",
+      "exit_status": 0
+    },
+    {
+      "command": "<body_python> runss/2026-12-03_v9h_cpu/grid_audit.py",
+      "exit_status": 0
+    },
+    {
+      "command": "<body_python> runss/2026-12-03_v9h_cpu/check_collisions.py",
+      "exit_status": 0
+    },
+    {
+      "command": "python runss/2026-12-03_v9h_cpu/summarize.py outputs/v9h_cpu_20261203/final100",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runss/2026-12-02_golden_d_v9h/run.sh check",
+      "exit_status": 0,
+      "file_pins": 42
+    }
+  ],
+  "video_replays": {
+    "274": {
+      "commands": [
+        "bash runss/2026-12-02_golden_d_v9h/run.sh replay 274",
+        "bash runss/2026-12-02_golden_d_v9h/run.sh check <receipt>"
+      ],
+      "exit_status": 0
+    },
+    "276": {
+      "commands": [
+        "bash runss/2026-12-02_golden_d_v9h/run.sh replay 276",
+        "bash runss/2026-12-02_golden_d_v9h/run.sh check <receipt>"
+      ],
+      "exit_status": 0
+    },
+    "277": {
+      "commands": [
+        "bash runss/2026-12-02_golden_d_v9h/run.sh replay 277",
+        "bash runss/2026-12-02_golden_d_v9h/run.sh check <receipt>"
+      ],
+      "exit_status": 0
+    },
+    "278": {
+      "commands": [
+        "bash runss/2026-12-02_golden_d_v9h/run.sh replay 278",
+        "bash runss/2026-12-02_golden_d_v9h/run.sh check <receipt>"
+      ],
+      "exit_status": 0
+    }
+  },
+  "archive_results_sha256": "4cd2f248dc66702f1242e078e8cef4665acc4f67f9c0e7dc2a6f5f4665077538",
+  "early_development": "First full attempt stopped after NameError in matched-palm verification. Fixed reference and retimed all 100 pairs in fresh directory.",
+  "runtime_warnings": [
+    "MMCV deprecation",
+    "SMPL with ten shape coefficients",
+    "scatter_reduce beta API"
+  ]
+}
