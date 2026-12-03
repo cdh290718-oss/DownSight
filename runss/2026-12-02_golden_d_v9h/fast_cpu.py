@@ -8,6 +8,7 @@ import numpy as np
 import torch
 from scipy.spatial.transform import Rotation
 import v9h as ref
+from inspect_obj import cuts
 from geometry_terms import as_t, angle_between, mat
 from fit_arms import HAND_LABELS
 
@@ -24,10 +25,22 @@ class Surface(ref.ShoulderSurface):
 
 def whole_counts(vertices, faces, labels):
     pairs = np.asarray(intersections(vertices,faces),dtype=int).reshape(-1,2)
+    return pair_counts(pairs, labels)
+
+
+def pair_counts(pairs, labels):
     tags = labels[pairs]
     hands = np.isin(tags,HAND_LABELS)
     internal = hands.all(1) & (tags[:,0]==tags[:,1])
     return dict(total=len(pairs),hand_internal=int(internal.sum()),hand_external=int((hands.any(1)&~internal).sum()))
+
+
+def witnessed_hits(vertices, faces, witnesses):
+    """Recheck known nonadjacent face pairs with the same broad and narrow predicates."""
+    a, b = vertices[faces[witnesses]].transpose(1,0,2,3)
+    overlap = ((a.min(1) <= b.max(1)) & (b.min(1) <= a.max(1))).all(1)
+    a, b = a[overlap], b[overlap]
+    return witnesses[overlap][cuts(a,b) | cuts(b,a)]
 
 
 def evaluate_state(problem,surface,arm,pose):
@@ -84,8 +97,20 @@ def arm_candidates(n, body, hand, rest, problem, base, world, surface, mesh, att
             valid &= np.rad2deg(wrist.magnitude())<=100
         return list(zip(fs[valid],elbow.as_rotvec()[valid]))
 
+    edges = surface.edges[surface.edge_sides==n]
+    nominal = surface.nominal[surface.edge_sides==n]
+
     def meshes_pass(pose,reference):
         v = as_t(mesh(pose)[0])
+        # The same edge-length ratios and quantiles as ShoulderSurface.measure.
+        a,bv = v[edges].unbind(1)
+        ratios = torch.linalg.vector_norm(a-bv,dim=-1) / nominal
+        stretch = 100*float(torch.quantile(ratios,.95)-1)
+        if stretch > reference['stretch_p95_pct'] + ref.SHAPE_SLACK['stretch_p95_pct']:
+            return None
+        compression = 100*float(1-torch.quantile(ratios,.05))
+        if compression > reference['compression_p95_pct'] + ref.SHAPE_SLACK['compression_p95_pct']:
+            return None
         _,angles = surface.edge_values(v)
         if int(((surface.edge_sides==n)&(angles>60)).sum())>=reference['absolute_over60']:
             return None
@@ -195,6 +220,8 @@ def select(choice, v8h_pose, *, case, matched_hands, model, camera_type, cameras
             ref.acceptable(candidate['shoulder'][s],base[stage]['shoulder'][s],audit[s]['flagged'])
             for s in ref.SIDES)
 
+    witnesses = None
+    witnessed_rejections = 0
     for left,right in ranked:
         trial = body.copy()
         for n, entry in enumerate((left,right)):
@@ -202,6 +229,14 @@ def select(choice, v8h_pose, *, case, matched_hands, model, camera_type, cameras
             trial[idx] = entry[4][idx]
         attached = attach(trial)
         combined += 1
+        vertices = None
+        if witnesses is not None:
+            vertices = mesh(attached)[0]
+            hits = witnessed_hits(vertices,faces,witnesses)
+            lower = pair_counts(hits,labels)
+            if any(lower[k]>whole[k] for k in whole):
+                witnessed_rejections += 1
+                continue
         before = evaluate(trial)
         if not stage_passes(before,'body'):
             continue
@@ -211,14 +246,24 @@ def select(choice, v8h_pose, *, case, matched_hands, model, camera_type, cameras
         if any(after['elbow'][s]['hinge_to_stereo_plane_deg'] is not None and
                after['elbow'][s]['hinge_to_stereo_plane_deg']>base['hand']['elbow'][s]['hinge_to_stereo_plane_deg']+3 for s in ref.SIDES):
             continue
-        vi = whole_counts(mesh(attached)[0],faces,labels)
+        if vertices is None:
+            vertices = mesh(attached)[0]
+        hits = np.asarray(intersections(vertices,faces),dtype=int).reshape(-1,2)
+        vi = pair_counts(hits,labels)
         if any(vi[k]>whole[k] for k in vi):
+            # Use a small, decisive subset when the hand alone exceeds its budget.
+            # Every retained pair is recomputed on the next candidate's own vertices.
+            if vi['hand_internal'] > whole['hand_internal']:
+                tags = labels[hits]
+                witnesses = hits[(tags[:,0]==tags[:,1]) & np.isin(tags[:,0],HAND_LABELS)]
+            else:
+                witnesses = hits
             continue
         selected = dict(body=before,hand=after,whole=vi,axial_deg=[left[1:4],right[1:4]])
         break
 
     receipt = dict(status='unresolved' if flagged else 'screen_pass', audit=audit,
-                   combinations_checked=combined, whole_v8h=whole, coarse_seconds=coarse_seconds,
+                   witnessed_rejections=witnessed_rejections, combinations_checked=combined, whole_v8h=whole, coarse_seconds=coarse_seconds,
                    joint_seconds=monotonic()-started-coarse_seconds)
     if selected is None:
         return hand, receipt
