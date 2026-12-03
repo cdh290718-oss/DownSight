@@ -1,0 +1,37 @@
+{
+  "baseline": "2ada804cc2b040a0e8b607dadb07c6590b532f9d",
+  "worktree_dirty": true,
+  "first_command": "bash runs/2026-12-03_video003_v9h_bend/run.sh",
+  "first_exit_status": 1,
+  "first_check": "Compare bend increase against 90 percent of the unconstrained track increase.",
+  "first_measured_increase_deg": [
+    31.05484928,
+    24.87623633,
+    15.87790266
+  ],
+  "first_expected_increase_deg": [
+    31.49779091,
+    31.38306011,
+    12.62344348
+  ],
+  "correction": "Compare the shared end posture directly because the two before-bend poses have intentionally different initial knee and trunk angles.",
+  "verified_command": "bash runs/2026-12-03_video003_v9h_bend/run.sh --reuse-frames",
+  "exit_status": 0,
+  "independent_decoded_samples": [
+    0,
+    633,
+    662,
+    692,
+    722,
+    775,
+    791
+  ],
+  "comparison_frames": [
+    633,
+    662,
+    692,
+    722,
+    775
+  ],
+  "output_sha256": "d2faa6ede2ebe048505326cbce59fbb177c03c1020436d0789a70216ee6b7af5"
+}
