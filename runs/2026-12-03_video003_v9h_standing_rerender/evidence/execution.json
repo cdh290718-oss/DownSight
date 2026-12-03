@@ -1,0 +1,18 @@
+{
+  "baseline": "b5e915d9a2b638a94f5abdb3144425a7ff8eb583",
+  "worktree_dirty": true,
+  "command": "bash runs/2026-12-03_video003_v9h_standing_rerender/run.sh",
+  "exit_status": 0,
+  "short_check": "<BODY_PYTHON> -Bu runs/2026-12-03_video003_v9h_standing_rerender/check_short_reference.py",
+  "short_check_exit_status": 0,
+  "repeat_output_sha256_identical": true,
+  "first_baseline_diagnostic_exit_status": 1,
+  "first_baseline_diagnostic_error": "AssertionError in recovered image comparison",
+  "correction": "Use archived original global orientation before applying archived root delta.",
+  "independent_decode_samples": [
+    0,
+    396,
+    791
+  ],
+  "output_sha256": "530a255fce5be6a0f65512500b9f8eec3ba9bb263afb39ad8db347dac403004f"
+}
