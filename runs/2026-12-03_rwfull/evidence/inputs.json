@@ -1,0 +1,44 @@
+{
+  "train": {
+    "images": 159410,
+    "pairs": 79705,
+    "sequences": 402,
+    "subject_images": {
+      "S2": 13594,
+      "S4": 17504,
+      "S6": 22518,
+      "S7": 26174,
+      "S10": 13832,
+      "S8": 29066,
+      "S12": 14658,
+      "S14": 12740,
+      "S16": 9324
+    },
+    "side_images": {
+      "left": 79705,
+      "right": 79705
+    },
+    "label_source_sha256": "9f2a17379bfbd9a306f6fddc0b3de0956eab2bd2006b0f5f1a3e0f4d18cf1d6d"
+  },
+  "test": {
+    "images": 48024,
+    "pairs": 24012,
+    "sequences": 93,
+    "subject_images": {
+      "S1": 18046,
+      "S9": 14612,
+      "S11": 15366
+    },
+    "side_images": {
+      "left": 24012,
+      "right": 24012
+    },
+    "label_source_sha256": "acf9b050dfe145acc5a5723a7a3da384811fba0b111e7af9ef6ed7d448fbc9f8"
+  },
+  "validation_images": 400,
+  "validation_sha256": "1a7b0dc948408240aadb3aad0b696d997b7d578a6fa22d2281985667b79a3aa1",
+  "source_commit": "7e5bae88456ac418ff0e58e74106c9fe192055d4",
+  "original_weight_sha256": "2dab7014a17e99e460c18817325a71dd7a81ce48d87027f01c2ee7d7b3af969f",
+  "cross_split_sequence_overlap": 0,
+  "init_wall_seconds": 111.69910486415029
+}

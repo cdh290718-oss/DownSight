@@ -1,0 +1,41 @@
+{
+  "launch": {
+    "started_utc": "2026-12-03T05:39:06.782004+00:00",
+    "free_gpu_mib": 63149,
+    "command": [
+      "<WORKSPACE>/DownSight/../miniconda3/envs/stereo-hand-fusion/bin/python",
+      "-u",
+      "<WORKSPACE>/DownSight/runs/2026-12-03_rwfull/job.py",
+      "<WORKSPACE>/DownSight/outputs/rwfull_20261203T053906Z"
+    ],
+    "baseline": "be0ccaea331ceb27c155608d8a4e87b4889f46e0",
+    "source_sha256": {
+      "pose.py": "3224edca914a7227fe541063267a29d838f41fcc8b0a78e730bdc7df93c7831d",
+      "data.py": "af8c8144c7fd5ee393f99704e14746d067b36fff9b117828c142c64bf69d70e3",
+      "extract_test.py": "fad6176557026d71fae7a306cd41270952e7f93f5921bec14c3a1c236455c649",
+      "job.py": "1ed20413db75690238e86dc738a8d138dd33b5cf9b52f9f18d20a386ebcafc4a",
+      "evaluate.py": "5726b382de1343d743b714a87780a7778f8cdd36c20503bfbd45846e0f7e474f",
+      "train.py": "86529308d8978a94ece3bafc2bce532517bcf34a1454e88500b19d8e756056d7",
+      "config.json": "31e44cf5ae0076c15993463caac459f7630bc423b3115eb06d9f0aae7a342c1c"
+    }
+  },
+  "status": {
+    "state": "waiting_for_test_data",
+    "supervisor_pid": 4035019,
+    "updated_utc": "2026-12-03T05:51:48.878577+00:00",
+    "stages": {
+      "train": {
+        "pid": 4035034,
+        "started_utc": "2026-12-03T05:39:08.073753+00:00",
+        "exit_code": -15,
+        "finished_utc": "2026-12-03T05:51:48.878488+00:00"
+      },
+      "extract_test": {
+        "pid": 4035035,
+        "started_utc": "2026-12-03T05:39:08.079268+00:00"
+      }
+    }
+  },
+  "reason": "Historical official-weight validation was stopped intentionally before any optimizer update. Keep the 400-image validation after training. The independent test extraction continues.",
+  "historical_validation_file": "runs/2026-11-17_rw-a20000-training/evidence/baseline_validation.json"
+}

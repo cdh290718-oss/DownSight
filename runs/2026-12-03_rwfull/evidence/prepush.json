@@ -1,0 +1,38 @@
+{
+  "command": "git status --porcelain, git diff --cached --check, staged blob size, text and SHA-256 checks, git ls-remote origin HEAD",
+  "exit_code": 0,
+  "base": "be0ccaea331ceb27c155608d8a4e87b4889f46e0",
+  "remote_head": "be0ccaea331ceb27c155608d8a4e87b4889f46e0",
+  "staged_size_bytes": {
+    "brief.md": 655,
+    "config.json": 1099,
+    "data.py": 4814,
+    "evaluate.py": 3408,
+    "evidence/cache_check.json": 682,
+    "evidence/control_check.json": 642,
+    "evidence/handoff.json": 1837,
+    "evidence/initial_attempt.json": 1816,
+    "evidence/inputs.json": 1142,
+    "evidence/launch.json": 1063,
+    "evidence/scoring_check.json": 352,
+    "extract_test.py": 3219,
+    "job.py": 5295,
+    "pose.py": 3342,
+    "report.md": 3027,
+    "review.md": 217,
+    "train.py": 6624
+  },
+  "preexisting_unstaged_or_untracked_entries": 68,
+  "working_tree_scoped": true,
+  "staged_execution_hashes_match": true,
+  "max_individual_staged_bytes": 6624,
+  "excluded": [
+    "checkpoints",
+    "datasets",
+    "raw outputs",
+    "secrets",
+    "machine paths",
+    "raw provenance and patches"
+  ],
+  "history_audited": false
+}

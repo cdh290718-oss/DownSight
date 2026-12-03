@@ -1,0 +1,31 @@
+{
+  "command": "Exercise job.supervise with mocked finished subprocesses and reused test preparation",
+  "exit_code": 0,
+  "cases": {
+    "reused_test_success": {
+      "train_exit": 0,
+      "extract_exit": 0,
+      "scripts": [
+        "train.py",
+        "evaluate.py"
+      ],
+      "final_state": "completed"
+    },
+    "train_failure": {
+      "train_exit": 2,
+      "extract_exit": 0,
+      "scripts": [
+        "train.py"
+      ],
+      "final_state": "failed"
+    },
+    "reused_test_failure": {
+      "train_exit": 0,
+      "extract_exit": 2,
+      "scripts": [
+        "train.py"
+      ],
+      "final_state": "failed"
+    }
+  }
+}
