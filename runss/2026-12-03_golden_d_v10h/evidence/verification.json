@@ -1,0 +1,117 @@
+{
+  "base_commit": "6e9a865ff9f4d759d93b326dd9f1f4af43c09cca",
+  "workspace_dirty": true,
+  "method_id": "golden-d-2d-v10h",
+  "manifest_sha256": "b74fcbaefb00aa357b2cbc678e436bdde7a8c7dbc4152e8aefc14c9bb43b5d11",
+  "selector_sha256": "bb5f8343091f6be7de549d26af69071baf9b5eba2a8c7b707a13eb8958561cea",
+  "selector_identical_to_git_base": true,
+  "release_file_pins": 11,
+  "replay_dependency_file_pins": 42,
+  "reviewed_video_replays": [
+    {
+      "frame": "v003_f0274",
+      "state": "v8h_selected",
+      "pose_sha256": "e22dc42bc0e33f06696e3fd9794a1008db30ba481e02f1f30c04e54d353c6ad6",
+      "reference_sha256": "e22dc42bc0e33f06696e3fd9794a1008db30ba481e02f1f30c04e54d353c6ad6",
+      "v8h_choice": 1,
+      "matched_hands": [
+        "left",
+        "right"
+      ],
+      "body_input_sha256": "2aba3bd5f4774a011309b5aaa4cffdfc884b2616a260748c225e92af4464a8f7",
+      "forearm_trials_sha256": "1c24f0027ffb975cf39f277ea6f72880cd48d6fe83723648936a6fe25874e0fd",
+      "replay_command": "bash runss/2026-12-03_golden_d_v10h/run.sh replay 274",
+      "check_command": "bash runss/2026-12-03_golden_d_v10h/run.sh check <REPLAY_RECEIPT>",
+      "exit_status": 0,
+      "check_stdout": [
+        "v9h verified 42 parent and extension file pins",
+        "golden-d-2d-v10h verified 11 release file pins",
+        "v9h verified 42 parent and extension file pins",
+        "v003_f0274 v8h_selected verified"
+      ]
+    },
+    {
+      "frame": "v003_f0276",
+      "state": "refined",
+      "pose_sha256": "7c30b0837ed044c32ba93615097a3b7ee0d80b2744643259cacfbc0d00549047",
+      "reference_sha256": "7c30b0837ed044c32ba93615097a3b7ee0d80b2744643259cacfbc0d00549047",
+      "v8h_choice": null,
+      "matched_hands": [
+        "left",
+        "right"
+      ],
+      "body_input_sha256": "2aba3bd5f4774a011309b5aaa4cffdfc884b2616a260748c225e92af4464a8f7",
+      "forearm_trials_sha256": "26358fc3a04ce9730c6249e623fa8c6c567de859458df6b04d3b24dd2ba32bd3",
+      "replay_command": "bash runss/2026-12-03_golden_d_v10h/run.sh replay 276",
+      "check_command": "bash runss/2026-12-03_golden_d_v10h/run.sh check <REPLAY_RECEIPT>",
+      "exit_status": 0,
+      "check_stdout": [
+        "v9h verified 42 parent and extension file pins",
+        "golden-d-2d-v10h verified 11 release file pins",
+        "v9h verified 42 parent and extension file pins",
+        "v003_f0276 refined verified"
+      ]
+    },
+    {
+      "frame": "v003_f0277",
+      "state": "refined",
+      "pose_sha256": "29ad2571da0fb1022228ed2ea047b4a227c4531cdde9746d1e47d93e3f92a3ce",
+      "reference_sha256": "29ad2571da0fb1022228ed2ea047b4a227c4531cdde9746d1e47d93e3f92a3ce",
+      "v8h_choice": null,
+      "matched_hands": [
+        "left",
+        "right"
+      ],
+      "body_input_sha256": "2aba3bd5f4774a011309b5aaa4cffdfc884b2616a260748c225e92af4464a8f7",
+      "forearm_trials_sha256": "a0234e63a96f0d3a6709d61a3831ef4edd89885e24c291693f3427cb6ffa8d15",
+      "replay_command": "bash runss/2026-12-03_golden_d_v10h/run.sh replay 277",
+      "check_command": "bash runss/2026-12-03_golden_d_v10h/run.sh check <REPLAY_RECEIPT>",
+      "exit_status": 0,
+      "check_stdout": [
+        "v9h verified 42 parent and extension file pins",
+        "golden-d-2d-v10h verified 11 release file pins",
+        "v9h verified 42 parent and extension file pins",
+        "v003_f0277 refined verified"
+      ]
+    },
+    {
+      "frame": "v003_f0278",
+      "state": "repaired",
+      "pose_sha256": "a87e41a2fe24bd6e09cff9ff9e52e793714c92fa50463946cb27220e085b0bfb",
+      "reference_sha256": "a87e41a2fe24bd6e09cff9ff9e52e793714c92fa50463946cb27220e085b0bfb",
+      "v8h_choice": null,
+      "matched_hands": [
+        "left",
+        "right"
+      ],
+      "body_input_sha256": "2aba3bd5f4774a011309b5aaa4cffdfc884b2616a260748c225e92af4464a8f7",
+      "forearm_trials_sha256": "7a8a77a8f618fbb42dd95cdfd9676df7b2a02d42fd65b9887da97b56ff3a0efc",
+      "replay_command": "bash runss/2026-12-03_golden_d_v10h/run.sh replay 278",
+      "check_command": "bash runss/2026-12-03_golden_d_v10h/run.sh check <REPLAY_RECEIPT>",
+      "exit_status": 0,
+      "check_stdout": [
+        "v9h verified 42 parent and extension file pins",
+        "golden-d-2d-v10h verified 11 release file pins",
+        "v9h verified 42 parent and extension file pins",
+        "v003_f0278 repaired verified"
+      ]
+    }
+  ],
+  "archived_metrics": {
+    "unrealego_rw100": {
+      "pairs": 100,
+      "data_path": "runss/2026-12-03_v9h_cpu/evidence/rw100.json",
+      "source_sha256": "b4ae194324b0a3b46bab7006377e87807b2e6e4c2a756e26135cb8f64bcf5ac3",
+      "pa_mm": 39.93506589691295,
+      "nonpa_mm": 58.44459811479262
+    },
+    "unrealego_rw_validation200": {
+      "pairs": 200,
+      "data_path": "runss/2026-12-03_v9h_cpu_validation200/evidence/results.json",
+      "source_sha256": "1eb139a60e560aa9712152a9ef9aca0cd8d1963d9682d81927e742f146561087",
+      "nonpa_mm": 59.99409194891165,
+      "pa_mm": 40.33442655777171
+    }
+  },
+  "runtime_notes": "Existing MMCV deprecation, SMPL ten-coefficient and scatter_reduce beta warnings. No replay failure."
+}

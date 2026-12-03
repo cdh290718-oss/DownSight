@@ -10,6 +10,7 @@ DownSight 探索从头戴下视双目图像恢复人体姿态与体型。
 
 | 版本 | 识别特征 | 用途 |
 |---|---|---|
+| **黄金 D v10h** | 正式 v9h CPU 版定版，覆盖手臂选解、WiLoR 接手与回退肩部修复 | [架构、接入与回放](docs/downsight/golden-d-v10h/README.md) |
 | **黄金 D v9h** | 沿用 v8h 选解，对回退身体做双肩表面修复与细化 | [架构、接入与回放](docs/downsight/golden-d-v9h/README.md) |
 | **黄金 D v8h** | 双目肘轴与肩部几何筛选，WiLoR 接腕，按腕部局部旋转选解 | [手臂与手部定版](docs/downsight/golden-d-v8h/README.md) |
 | 黄金 D v7 | 双目自动肩中点推算 Head，原 v3 身体拟合 | [当前身体研究基线](docs/downsight/golden-d-v7/README.md) |

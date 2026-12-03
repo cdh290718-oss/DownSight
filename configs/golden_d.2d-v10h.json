@@ -1,0 +1,64 @@
+{
+  "method_id": "golden-d-2d-v10h",
+  "name": "黄金 D v10h",
+  "suffix": "h = hand",
+  "status": "frozen_arm_hand_research_method",
+  "source_commit": "6e9a865ff9f4d759d93b326dd9f1f4af43c09cca",
+  "parent_manifest": "configs/golden_d.2d-v9h.json",
+  "parent_launcher": "runss/2026-12-02_golden_d_v9h/run.sh",
+  "parent_checker": "runss/2026-12-02_golden_d_v9h/check.py",
+  "architecture": "docs/downsight/golden-d-v10h/README.md",
+  "implementation": "runss/2026-12-02_golden_d_v9h/fast_cpu.py",
+  "launcher": "runss/2026-12-03_golden_d_v10h/run.sh",
+  "verification": "runss/2026-12-02_golden_d_v9h/evidence/compatibility.json",
+  "evaluation": {
+    "unrealego_rw100": "runss/2026-12-03_v9h_cpu/evidence/rw100.json",
+    "unrealego_rw_validation200": "runss/2026-12-03_v9h_cpu_validation200/evidence/results.json"
+  },
+  "locked_files": [
+    {
+      "path": "configs/golden_d.2d-v9h.json",
+      "sha256": "ab8277dc8af0f4d7bd4d1bfc0e18e2150777421009c8ba0023836756cb8ffa38"
+    },
+    {
+      "path": "runss/2026-12-02_golden_d_v9h/fast_cpu.py",
+      "sha256": "bb5f8343091f6be7de549d26af69071baf9b5eba2a8c7b707a13eb8958561cea"
+    },
+    {
+      "path": "runss/2026-12-03_golden_d_v10h/run.sh",
+      "sha256": "c25560aecc9e13f881169cd6d5260992887155333f79e181ae00bf2bdea3afd4"
+    },
+    {
+      "path": "runss/2026-12-03_golden_d_v10h/entry.py",
+      "sha256": "ed9d2a9214a06f8c181c29a20a662e8ee21c0348499f261d177e7eb1b91d8663"
+    },
+    {
+      "path": "runs/2026-12-01_video004_shoulder_hinge/geometry_terms.py",
+      "sha256": "3758bccaa954e744ccd14101aa430b8d3dcb2c0578f1b3691300c1014a2595ea"
+    },
+    {
+      "path": "runs/2026-12-01_video004_shoulder_hinge/fit_arms.py",
+      "sha256": "5caf6d10f78ad0ce5c0bd7455874e003679c78c9955d5d08bb19271ef057cc96"
+    },
+    {
+      "path": "runs/2026-11-23_floor24_intersections/inspect_obj.py",
+      "sha256": "f5cda119a4a885bcb30e0c93d825f5f0698a7cb51ae557b818455049e12cf6d2"
+    },
+    {
+      "path": "runs/2026-11-24_elbow_limits/limits.py",
+      "sha256": "28aa1fc4a2c1422d1390e48f6b9d68067499c08202634224ffeab1b0dad6726b"
+    },
+    {
+      "path": "runs/2026-11-29_video003_midshoulder_native_wilor/export_results.py",
+      "sha256": "cc6968b3fe5a1ea03654d6f5e3e7921c67bae8ce87dcfad4b4e1eceef660ae2f"
+    },
+    {
+      "path": "runss/2026-12-03_v9h_cpu/evidence/rw100.json",
+      "sha256": "b4ae194324b0a3b46bab7006377e87807b2e6e4c2a756e26135cb8f64bcf5ac3"
+    },
+    {
+      "path": "runss/2026-12-03_v9h_cpu_validation200/evidence/results.json",
+      "sha256": "1eb139a60e560aa9712152a9ef9aca0cd8d1963d9682d81927e742f146561087"
+    }
+  ]
+}
