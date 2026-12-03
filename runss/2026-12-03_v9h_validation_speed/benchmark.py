@@ -11,7 +11,7 @@ RUN = Path(__file__).resolve().parent
 ROOT = RUN.parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('output',type=Path)
-parser.add_argument('--implementation',type=Path,default=RUN.parent/'2026-12-02_golden_d_v9h/fast_cpu.py')
+parser.add_argument('--implementation',type=Path,default=RUN/'trial_selector.py')
 args = parser.parse_args()
 output = args.output.resolve()
 output.mkdir(parents=True,exist_ok=False)

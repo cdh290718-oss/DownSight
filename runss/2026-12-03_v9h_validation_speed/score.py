@@ -227,7 +227,7 @@ if __name__=='__main__':
     parser.add_argument('output',type=Path)
     parser.add_argument('shard',type=int)
     parser.add_argument('part',type=int,choices=(0,1))
-    parser.add_argument('--implementation',type=Path,default=FAST/'fast_cpu.py')
+    parser.add_argument('--implementation',type=Path,default=Path(__file__).with_name('trial_selector.py'))
     args = parser.parse_args()
     cv2.setNumThreads(1)
     torch.set_num_threads(1)

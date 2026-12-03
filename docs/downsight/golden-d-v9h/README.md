@@ -61,3 +61,5 @@ bash runss/2026-12-02_golden_d_v9h/run.sh rw100 outputs/rw100_v9h_cpu_new
 ```
 
 输出目录应取新名称；可用 `--workers 4` 等参数选择并发上限。该入口只处理 v9h，输出各帧的状态、PA / 非 PA、姿态摘要、计时和与归档的误差差值。范围从缓存的上游候选重建开始；WiLoR 检测时间独立计算。Video 003 的 `replay` 和新接入的 `fast_cpu.select` 也使用同一 CPU 选择器。[速度对照与验证范围](../../../runss/2026-12-03_v9h_cpu/report.md)
+
+RW 验证 200 对另测了提前检查肩部边长和复查相交面片的 CPU 选择器。逐帧最终姿态一致，整批墙钟耗时增加，该实现仅作实验归档。[验证 200 对计时与逐帧对照](../../../runss/2026-12-03_v9h_validation_speed/report.md)
