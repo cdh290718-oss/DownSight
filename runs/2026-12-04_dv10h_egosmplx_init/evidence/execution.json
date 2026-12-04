@@ -1,0 +1,1067 @@
+{
+  "body": {
+    "shards": {
+      "0": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/0.json",
+            "<OUTPUT>/dv3/0"
+          ],
+          "exit_status": 0,
+          "seconds": 205.01830377802253
+        },
+        "failed": [],
+        "body_sha256": "72128963625255e09e3b4177464faf635fa3fd557705f920eb88954fec3beaef"
+      },
+      "1": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/1.json",
+            "<OUTPUT>/dv3/1"
+          ],
+          "exit_status": 2,
+          "seconds": 203.50667810440063
+        },
+        "failed": [
+          {
+            "pair": "val146",
+            "status": "no feasible checkpoint",
+            "checkpoint": -1
+          }
+        ],
+        "body_sha256": "7bf8803ff6cabd84edcbc844867efa7b5e5882a6f26b83f87ccda61926fe4930",
+        "retry": {
+          "command": {
+            "command": [
+              "<BODY_PYTHON>",
+              "-Bu",
+              "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+              "<OUTPUT>/manifests/1.json",
+              "<OUTPUT>/dv3/1",
+              "--positive-depth-start"
+            ],
+            "exit_status": 0,
+            "seconds": 111.21595430374146
+          },
+          "body_sha256": "9b5f75188fe3629424d56487c249d0ae8b17cf30315711cd538a658e549690af",
+          "rows": [
+            {
+              "pair": "val146",
+              "status": "ok",
+              "index": 0,
+              "choice": "spine3_1_4",
+              "checkpoint": 0,
+              "loss": 1.2550319131423748,
+              "adam_loss": 1.4008722305297852,
+              "adam_rescore_abs_difference": 3.0178853194229305e-08,
+              "probes": 1935
+            }
+          ],
+          "initial_z_shift_m": {
+            "val146": 0.14170344173908234
+          }
+        }
+      },
+      "10": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/10.json",
+            "<OUTPUT>/dv3/10"
+          ],
+          "exit_status": 0,
+          "seconds": 203.16794528067112
+        },
+        "failed": [],
+        "body_sha256": "d9a8fdd0408f3fc0e2ecfcc58c61bdd85e65a477a20bab565b23071983de87f8"
+      },
+      "11": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/11.json",
+            "<OUTPUT>/dv3/11"
+          ],
+          "exit_status": 0,
+          "seconds": 201.53542117029428
+        },
+        "failed": [],
+        "body_sha256": "0c7b63e73510212e6a554c66f7f64db42a98d8d9841f80a10bc40396c34935d7"
+      },
+      "12": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/12.json",
+            "<OUTPUT>/dv3/12"
+          ],
+          "exit_status": 0,
+          "seconds": 199.8631502352655
+        },
+        "failed": [],
+        "body_sha256": "b6cc2e78c51882ec77d1fe61c90039f372088b435492e3053fd0bac6140ca383"
+      },
+      "13": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/13.json",
+            "<OUTPUT>/dv3/13"
+          ],
+          "exit_status": 0,
+          "seconds": 201.163851108402
+        },
+        "failed": [],
+        "body_sha256": "d08d7a45d3697ed86b8a8eadbc6bcd4575e5112a3e7a62638be99440a427ab82"
+      },
+      "14": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/14.json",
+            "<OUTPUT>/dv3/14"
+          ],
+          "exit_status": 0,
+          "seconds": 203.85216192528605
+        },
+        "failed": [],
+        "body_sha256": "68925738142b0f8902d8b96951db2ccbea74edbfc34ceffffed49bbba274056e"
+      },
+      "15": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/15.json",
+            "<OUTPUT>/dv3/15"
+          ],
+          "exit_status": 0,
+          "seconds": 204.33990677073598
+        },
+        "failed": [],
+        "body_sha256": "dbdeea754228e876f81800aa58e8c8005357adf2938dbbe527a5cc27ee0add77"
+      },
+      "2": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/2.json",
+            "<OUTPUT>/dv3/2"
+          ],
+          "exit_status": 0,
+          "seconds": 205.338394805789
+        },
+        "failed": [],
+        "body_sha256": "8aea625c4ce20246fc0d1b68a2a4badb3e03fb71d67d136eb125e8cde3811b6d"
+      },
+      "3": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/3.json",
+            "<OUTPUT>/dv3/3"
+          ],
+          "exit_status": 0,
+          "seconds": 204.53578905761242
+        },
+        "failed": [],
+        "body_sha256": "ec4c68d0cb22485639f0d65df12ef00b3977e23e0e8749957b228e4ae5e99738"
+      },
+      "4": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/4.json",
+            "<OUTPUT>/dv3/4"
+          ],
+          "exit_status": 2,
+          "seconds": 202.19167813658714
+        },
+        "failed": [
+          {
+            "pair": "val005",
+            "status": "no feasible checkpoint",
+            "checkpoint": -1
+          }
+        ],
+        "body_sha256": "5a2321f4de4bf8b3b02648e74ccc3a3ea57e123ce60274b70ed7bfca3f46569f",
+        "retry": {
+          "command": {
+            "command": [
+              "<BODY_PYTHON>",
+              "-Bu",
+              "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+              "<OUTPUT>/manifests/4.json",
+              "<OUTPUT>/dv3/4",
+              "--positive-depth-start"
+            ],
+            "exit_status": 0,
+            "seconds": 109.9109270721674
+          },
+          "body_sha256": "b4149eb492ce4eec2658b965365aa1d822e76bc280f88306a9237093216494f0",
+          "rows": [
+            {
+              "pair": "val005",
+              "status": "ok",
+              "index": 0,
+              "choice": "root_1_-4",
+              "checkpoint": 0,
+              "loss": 1.0321929098045075,
+              "adam_loss": 1.43275785446167,
+              "adam_rescore_abs_difference": 3.9330370782408863e-07,
+              "probes": 3210
+            }
+          ],
+          "initial_z_shift_m": {
+            "val005": 0.13298864662647247
+          }
+        }
+      },
+      "5": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/5.json",
+            "<OUTPUT>/dv3/5"
+          ],
+          "exit_status": 0,
+          "seconds": 204.7942702881992
+        },
+        "failed": [],
+        "body_sha256": "60c212ab2ce8b025e581521e2021ffcda5f23b82ec56259a78f0a5481ca0d5d4"
+      },
+      "6": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/6.json",
+            "<OUTPUT>/dv3/6"
+          ],
+          "exit_status": 0,
+          "seconds": 203.7628362774849
+        },
+        "failed": [],
+        "body_sha256": "7855e36aa833f364bcf9e5ced9fdd14bb5780039273fb3cd02e3133a7c89f4af"
+      },
+      "7": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/7.json",
+            "<OUTPUT>/dv3/7"
+          ],
+          "exit_status": 0,
+          "seconds": 203.94039851427078
+        },
+        "failed": [],
+        "body_sha256": "fb44e80381490c9aae5a568814fd0880df78ebe8a9ee2ac3f8b1a7e2e9c4a7ee"
+      },
+      "8": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/8.json",
+            "<OUTPUT>/dv3/8"
+          ],
+          "exit_status": 0,
+          "seconds": 203.78484737873077
+        },
+        "failed": [],
+        "body_sha256": "1b36444c7431217641d7918cdc8ab22e70f09d24af255055ffbdadf09c8a3974"
+      },
+      "9": {
+        "first_pass": {
+          "command": [
+            "<BODY_PYTHON>",
+            "-Bu",
+            "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+            "<OUTPUT>/manifests/9.json",
+            "<OUTPUT>/dv3/9"
+          ],
+          "exit_status": 0,
+          "seconds": 201.6753681488335
+        },
+        "failed": [],
+        "body_sha256": "69147ea874ce5e0695a40efad47924476e63afec8812cbc4c6cffa7f25fb1dbb"
+      }
+    },
+    "exit_status": 0
+  },
+  "early_and_hands": {
+    "early_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "0"
+      ],
+      "exit_status": 0,
+      "previous_run": true
+    },
+    "early_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "1"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 73.47519950941205
+    },
+    "early_10": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "10"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 73.77691059932113
+    },
+    "early_11": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "11"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 72.74691934511065
+    },
+    "early_12": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "12"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 72.17004550993443
+    },
+    "early_13": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "13"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 71.97171918302774
+    },
+    "early_14": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "14"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 72.89422404766083
+    },
+    "early_15": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "15"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 71.67483246326447
+    },
+    "early_2": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 71.99099584668875
+    },
+    "early_3": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "3"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 73.36955031380057
+    },
+    "early_4": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "4"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 72.25974985584617
+    },
+    "early_5": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "5"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 73.18022790178657
+    },
+    "early_6": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "6"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 73.3240821622312
+    },
+    "early_7": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "7"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 73.08258720487356
+    },
+    "early_8": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "8"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 72.47802837565541
+    },
+    "early_9": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "early",
+        "<OUTPUT>",
+        "9"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 72.91723665967584
+    },
+    "hands": {
+      "command": [
+        "<WILOR_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "hands",
+        "<OUTPUT>"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 195.39152980223298
+    },
+    "seed": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "seed",
+        "<OUTPUT>"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 21.078897010535
+    }
+  },
+  "pilot": {
+    "command": [
+      "<BODY_PYTHON>",
+      "-Bu",
+      "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+      "select",
+      "<OUTPUT>",
+      "0",
+      "0",
+      "13"
+    ],
+    "result": {
+      "pair": "val001",
+      "stage": "unresolved",
+      "chosen": null,
+      "matched": [
+        "left",
+        "right"
+      ],
+      "file_sha256": "0e894b01e22ef072393e1b77ad04b5df35528b4c90c73ae6f34eadc5a5485afa",
+      "reload_max_m": 0.0,
+      "body": {
+        "pair": "val001",
+        "status": "ok",
+        "index": 0,
+        "choice": "baseline",
+        "checkpoint": 20000,
+        "loss": 0.0027397892572480487,
+        "adam_loss": 0.0027397891972213984,
+        "adam_rescore_abs_difference": 6.002665031701326e-11,
+        "probes": 4578
+      },
+      "restarts_eligible": 9,
+      "exit_status": 0
+    }
+  },
+  "release_check": {
+    "command": [
+      "bash",
+      "runss/2026-12-03_golden_d_v10h/run.sh",
+      "check"
+    ],
+    "exit_status": 0,
+    "output": [
+      "v9h verified 42 parent and extension file pins",
+      "golden-d-2d-v10h verified 11 release file pins"
+    ]
+  },
+  "tests": {
+    "command": [
+      "<BODY_PYTHON>",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests"
+    ],
+    "exit_status": 0,
+    "output": "..........................\n----------------------------------------------------------------------\nRan 26 tests in 0.390s\n\nOK\n"
+  },
+  "verification": {
+    "collision_crossing_float32_and_float64": "pass"
+  },
+  "select": {
+    "select_0_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "0",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1041.8723900802433
+    },
+    "select_0_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "0",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 978.8875903636217
+    },
+    "select_10_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "10",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 887.0638560317457
+    },
+    "select_10_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "10",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1070.4401620775461
+    },
+    "select_11_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "11",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1261.398498289287
+    },
+    "select_11_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "11",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1038.1361823305488
+    },
+    "select_12_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "12",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 445.1216510273516
+    },
+    "select_12_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "12",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 826.7082659490407
+    },
+    "select_13_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "13",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 680.9369703195989
+    },
+    "select_13_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "13",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1133.1856888905168
+    },
+    "select_14_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "14",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 909.1046564355493
+    },
+    "select_14_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "14",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 845.9976988732815
+    },
+    "select_15_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "15",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1141.0771893970668
+    },
+    "select_15_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "15",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 716.5984079241753
+    },
+    "select_1_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "1",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 605.8897402323782
+    },
+    "select_1_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "1",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 642.466446839273
+    },
+    "select_2_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "2",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 576.4846238493919
+    },
+    "select_2_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "2",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 893.2013014853001
+    },
+    "select_3_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "3",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1061.5361691303551
+    },
+    "select_3_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "3",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1234.1651131771505
+    },
+    "select_4_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "4",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 843.4677696414292
+    },
+    "select_4_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "4",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1127.6741476356983
+    },
+    "select_5_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "5",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1121.2639453820884
+    },
+    "select_5_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "5",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 941.0857468508184
+    },
+    "select_6_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "6",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1035.8578671589494
+    },
+    "select_6_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "6",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 696.965315297246
+    },
+    "select_7_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "7",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1103.599930152297
+    },
+    "select_7_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "7",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 981.2557222209871
+    },
+    "select_8_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "8",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1037.9607382416725
+    },
+    "select_8_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "8",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 845.568289835006
+    },
+    "select_9_0": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "9",
+        "0",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 1023.0763423107564
+    },
+    "select_9_1": {
+      "command": [
+        "<BODY_PYTHON>",
+        "-Bu",
+        "runs/2026-12-04_dv10h_egosmplx_init/post.py",
+        "select",
+        "<OUTPUT>",
+        "9",
+        "1",
+        "2"
+      ],
+      "exit_status": 0,
+      "elapsed_seconds": 956.7691044919193
+    }
+  },
+  "score": {
+    "command": [
+      "<BODY_PYTHON>",
+      "-Bu",
+      "runs/2026-12-04_dv10h_egosmplx_init/validate.py",
+      "score",
+      "<OUTPUT>"
+    ],
+    "exit_status": 0
+  },
+  "code_sha256": {
+    "body.py": "ab4ea97719f050a3827e77a54a9f5c11aa1bdbf9c37ed5c18f5cf6129d442423",
+    "post.py": "3bedc0bef4701771a1a683a1eba1f1f054b15b058dd49b159062f51a0b5c8f12",
+    "validate.py": "2e28ca68d96a8c40e6e6b7838790a6e779f4a3e8154a391a719fc7023fae8651"
+  },
+  "baseline_commit": "75d556b82d33117ba408813512b0202e9cd713d1"
+}
