@@ -1,0 +1,88 @@
+{
+  "exit_status": 0,
+  "pairs": 200,
+  "subjects": {
+    "S3": 50,
+    "S5": 50,
+    "S13": 50,
+    "S15": 50
+  },
+  "validation_manifest_sha256": "1a7b0dc948408240aadb3aad0b696d997b7d578a6fa22d2281985667b79a3aa1",
+  "official_split_sha256": "9520d62440f9c310ab60c766161254e31ded2c609c0f6d4785845bfcc2ae9b50",
+  "official_validation_sequences": 96,
+  "sampled_validation_sequences": 92,
+  "sample_manifest_fields": [
+    "frame",
+    "id",
+    "image",
+    "image_sha256",
+    "keypoints308_supervision_mask",
+    "keypoints308_xy",
+    "pair_id",
+    "sequence",
+    "size",
+    "source_index",
+    "split",
+    "subject",
+    "view",
+    "visibility"
+  ],
+  "prepared_metadata_fields": [
+    "camera_id_local",
+    "fit_joint_names",
+    "invalid_pose",
+    "missing_rgb",
+    "pose_json_count",
+    "pose_root",
+    "rgb_root",
+    "sample_count",
+    "sequence_stats",
+    "source_root",
+    "train_joint_names",
+    "unit_scale_to_meters",
+    "unrealego_fit_bones",
+    "unrealego_train_bones"
+  ],
+  "prepared_annotation_fields": [
+    "image_path",
+    "sequence",
+    "source_sequence",
+    "frame_index",
+    "camera_side",
+    "camera_id",
+    "keypoints3d",
+    "keypoints2d",
+    "keypoints3d_fit",
+    "ego_frame",
+    "calib_board_pose"
+  ],
+  "label_status": "No subject sex/gender labels were found in the inspected data sources.",
+  "official_metadata": "https://unrealego.mpi-inf.mpg.de/",
+  "model_resources": {
+    "male": {
+      "asset": "SMPLX_MALE.npz",
+      "sha256": "ab318e3f37d2bfaae26abf4e6fab445c2a610e1d63714794d60379cc263bc2a5"
+    },
+    "neutral": {
+      "asset": "SMPLX_NEUTRAL.npz",
+      "sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992"
+    }
+  },
+  "same_axis_template_difference_m": {
+    "vertex_count": 10475,
+    "mean_vertex_displacement": 0.023478707298636436,
+    "max_vertex_displacement": 0.058697659522295,
+    "equal_face_topology": true
+  },
+  "source_weights_sha256": "c90fc0e0beaa552e37d13d7e1ce0be66059c4fe704a2aed2735b24ebd77e7d8e",
+  "camera_sha256": [
+    "4513f42faff6367ae63070b5f4c445419effb3f68abb99da3a9796d2ceff5132",
+    "7b0024ca4e4a03b85fe063164efa8442e51325b1080543711528a7f0c5e56821"
+  ],
+  "wilor_weights_sha256": {
+    "wilor": "22fb2660f6ac3f611919c9abd5c412372a212309d04fcf3697b291da25a29456",
+    "detector": "5ef3df44e42d2db52d4ffe91f83a22ce9925e2acc9abebf453f2c5d22e380033"
+  },
+  "wilor_result_sha256": "355030b22553c27a4f3f0988e057b8b0fcf40e7988f0d905251c59d456a158a6",
+  "wrist_seeds_sha256": "785f990cfe1934e7bf0f1d9a081801cdd46cdca8a5b7119ec0e2d1aae1166843"
+}

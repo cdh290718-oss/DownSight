@@ -1,0 +1,27 @@
+{
+  "exit_status": 0,
+  "base": "b98f591367be5deecd509323bc1be5e454ed72bc",
+  "remote_head": "b98f591367be5deecd509323bc1be5e454ed72bc",
+  "staged_bytes_before_receipt": {
+    "body_fit.py": 4096,
+    "brief.md": 363,
+    "evidence/execution.json": 35660,
+    "evidence/inputs.json": 2571,
+    "evidence/results.json": 486750,
+    "post.py": 3887,
+    "report.md": 3813,
+    "review.md": 228,
+    "run.py": 8492
+  },
+  "unrelated_worktree_entries": 72,
+  "checks": [
+    "worktree and staging scope",
+    "only new run text files under 50 MB",
+    "credential and machine-path pattern scan",
+    "weights, images, arrays, data and complete raw outputs excluded",
+    "full local provenance and patches excluded",
+    "source digest, syntax, coverage and recomputed pair means",
+    "remote and local base match"
+  ],
+  "history_audited": false
+}
