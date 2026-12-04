@@ -1,0 +1,34 @@
+{
+  "exit_status": 0,
+  "command": "Inspect worktree, index files and bytes, released source hashes, metric aggregates, and compare local base to git ls-remote origin refs/heads/main",
+  "base": "294b05886ce0ecacd934d7bc1cf6574e9cb6b5a3",
+  "remote_head": "294b05886ce0ecacd934d7bc1cf6574e9cb6b5a3",
+  "bytes_by_file_before_audit_receipt": {
+    "brief.md": 342,
+    "evidence/execution.json": 2284,
+    "evidence/inputs.json": 5865,
+    "evidence/prediction.json": 50664,
+    "evidence/results.json": 298630,
+    "evidence/verification.json": 1760,
+    "fit.py": 9842,
+    "predict_validation.py": 4095,
+    "report.md": 5002,
+    "review.md": 279,
+    "validate.py": 12487
+  },
+  "max_bytes_before_audit_receipt": 298630,
+  "unrelated_worktree_entries": 72,
+  "checks": [
+    "new run scope only",
+    "text-only file allow-list",
+    "per-file size",
+    "credential patterns",
+    "development paths and private screenshot URL excluded",
+    "raw predictions, images, videos, weights, datasets, environment files, full provenance and patches excluded",
+    "published source bytes match recorded hashes",
+    "aggregate means recomputed",
+    "remote HEAD matches local base"
+  ],
+  "history_audited": false,
+  "final_commit_check": "Verify commit parent and candidate blobs, rerun git diff --check, and verify remote HEAD immediately before pushing."
+}

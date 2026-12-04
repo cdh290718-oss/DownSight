@@ -1,0 +1,80 @@
+{
+  "unit_tests": {
+    "command": [
+      "<BODY_PYTHON>",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests"
+    ],
+    "exit_status": 0,
+    "output": "..........................\n----------------------------------------------------------------------\nRan 26 tests in 0.287s\n\nOK\n"
+  },
+  "smoke": {
+    "command": [
+      "<BODY_PYTHON>",
+      "-Bu",
+      "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+      "<OUTPUT>/smoke.json",
+      "<OUTPUT>/smoke"
+    ],
+    "input_scope": "First frozen pair with the earlier archived initialization rotation, used for the interface smoke test only.",
+    "result": {
+      "method_id": "golden-d-2d-v3-egosmplx-init",
+      "rows": [
+        {
+          "pair": "val001",
+          "status": "ok",
+          "index": 0,
+          "choice": "baseline",
+          "checkpoint": 20000,
+          "loss": 0.00771830539633811,
+          "adam_loss": 0.007718278560787439,
+          "adam_rescore_abs_difference": 2.683555067051202e-08,
+          "probes": 4584
+        }
+      ],
+      "selected_sha256": "6e673b5dd5c898d01a3ac2de7115891c89d744a653bfd88666e7114163a98ea8",
+      "exit_status": 0
+    }
+  },
+  "validation": {
+    "fit": [
+      "<BODY_PYTHON>",
+      "-Bu",
+      "runs/2026-12-04_dv3_egosmplx_init/validate.py",
+      "fit",
+      "<OUTPUT>"
+    ],
+    "score": [
+      "<BODY_PYTHON>",
+      "-Bu",
+      "runs/2026-12-04_dv3_egosmplx_init/validate.py",
+      "score",
+      "<OUTPUT>"
+    ],
+    "first_fit_exit_status": 2,
+    "positive_depth_retry_exit_status": 0,
+    "score_exit_status": 0,
+    "retry_initial_minimum_depth_m": 0.01,
+    "score_initial_attempt": {
+      "exit_status": 1,
+      "error": "AttributeError: partially initialized module 'fit' has no attribute 'Problem'",
+      "resolution": "Load the postprocessor under an isolated module name for scoring. Reused completed fit outputs."
+    }
+  },
+  "mismatched_image_test": {
+    "command": [
+      "<BODY_PYTHON>",
+      "-Bu",
+      "runs/2026-12-04_dv3_egosmplx_init/fit.py",
+      "<OUTPUT>/mismatch.json",
+      "<OUTPUT>/mismatch_output"
+    ],
+    "exit_status": 1,
+    "output_created": false,
+    "stderr": "ValueError: val001: EgoSMPLX prediction or its left image does not match the recorded digest"
+  }
+}

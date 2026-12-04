@@ -1,0 +1,38 @@
+{
+  "exit_status": 0,
+  "checks": [
+    "compile run scripts",
+    "match all archive fingerprints",
+    "match original validation source and camera hashes",
+    "independently reconstruct all active pose seeds and stereo root rotations",
+    "match all network betas"
+  ],
+  "baseline_commit": "294b05886ce0ecacd934d7bc1cf6574e9cb6b5a3",
+  "pairs": 200,
+  "joints_scored": 12,
+  "adam_steps": 20000,
+  "checked_v3_locked_files": 32,
+  "smplx_neutral": {
+    "file": "SMPLX_NEUTRAL.npz",
+    "sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992"
+  },
+  "backend_reference": {
+    "human_models.py": "a82f92f9980b7e58c05e176aedd0dfed812f0a463a7dbf627b722dce1169b145",
+    "config.py": "fe612f56c16788d38156e55c326ddd2505a4cc6d5b4912d797302c2633fcf710"
+  },
+  "max_body_seed_abs_difference_rad": 0.0,
+  "max_stereo_root_matrix_abs_difference": 1.0087930951696578e-07,
+  "initial_execution_code_sha256": {
+    "fit.py": "94fbe8131bec2e7a655c84c4aae894ea57541818032ef29fe2c90b0136912927",
+    "predict_validation.py": "2ac857dc922fd3966e8e0e2812d151fca0f8f4e538602525ce017e67ab0d2c08",
+    "validate.py": "4ac064f67c3b4fd82c1d47f194c42335a449af9fd4018043ecba907079d8111d"
+  },
+  "published_code_sha256": {
+    "fit.py": "7a05af884fc834bf1a86a017565e0be7d4f5829cbf2a2ff66ca9671658de1922",
+    "predict_validation.py": "2ac857dc922fd3966e8e0e2812d151fca0f8f4e538602525ce017e67ab0d2c08",
+    "validate.py": "8bf7bfec43200128fb1143b398e54dce0f4f887e87f7db9a80fdec9cda70445b"
+  },
+  "positive_depth_run_fit_sha256": "7a05af884fc834bf1a86a017565e0be7d4f5829cbf2a2ff66ca9671658de1922",
+  "initial_score_attempt_validate_sha256": "9ab0d6b2a8799d63e24fbf2ff18b68dc1f3a0e9c7f7944ab26e5f4e8c9d8d72e",
+  "worktree_unrelated_tracked_modifications": 1
+}
