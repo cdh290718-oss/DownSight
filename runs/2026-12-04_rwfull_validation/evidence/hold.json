@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T05:13:25.333230+00:00",
+  "signal": "SIGSTOP",
+  "state": {
+    "state": "training",
+    "supervisor_pid": 4046883,
+    "updated_utc": "2026-12-03T05:51:50.474387+00:00",
+    "reused_test_output": "outputs/rwfull_20261203T053906Z",
+    "stages": {
+      "train": {
+        "pid": 4046899,
+        "started_utc": "2026-12-03T05:51:50.474310+00:00"
+      }
+    }
+  },
+  "prior_training": {
+    "state": "training",
+    "step": 39800,
+    "total_steps": 39853,
+    "images_seen": 159200,
+    "loss": 3.358699905220419e-05,
+    "gradient_norm": 0.0024216820020228624,
+    "elapsed_seconds": 84052.67698316649,
+    "peak_gpu_bytes": 44211526144
+  },
+  "full_evaluation_log_exists": false
+}

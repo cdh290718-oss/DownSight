@@ -1,0 +1,35 @@
+{
+  "command": "Check worktree scope, index blobs, source fingerprints, and remote HEAD",
+  "exit_code": 0,
+  "remote_head": "13a4f57ee644c4efce2f12c5ea52c9a30f5d166d",
+  "base": "13a4f57ee644c4efce2f12c5ea52c9a30f5d166d",
+  "source_sha256_matches": true,
+  "staged_bytes": {
+    "brief.md": 391,
+    "detect.py": 2381,
+    "evidence/dv3_check.json": 14683,
+    "evidence/execution.json": 7952,
+    "evidence/hold.json": 707,
+    "evidence/inputs.json": 35875,
+    "evidence/protocol_check.json": 163,
+    "evidence/release.json": 246,
+    "evidence/results.json": 454089,
+    "evidence/training_exit.json": 568,
+    "job.py": 6758,
+    "report.md": 3189,
+    "review.md": 163,
+    "stage.py": 8497
+  },
+  "outside_unstaged_or_untracked_entries": 72,
+  "max_individual_staged_bytes": 454089,
+  "excluded": [
+    "checkpoints",
+    "datasets",
+    "raw observations",
+    "raw outputs",
+    "credentials",
+    "local absolute paths",
+    "raw provenance and patches"
+  ],
+  "history_audited": false
+}

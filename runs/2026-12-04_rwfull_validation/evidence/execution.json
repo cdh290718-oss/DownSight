@@ -1,0 +1,380 @@
+{
+  "command": "Verify recorded subprocess exits, fixed checkpoint, paired scores, and absence of full-test inference outputs",
+  "exit_code": 0,
+  "status": {
+    "state": "completed",
+    "phase": "summarize",
+    "utc": "2026-12-04T05:51:25.471998+00:00",
+    "supervisor_pid": 174888,
+    "full_test": "awaiting_user_confirmation",
+    "elapsed_seconds": 2133.2731575518847
+  },
+  "worker_receipts": {
+    "release": {
+      "exit_code": 0,
+      "seconds": 0.08472608402371407
+    },
+    "detect": {
+      "exit_code": 0,
+      "seconds": 236.0118102878332
+    },
+    "prepare": {
+      "exit_code": 0,
+      "seconds": 1.7657533586025238
+    },
+    "seed": {
+      "exit_code": 0,
+      "seconds": 24.024572800844908
+    },
+    "hands": {
+      "exit_code": 0,
+      "seconds": 196.3338826969266
+    },
+    "summarize": {
+      "exit_code": 0,
+      "seconds": 7.570082899183035
+    },
+    "dv3_0": {
+      "exit_code": 0,
+      "seconds": 183.70054423436522
+    },
+    "dv3_1": {
+      "exit_code": 0,
+      "seconds": 184.72831628471613
+    },
+    "dv3_2": {
+      "exit_code": 0,
+      "seconds": 184.1489915214479
+    },
+    "dv3_3": {
+      "exit_code": 0,
+      "seconds": 183.53105311095715
+    },
+    "dv3_4": {
+      "exit_code": 0,
+      "seconds": 184.57321575284004
+    },
+    "dv3_5": {
+      "exit_code": 0,
+      "seconds": 184.76435425132513
+    },
+    "dv3_6": {
+      "exit_code": 0,
+      "seconds": 184.3483663611114
+    },
+    "dv3_7": {
+      "exit_code": 0,
+      "seconds": 185.1130414530635
+    },
+    "dv3_8": {
+      "exit_code": 0,
+      "seconds": 181.61748234182596
+    },
+    "dv3_9": {
+      "exit_code": 0,
+      "seconds": 183.37794063985348
+    },
+    "dv3_10": {
+      "exit_code": 0,
+      "seconds": 181.91827016696334
+    },
+    "dv3_11": {
+      "exit_code": 0,
+      "seconds": 181.6858610548079
+    },
+    "dv3_12": {
+      "exit_code": 0,
+      "seconds": 181.83913369104266
+    },
+    "dv3_13": {
+      "exit_code": 0,
+      "seconds": 182.00433138757944
+    },
+    "dv3_14": {
+      "exit_code": 0,
+      "seconds": 180.60760463029146
+    },
+    "dv3_15": {
+      "exit_code": 0,
+      "seconds": 180.83114107698202
+    },
+    "v7_0": {
+      "exit_code": 0,
+      "seconds": 188.04347831755877
+    },
+    "v7_1": {
+      "exit_code": 0,
+      "seconds": 185.211219958961
+    },
+    "v7_2": {
+      "exit_code": 0,
+      "seconds": 187.5256733968854
+    },
+    "v7_3": {
+      "exit_code": 0,
+      "seconds": 184.65366476029158
+    },
+    "v7_4": {
+      "exit_code": 0,
+      "seconds": 187.32410035282373
+    },
+    "v7_5": {
+      "exit_code": 0,
+      "seconds": 184.2539902999997
+    },
+    "v7_6": {
+      "exit_code": 0,
+      "seconds": 184.90387203916907
+    },
+    "v7_7": {
+      "exit_code": 0,
+      "seconds": 186.32022780925035
+    },
+    "v7_8": {
+      "exit_code": 0,
+      "seconds": 187.13712695240974
+    },
+    "v7_9": {
+      "exit_code": 0,
+      "seconds": 184.8966691158712
+    },
+    "v7_10": {
+      "exit_code": 0,
+      "seconds": 184.35805436968803
+    },
+    "v7_11": {
+      "exit_code": 0,
+      "seconds": 183.354226462543
+    },
+    "v7_12": {
+      "exit_code": 0,
+      "seconds": 183.7562533095479
+    },
+    "v7_13": {
+      "exit_code": 0,
+      "seconds": 182.94191440194845
+    },
+    "v7_14": {
+      "exit_code": 0,
+      "seconds": 184.2425296008587
+    },
+    "v7_15": {
+      "exit_code": 0,
+      "seconds": 184.48930533602834
+    },
+    "early_0": {
+      "exit_code": 0,
+      "seconds": 133.67247892543674
+    },
+    "early_1": {
+      "exit_code": 0,
+      "seconds": 132.1559560149908
+    },
+    "early_2": {
+      "exit_code": 0,
+      "seconds": 132.7355153337121
+    },
+    "early_3": {
+      "exit_code": 0,
+      "seconds": 131.34879514575005
+    },
+    "early_4": {
+      "exit_code": 0,
+      "seconds": 132.35780100151896
+    },
+    "early_5": {
+      "exit_code": 0,
+      "seconds": 131.59161496162415
+    },
+    "early_6": {
+      "exit_code": 0,
+      "seconds": 132.46924917772412
+    },
+    "early_7": {
+      "exit_code": 0,
+      "seconds": 132.61043125391006
+    },
+    "early_8": {
+      "exit_code": 0,
+      "seconds": 127.42794385179877
+    },
+    "early_9": {
+      "exit_code": 0,
+      "seconds": 134.60620049759746
+    },
+    "early_10": {
+      "exit_code": 0,
+      "seconds": 133.25427366420627
+    },
+    "early_11": {
+      "exit_code": 0,
+      "seconds": 131.1355104520917
+    },
+    "early_12": {
+      "exit_code": 0,
+      "seconds": 129.87545260041952
+    },
+    "early_13": {
+      "exit_code": 0,
+      "seconds": 130.74385222792625
+    },
+    "early_14": {
+      "exit_code": 0,
+      "seconds": 129.02150969207287
+    },
+    "early_15": {
+      "exit_code": 0,
+      "seconds": 117.59581174328923
+    },
+    "score_0_0": {
+      "exit_code": 0,
+      "seconds": 506.8655316531658
+    },
+    "score_0_1": {
+      "exit_code": 0,
+      "seconds": 298.5917806401849
+    },
+    "score_1_0": {
+      "exit_code": 0,
+      "seconds": 366.89128697291017
+    },
+    "score_1_1": {
+      "exit_code": 0,
+      "seconds": 352.3888252340257
+    },
+    "score_2_0": {
+      "exit_code": 0,
+      "seconds": 452.5908085666597
+    },
+    "score_2_1": {
+      "exit_code": 0,
+      "seconds": 327.26670564711094
+    },
+    "score_3_0": {
+      "exit_code": 0,
+      "seconds": 380.18917205929756
+    },
+    "score_3_1": {
+      "exit_code": 0,
+      "seconds": 463.0608748756349
+    },
+    "score_4_0": {
+      "exit_code": 0,
+      "seconds": 682.6658932678401
+    },
+    "score_4_1": {
+      "exit_code": 0,
+      "seconds": 1172.6821408607066
+    },
+    "score_5_0": {
+      "exit_code": 0,
+      "seconds": 505.1806364245713
+    },
+    "score_5_1": {
+      "exit_code": 0,
+      "seconds": 719.2881063371897
+    },
+    "score_6_0": {
+      "exit_code": 0,
+      "seconds": 547.0820708535612
+    },
+    "score_6_1": {
+      "exit_code": 0,
+      "seconds": 390.0938325896859
+    },
+    "score_7_0": {
+      "exit_code": 0,
+      "seconds": 209.17993345484138
+    },
+    "score_7_1": {
+      "exit_code": 0,
+      "seconds": 446.6702866926789
+    },
+    "score_8_0": {
+      "exit_code": 0,
+      "seconds": 458.7924162186682
+    },
+    "score_8_1": {
+      "exit_code": 0,
+      "seconds": 481.6865526176989
+    },
+    "score_9_0": {
+      "exit_code": 0,
+      "seconds": 479.13998651504517
+    },
+    "score_9_1": {
+      "exit_code": 0,
+      "seconds": 504.81449280679226
+    },
+    "score_10_0": {
+      "exit_code": 0,
+      "seconds": 237.68033877015114
+    },
+    "score_10_1": {
+      "exit_code": 0,
+      "seconds": 246.9979251548648
+    },
+    "score_11_0": {
+      "exit_code": 0,
+      "seconds": 458.5225320495665
+    },
+    "score_11_1": {
+      "exit_code": 0,
+      "seconds": 328.43060690164566
+    },
+    "score_12_0": {
+      "exit_code": 0,
+      "seconds": 342.9800316616893
+    },
+    "score_12_1": {
+      "exit_code": 0,
+      "seconds": 462.32621451467276
+    },
+    "score_13_0": {
+      "exit_code": 0,
+      "seconds": 517.561293259263
+    },
+    "score_13_1": {
+      "exit_code": 0,
+      "seconds": 268.7360984645784
+    },
+    "score_14_0": {
+      "exit_code": 0,
+      "seconds": 338.7261504307389
+    },
+    "score_14_1": {
+      "exit_code": 0,
+      "seconds": 242.99262667447329
+    },
+    "score_15_0": {
+      "exit_code": 0,
+      "seconds": 246.75947583839297
+    },
+    "score_15_1": {
+      "exit_code": 0,
+      "seconds": 236.547387432307
+    }
+  },
+  "full_test_images_prepared": 48024,
+  "full_test_evaluation_started": false,
+  "paired_scores_recomputed": {
+    "dv3": {
+      "nonpa_mm": 59.71926456487131,
+      "pa_mm": 42.52199300257027
+    },
+    "dv10h": {
+      "nonpa_mm": 56.9809284291874,
+      "pa_mm": 37.41581640914401
+    }
+  },
+  "rwfull_minus_rw20000_mm": {
+    "dv3": {
+      "nonpa_mm": -2.949375934458395,
+      "pa_mm": -2.826953732486274
+    },
+    "dv10h": {
+      "nonpa_mm": -3.0131635197242517,
+      "pa_mm": -2.9186101486276996
+    }
+  }
+}
