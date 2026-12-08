@@ -1,0 +1,330 @@
+{
+  "repository": "BitRobot/robomocap",
+  "revision": "0d61e3cec1b349f41471ed7be95207f986b261f6",
+  "session": "actions/dynamic_recovery/DR03/session_007",
+  "total_bytes": 136546943,
+  "files": [
+    {
+      "path": "actions/dynamic_recovery/DR03/session_007/annotations.json",
+      "bytes": 1944,
+      "sha256": "9700ea25ac706a19b3054f3473fe352a1897f3d746c7a9dd2159ce6c22562ef6",
+      "matches_upstream_lfs": false
+    },
+    {
+      "path": "actions/dynamic_recovery/DR03/session_007/cameras/poses.npz",
+      "bytes": 1129416,
+      "sha256": "ff9e538f5e4c2bdee5325f7f9d55285526e644b15ed5014262e691d40c75cc61",
+      "matches_upstream_lfs": true
+    },
+    {
+      "path": "actions/dynamic_recovery/DR03/session_007/meta.json",
+      "bytes": 12861,
+      "sha256": "4c2d9c756b1e1ece0c0cfeea88fa5c30316ec8592b96a34b3cf57f03afdced27",
+      "matches_upstream_lfs": false
+    },
+    {
+      "path": "actions/dynamic_recovery/DR03/session_007/motions/smplx.npz",
+      "bytes": 5953249,
+      "sha256": "ceb93565eebec96fe39f00d83a7206e21848ec8a58c2d4d48e5b73d75b5b6607",
+      "matches_upstream_lfs": true
+    },
+    {
+      "path": "actions/dynamic_recovery/DR03/session_007/videos/frame_timestamps.npz",
+      "bytes": 256488,
+      "sha256": "71f34ccdcc64943e83acfc6bd1dc9e70ecee2226974e961d2e9cd470d5e959fa",
+      "matches_upstream_lfs": true
+    },
+    {
+      "path": "actions/dynamic_recovery/DR03/session_007/videos/head_left_eye.mp4",
+      "bytes": 64589804,
+      "sha256": "ecee8de38dde474fd4720f6a84ac3d77a837bb71b877e9ba09a74c38f9c0fe20",
+      "matches_upstream_lfs": true
+    },
+    {
+      "path": "actions/dynamic_recovery/DR03/session_007/videos/head_right_eye.mp4",
+      "bytes": 64580925,
+      "sha256": "72d3b6d61cbce6b57684174f6252e0ebe3c4718f366f83bfb672c85eccd5b09e",
+      "matches_upstream_lfs": true
+    },
+    {
+      "path": "calibration/e17c9efadb69e7b1/camera_calibration_server.json",
+      "bytes": 14334,
+      "sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "matches_upstream_lfs": false
+    },
+    {
+      "path": "calibration/e17c9efadb69e7b1/mocap_extrinsic.yaml",
+      "bytes": 7922,
+      "sha256": "335532f1ad7ddd43d4c8c4af8518437109057ee8dd359fe0ef9b111c6b27b996",
+      "matches_upstream_lfs": false
+    }
+  ],
+  "checks": {
+    "mp4_top_level_boxes": {
+      "head_left_eye.mp4": [
+        "ftyp",
+        "free",
+        "mdat",
+        "moov"
+      ],
+      "head_right_eye.mp4": [
+        "ftyp",
+        "free",
+        "mdat",
+        "moov"
+      ]
+    },
+    "video_metadata": {
+      "left_eye": {
+        "fps": 30,
+        "frames": 3870
+      },
+      "right_eye": {
+        "fps": 30,
+        "frames": 3870
+      }
+    },
+    "npz_arrays": {
+      "videos/frame_timestamps.npz": {
+        "head_left_frame_index": [
+          3870
+        ],
+        "head_left_t": [
+          3870
+        ],
+        "head_left_t_device": [
+          3870
+        ],
+        "head_right_frame_index": [
+          3870
+        ],
+        "head_right_t": [
+          3870
+        ],
+        "head_right_t_device": [
+          3870
+        ],
+        "head_left_front_frame_index": [
+          3870
+        ],
+        "head_left_front_t": [
+          3870
+        ],
+        "head_left_front_t_device": [
+          3870
+        ],
+        "head_right_front_frame_index": [
+          3870
+        ],
+        "head_right_front_t": [
+          3870
+        ],
+        "head_right_front_t_device": [
+          3870
+        ],
+        "head_left_eye_frame_index": [
+          3870
+        ],
+        "head_left_eye_t": [
+          3870
+        ],
+        "head_left_eye_t_device": [
+          3870
+        ],
+        "head_right_eye_frame_index": [
+          3870
+        ],
+        "head_right_eye_t": [
+          3870
+        ],
+        "head_right_eye_t_device": [
+          3870
+        ],
+        "wrist_left_frame_index": [
+          3744
+        ],
+        "wrist_left_t": [
+          3744
+        ],
+        "wrist_left_t_device": [
+          3744
+        ],
+        "wrist_right_frame_index": [
+          3747
+        ],
+        "wrist_right_t": [
+          3747
+        ],
+        "wrist_right_t_device": [
+          3747
+        ],
+        "third_person_frame_index": [
+          3871
+        ],
+        "third_person_t": [
+          3871
+        ]
+      },
+      "cameras/poses.npz": {
+        "t_left": [
+          3870
+        ],
+        "T_world_left": [
+          3870,
+          4,
+          4
+        ],
+        "valid_left": [
+          3870
+        ],
+        "t_right": [
+          3870
+        ],
+        "T_world_right": [
+          3870,
+          4,
+          4
+        ],
+        "valid_right": [
+          3870
+        ],
+        "t_left_front": [
+          3870
+        ],
+        "T_world_left_front": [
+          3870,
+          4,
+          4
+        ],
+        "valid_left_front": [
+          3870
+        ],
+        "t_right_front": [
+          3870
+        ],
+        "T_world_right_front": [
+          3870,
+          4,
+          4
+        ],
+        "valid_right_front": [
+          3870
+        ],
+        "t_left_eye": [
+          3870
+        ],
+        "T_world_left_eye": [
+          3870,
+          4,
+          4
+        ],
+        "valid_left_eye": [
+          3870
+        ],
+        "t_right_eye": [
+          3870
+        ],
+        "T_world_right_eye": [
+          3870,
+          4,
+          4
+        ],
+        "valid_right_eye": [
+          3870
+        ]
+      },
+      "motions/smplx.npz": {
+        "t": [
+          15484
+        ],
+        "frame_index": [
+          15484
+        ],
+        "valid": [
+          15484
+        ],
+        "solved_span": [
+          2
+        ],
+        "gender": [],
+        "betas": [
+          16
+        ],
+        "global_orient": [
+          15484,
+          3
+        ],
+        "body_pose": [
+          15484,
+          21,
+          3
+        ],
+        "transl": [
+          15484,
+          3
+        ],
+        "pelvis": [
+          15484,
+          3
+        ],
+        "left_hand_pose": [
+          15484,
+          15,
+          3
+        ],
+        "right_hand_pose": [
+          15484,
+          15,
+          3
+        ],
+        "hands_observed": [],
+        "T_world_wrist": [
+          15484,
+          2,
+          4,
+          4
+        ],
+        "wrist_names": [
+          2
+        ],
+        "marker_names": [
+          53
+        ],
+        "marker_offsets": [
+          53,
+          3
+        ],
+        "marker_joint": [
+          53
+        ],
+        "marker_rmse_mm": [
+          53
+        ],
+        "frame_rmse_mm": [
+          15484
+        ],
+        "global_orient_nokov": [
+          15484,
+          3
+        ],
+        "transl_nokov": [
+          15484,
+          3
+        ],
+        "surface_vertex": [
+          53
+        ],
+        "surface_rmse_mm": [
+          53
+        ]
+      }
+    },
+    "json_parses": [
+      "meta",
+      "annotations",
+      "calibration"
+    ],
+    "calibration_matches_session_device": true,
+    "mocap_extrinsic_yaml_utf8": true
+  }
+}
