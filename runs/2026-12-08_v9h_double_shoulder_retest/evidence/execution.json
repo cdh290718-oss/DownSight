@@ -1,0 +1,43 @@
+{
+  "execution_base_commit": "f7a51ede24105127060ef9b68866bca4507eb8b0",
+  "execution_tree_dirty": true,
+  "driver_sha256": "31c517111ddf9eb7b99777158729044cb7e914791a4a776b2dbf55ea84da4973",
+  "command": "<BODY_PYTHON> -Bu runs/2026-12-08_v9h_double_shoulder_retest/retest.py outputs/v9h_double_shoulder_retest_20261208/results.json",
+  "environment": {
+    "PYTHONPATH": "<WORKSPACE>",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "CUDA_VISIBLE_DEVICES": "",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMBA_NUM_THREADS": "1",
+    "TMPDIR": "<WORKSPACE>/outputs/v9h_double_shoulder_retest_20261208/tmp",
+    "NUMBA_CACHE_DIR": "<WORKSPACE>/outputs/v9h_double_shoulder_retest_20261208/cache",
+    "XDG_CACHE_HOME": "<WORKSPACE>/outputs/v9h_double_shoulder_retest_20261208/cache",
+    "MPLCONFIGDIR": "<WORKSPACE>/outputs/v9h_double_shoulder_retest_20261208/cache"
+  },
+  "exit_status": 0,
+  "console_excerpt": [
+    "<BODY_ENV>/lib/python3.8/site-packages/mmcv/__init__.py:20: UserWarning: On January 1, 2023, MMCV will release v2.0.0, in which it will remove components related to the training process and add a data transformation module. In addition, it will rename the package names mmcv to mmcv-lite and mmcv-full to mmcv. See https://github.com/open-mmlab/mmcv/blob/master/docs/en/compatibility.md for more details.",
+    "WARNING: You are using a SMPL model, with only 10 shape coefficients.",
+    "<WORKSPACE>/runs/2026-12-01_video004_shoulder_hinge/geometry_terms.py:158: UserWarning: scatter_reduce() is in beta and the API may change at any time. (Triggered internally at  <PYTORCH_BUILD>/pytorch_1659484810403/work/aten/src/ATen/native/TensorAdvancedIndexing.cpp:1550.)",
+    "baseline finished {\"joint_wall_s\": 543.9686598479748, \"joint_process_cpu_s\": 825.643982044, \"pairs\": 5761, \"status\": \"repaired\"}",
+    "trial finished {\"joint_wall_s\": 770.6015711762011, \"joint_process_cpu_s\": 755.493003914, \"pairs\": 5761, \"status\": \"repaired\"}"
+  ],
+  "resource_sha256": {
+    "backend_config_runtime": "fe612f56c16788d38156e55c326ddd2505a4cc6d5b4912d797302c2633fcf710",
+    "backend_config_selected": "90e1da854ca3f8869181206bd585ac0a2682bd38ee368bcda9c22129858a40ad",
+    "backend_human_models": "a82f92f9980b7e58c05e176aedd0dfed812f0a463a7dbf627b722dce1169b145",
+    "smplx_neutral_npz": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992"
+  },
+  "backend_git_checkout": false,
+  "manifest_check": {
+    "command": "bash runss/2026-12-03_golden_d_v10h/run.sh check",
+    "exit_status": 0,
+    "stdout": [
+      "v9h verified 42 parent and extension file pins",
+      "golden-d-2d-v10h verified 11 release file pins"
+    ]
+  },
+  "driver_syntax_check": "pass"
+}

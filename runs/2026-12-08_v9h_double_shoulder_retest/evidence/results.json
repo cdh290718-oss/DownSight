@@ -1,0 +1,305 @@
+{
+  "sample": "val142",
+  "threads": 2,
+  "cuda_visible_devices": "",
+  "inputs": {
+    "body_archive_sha256": "86624525cd83a4b982bd4c77a4617835cbcc4aed4c6d56fb9c339c03ae5ddf0c",
+    "prepared_sha256": "14bc65112c2f89c1e61edf708b4031c32d87720daa3da483155937fd147f99de",
+    "protocol_sha256": "f46b11a53ab0320bf67c6b4232083bffd73a3142cb5abd9ca51fab833056f4a8",
+    "camera_sha256": [
+      "4513f42faff6367ae63070b5f4c445419effb3f68abb99da3a9796d2ceff5132",
+      "7b0024ca4e4a03b85fe063164efa8442e51325b1080543711528a7f0c5e56821"
+    ],
+    "wilor_archive_sha256": {
+      "left": "4cfa734fb3eccfb2a7c59252f03b11b99f90f27e0578ba6621ea4037af499f66",
+      "right": "3ec621701404c4fe64fd7b8e5eb036ea1fc61c99f694501bb8fc60e47c26715f"
+    },
+    "incoming_pose_sha256": "8e832335812959b39c547728278625c2790f3c0f50d52dd8f3d2e81d3b0cc3ee",
+    "forearm_sha256": "2cbc1286022a7f7e9bcf4850819728afd6961dbe1bcef559ee81a6c79d9e8461",
+    "truth_sha256": "861389b980bdb57bff866aef8143de23d555bfb62dd237fd3800f02b678c7bf4"
+  },
+  "archive": {
+    "baseline": {
+      "joint_seconds": 552.3554693348706,
+      "pairs": 5761,
+      "witnessed_rejections": null,
+      "status": "repaired",
+      "pose_sha256": "540ff01334a7b4803db31201ea22661179bafe4ea3f0cb606d816e98636a05ff",
+      "pa_mm": 36.235163420373404,
+      "nonpa_mm": 87.01307528251319
+    },
+    "trial": {
+      "joint_seconds": 745.7616089768708,
+      "pairs": 5761,
+      "witnessed_rejections": 968,
+      "status": "repaired",
+      "pose_sha256": "540ff01334a7b4803db31201ea22661179bafe4ea3f0cb606d816e98636a05ff",
+      "pa_mm": 36.235163420373404,
+      "nonpa_mm": 87.01307528251319
+    }
+  },
+  "runs": {
+    "baseline": {
+      "selector_sha256": "bb5f8343091f6be7de549d26af69071baf9b5eba2a8c7b707a13eb8958561cea",
+      "candidate_counts": {
+        "left": 235,
+        "right": 131
+      },
+      "candidate_grid_deg": {
+        "left": 10,
+        "right": 10
+      },
+      "setup_wall_s": 22.896413154900074,
+      "joint_wall_s": 543.9686598479748,
+      "joint_process_cpu_s": 825.643982044,
+      "pairs": 5761,
+      "witnessed_rejections": null,
+      "status": "repaired",
+      "pose_sha256": "540ff01334a7b4803db31201ea22661179bafe4ea3f0cb606d816e98636a05ff",
+      "winning_axial_deg": [
+        [
+          10,
+          60,
+          30
+        ],
+        [
+          -10,
+          -80,
+          -100
+        ]
+      ],
+      "winning_mesh_counts": {
+        "total": 808,
+        "hand_internal": 231,
+        "hand_external": 0
+      },
+      "joint_errors_mm": [
+        38.838476058479294,
+        50.361601358001344,
+        26.34691002462431,
+        38.46974142364868,
+        57.73741882889273,
+        44.0882042686821,
+        122.40956431106257,
+        177.50051746733516,
+        157.23145306542025,
+        98.73456769436504,
+        86.05483529770338,
+        146.38361359194334
+      ],
+      "joint_pa_mm": [
+        7.61915235781421,
+        43.27022649162194,
+        26.744609058397206,
+        13.056066373584382,
+        22.998740607287957,
+        12.289892313788089,
+        47.24177126446839,
+        71.24615043804349,
+        32.71866318701586,
+        45.04562615143567,
+        26.20247881037673,
+        86.38858399064695
+      ],
+      "nonpa_mm": 87.01307528251319,
+      "pa_mm": 36.235163420373404,
+      "progress": [
+        {
+          "completed": 0,
+          "wall_s": 0.0006624385714530945,
+          "process_cpu_s": 0.001660449000006281
+        },
+        {
+          "completed": 511,
+          "wall_s": 49.82879734784365,
+          "process_cpu_s": 75.40538818599998
+        },
+        {
+          "completed": 1023,
+          "wall_s": 98.50755967572331,
+          "process_cpu_s": 149.549632175
+        },
+        {
+          "completed": 1535,
+          "wall_s": 146.47966343909502,
+          "process_cpu_s": 222.753245472
+        },
+        {
+          "completed": 2047,
+          "wall_s": 194.83302422985435,
+          "process_cpu_s": 296.658213973
+        },
+        {
+          "completed": 2559,
+          "wall_s": 243.0169758424163,
+          "process_cpu_s": 369.028776596
+        },
+        {
+          "completed": 3071,
+          "wall_s": 291.40725281462073,
+          "process_cpu_s": 442.262842396
+        },
+        {
+          "completed": 3583,
+          "wall_s": 340.07056288421154,
+          "process_cpu_s": 516.384692981
+        },
+        {
+          "completed": 4095,
+          "wall_s": 389.2041153907776,
+          "process_cpu_s": 590.898349504
+        },
+        {
+          "completed": 4607,
+          "wall_s": 437.38843413069844,
+          "process_cpu_s": 663.762098477
+        },
+        {
+          "completed": 5119,
+          "wall_s": 485.2760739326477,
+          "process_cpu_s": 736.529013826
+        },
+        {
+          "completed": 5631,
+          "wall_s": 532.0990350618958,
+          "process_cpu_s": 807.620091132
+        }
+      ]
+    },
+    "trial": {
+      "selector_sha256": "61f6cc861ab22111227d5a0a593ee406efb8ce792e6ddc6590450442b2cf62cd",
+      "candidate_counts": {
+        "left": 235,
+        "right": 131
+      },
+      "candidate_grid_deg": {
+        "left": 10,
+        "right": 10
+      },
+      "setup_wall_s": 0.12977350875735283,
+      "joint_wall_s": 770.6015711762011,
+      "joint_process_cpu_s": 755.493003914,
+      "pairs": 5761,
+      "witnessed_rejections": 968,
+      "status": "repaired",
+      "pose_sha256": "540ff01334a7b4803db31201ea22661179bafe4ea3f0cb606d816e98636a05ff",
+      "winning_axial_deg": [
+        [
+          10,
+          60,
+          30
+        ],
+        [
+          -10,
+          -80,
+          -100
+        ]
+      ],
+      "winning_mesh_counts": {
+        "total": 808,
+        "hand_internal": 231,
+        "hand_external": 0
+      },
+      "joint_errors_mm": [
+        38.838476058479294,
+        50.361601358001344,
+        26.34691002462431,
+        38.46974142364868,
+        57.73741882889273,
+        44.0882042686821,
+        122.40956431106257,
+        177.50051746733516,
+        157.23145306542025,
+        98.73456769436504,
+        86.05483529770338,
+        146.38361359194334
+      ],
+      "joint_pa_mm": [
+        7.61915235781421,
+        43.27022649162194,
+        26.744609058397206,
+        13.056066373584382,
+        22.998740607287957,
+        12.289892313788089,
+        47.24177126446839,
+        71.24615043804349,
+        32.71866318701586,
+        45.04562615143567,
+        26.20247881037673,
+        86.38858399064695
+      ],
+      "nonpa_mm": 87.01307528251319,
+      "pa_mm": 36.235163420373404,
+      "progress": [
+        {
+          "completed": 0,
+          "wall_s": 0.0005646087229251862,
+          "process_cpu_s": 0.0005618520000325589
+        },
+        {
+          "completed": 511,
+          "wall_s": 41.10602894052863,
+          "process_cpu_s": 63.08075571400002
+        },
+        {
+          "completed": 1023,
+          "wall_s": 82.02184871211648,
+          "process_cpu_s": 126.26046892500005
+        },
+        {
+          "completed": 1535,
+          "wall_s": 123.1624986641109,
+          "process_cpu_s": 189.9476448470001
+        },
+        {
+          "completed": 2047,
+          "wall_s": 164.85454700887203,
+          "process_cpu_s": 254.31879426000012
+        },
+        {
+          "completed": 2559,
+          "wall_s": 208.67797807976604,
+          "process_cpu_s": 321.0785615840001
+        },
+        {
+          "completed": 3071,
+          "wall_s": 250.71841417253017,
+          "process_cpu_s": 385.3544616600001
+        },
+        {
+          "completed": 3583,
+          "wall_s": 293.6858380585909,
+          "process_cpu_s": 451.2608468940001
+        },
+        {
+          "completed": 4095,
+          "wall_s": 335.8662807755172,
+          "process_cpu_s": 515.763511926
+        },
+        {
+          "completed": 4607,
+          "wall_s": 437.1164925545454,
+          "process_cpu_s": 586.362442749
+        },
+        {
+          "completed": 5119,
+          "wall_s": 587.8233498260379,
+          "process_cpu_s": 662.9616720539999
+        },
+        {
+          "completed": 5631,
+          "wall_s": 737.9123454801738,
+          "process_cpu_s": 738.9353159000001
+        }
+      ]
+    }
+  },
+  "trial_delta_s": {
+    "joint_wall_s": 226.63291132822633,
+    "joint_process_cpu_s": -70.15097813
+  },
+  "trial_delta_percent": {
+    "joint_wall_s": 41.66286186258679,
+    "joint_process_cpu_s": -8.496516616802705
+  }
+}
