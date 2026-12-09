@@ -1,0 +1,178 @@
+{
+  "frame": 216,
+  "clip_s": 2.233355999999958,
+  "reference_index": 869,
+  "changed_joints": {
+    "spine1": 3,
+    "spine2": 6,
+    "spine3": 9
+  },
+  "betas": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "view": {
+    "scale_px_per_m": 225.0,
+    "basis": [
+      [
+        0.21871875897944415,
+        0.0,
+        0.9757879403182291
+      ],
+      [
+        0.9757879403182291,
+        0.0,
+        -0.21871875897944415
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "origin_in_view_m": [
+      0.5193230287381944,
+      -0.12256771326065063,
+      -0.07973298859702657
+    ]
+  },
+  "input_sha256": {
+    "sapiens2_archive": "42a4d6a73f4c1cf83bcbb657a1cb91d3106708a214ae06e15b46734cd5d6f0ac",
+    "official_2d_archive": "4b868c76b0d312d3535494c3e3cc86cf5c9ba8e0627a40276f0d5d102ee20810",
+    "official_motion": "ceb93565eebec96fe39f00d83a7206e21848ec8a58c2d4d48e5b73d75b5b6607",
+    "official_camera_poses": "ff9e538f5e4c2bdee5325f7f9d55285526e644b15ed5014262e691d40c75cc61",
+    "display_receipt": "68b29fa5a4fc5ea2bf538b7fc86f54380c38eb60e2d355e17b3b0bdb915e5515"
+  },
+  "variants": {
+    "sapiens2_v10h": {
+      "original_pose_sha256": "7f4e6773952e4bc74467006e81e8ffb01ee5afdc55dd7e1fc1451e9767ac2a5d",
+      "spine_swap_pose_sha256": "7a3530fb6ba1f9e5052cf75c8a00c14d53d60c8497c2ce2d21c4acefc9badb95",
+      "changed_body_pose_rows": [
+        2,
+        5,
+        8
+      ],
+      "max_pelvis_and_leg_joint_shift_mm": 0.0,
+      "shoulder_center_shift_mm": [
+        128.4835166233207,
+        152.90316202075755
+      ],
+      "wrist_center_shift_mm": [
+        451.3613173389529,
+        269.5131617792062
+      ],
+      "spine_local_rotation_difference_deg": [
+        31.746206751182616,
+        70.00592878178409,
+        99.0630601608318
+      ],
+      "before": {
+        "segment_local_front_p95_mm": {
+          "chest": 110.84831786088371,
+          "abdomen": 142.3680875851434
+        },
+        "fixed_view_front_from_pelvis_p95_mm": {
+          "chest": 212.19765773465545,
+          "abdomen": 120.82118668696839
+        },
+        "spine1_to_neck_axis_deg": 11.563257171953458,
+        "neck_to_head_axis_deg": -8.986642523531412
+      },
+      "after": {
+        "segment_local_front_p95_mm": {
+          "chest": 118.44419498184219,
+          "abdomen": 155.0501824765975
+        },
+        "fixed_view_front_from_pelvis_p95_mm": {
+          "chest": 129.00546090775305,
+          "abdomen": 128.21647836943652
+        },
+        "spine1_to_neck_axis_deg": 17.08766110934627,
+        "neck_to_head_axis_deg": 35.0958876946217
+      },
+      "delta_mm": {
+        "segment_local_front_p95_mm": {
+          "chest": 7.595877120958477,
+          "abdomen": 12.682094891454113
+        },
+        "fixed_view_front_from_pelvis_p95_mm": {
+          "chest": -83.1921968269024,
+          "abdomen": 7.395291682468127
+        }
+      }
+    },
+    "official_2d_v10h": {
+      "original_pose_sha256": "30c567f142e61852158cb77397324c12dde9a75a00003e822fcb31738f939cd2",
+      "spine_swap_pose_sha256": "f117349953caf50a37750aa144e128bf078cf5df63340ebb517c3702a3f3e758",
+      "changed_body_pose_rows": [
+        2,
+        5,
+        8
+      ],
+      "max_pelvis_and_leg_joint_shift_mm": 0.0,
+      "shoulder_center_shift_mm": [
+        133.20481299020474,
+        158.36063900358343
+      ],
+      "wrist_center_shift_mm": [
+        346.2515302401439,
+        372.9508249994568
+      ],
+      "spine_local_rotation_difference_deg": [
+        13.228612048914572,
+        44.369918097299745,
+        97.94539262986024
+      ],
+      "before": {
+        "segment_local_front_p95_mm": {
+          "chest": 107.7723664030398,
+          "abdomen": 156.09935437847724
+        },
+        "fixed_view_front_from_pelvis_p95_mm": {
+          "chest": 174.37019514268945,
+          "abdomen": 116.87988476440663
+        },
+        "spine1_to_neck_axis_deg": 1.2751243906313823,
+        "neck_to_head_axis_deg": -17.237206273457087
+      },
+      "after": {
+        "segment_local_front_p95_mm": {
+          "chest": 117.01352772287822,
+          "abdomen": 159.1197514603973
+        },
+        "fixed_view_front_from_pelvis_p95_mm": {
+          "chest": 121.52691282332322,
+          "abdomen": 124.87228545756568
+        },
+        "spine1_to_neck_axis_deg": 14.634913919561543,
+        "neck_to_head_axis_deg": 34.17938323989244
+      },
+      "delta_mm": {
+        "segment_local_front_p95_mm": {
+          "chest": 9.241161319838426,
+          "abdomen": 3.0203970819200663
+        },
+        "fixed_view_front_from_pelvis_p95_mm": {
+          "chest": -52.84328231936624,
+          "abdomen": 7.992400693159055
+        }
+      }
+    }
+  },
+  "picture": {
+    "path": "outputs/robomocap_spine_swap_20261209/robo0216_spine_swap.jpg",
+    "sha256": "5fd7238ed03c449dbe7276b8a900ea29660b6299f02c96a7ddb9a46a4fea317f",
+    "size": [
+      860,
+      1164
+    ]
+  }
+}
