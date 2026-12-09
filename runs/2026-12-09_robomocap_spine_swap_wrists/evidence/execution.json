@@ -1,0 +1,22 @@
+{
+  "checkout_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "archive_reference_commit": "9172c7bf7a1c59736c3f529720c88c5a3954b824",
+  "worktree_dirty": true,
+  "source_sha256": "9d2602291a633fd3ad252cf043bd5681d898ffcfe6d4822fcbca67af7c339b05",
+  "command": "<BODY_PYTHON> -Bu runs/2026-12-09_robomocap_spine_swap_wrists/measure.py <OUTPUT>",
+  "exit_status": {
+    "measure": 1,
+    "retry": 1,
+    "verified": 0
+  },
+  "syntax_check": "pass",
+  "errors": {
+    "measure": "ImportError: cannot import name 'GridEye' from partially initialized module 'compare'",
+    "retry": "ValueError: operands could not be broadcast together with shapes (144,3) (127,3) "
+  },
+  "success_excerpt": [
+    "Official reference wrist forward positions [-52.29561399248626, -20.023070118406537]",
+    "sapiens2_v10h {'original': {'mpjpe_12_mm': 104.2687242226793, 'wrist_error_3d_mm': [89.51749498963946, 100.56501990802926], 'wrist_forward_from_pelvis_mm': [-89.2969928666017, 8.922481701968035], 'wrist_forward_error_after_pelvis_translation_mm': [-37.00137887411544, 28.945551820374575]}, 'spine_swap': {'mpjpe_12_mm': 188.70138998774874, 'wrist_error_3d_mm': [471.24514857641043, 222.7210886731529], 'wrist_forward_from_pelvis_mm': [-413.97791014895586, -122.8795889602056], 'wrist_forward_error_after_pelvis_translation_mm': [-361.68229615646965, -102.85651884179906]}, 'wrist_forward_shift_after_swap_mm': [-324.68091728235413, -131.80207066217363]}",
+    "official_2d_v10h {'original': {'mpjpe_12_mm': 39.01229466017434, 'wrist_error_3d_mm': [58.33653306770434, 63.95341127174131], 'wrist_forward_from_pelvis_mm': [-116.54810493515475, -64.68002946836737], 'wrist_forward_error_after_pelvis_translation_mm': [-64.25249094266849, -44.65695934996084]}, 'spine_swap': {'mpjpe_12_mm': 128.3945365288699, 'wrist_error_3d_mm': [351.71775646362966, 361.1739962169981], 'wrist_forward_from_pelvis_mm': [-352.2923968676874, -294.83836234696184], 'wrist_forward_error_after_pelvis_translation_mm': [-299.9967828752012, -274.8152922285554]}, 'wrist_forward_shift_after_swap_mm': [-235.74429193253263, -230.1583328785945]}"
+  ]
+}

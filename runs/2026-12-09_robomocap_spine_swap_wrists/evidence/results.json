@@ -1,0 +1,109 @@
+{
+  "frame": 216,
+  "side_order": [
+    "left",
+    "right"
+  ],
+  "clip_s": 2.233355999999958,
+  "reference_index": 869,
+  "reference": {
+    "mpjpe_12_mm": 0.0,
+    "wrist_error_3d_mm": [
+      0.0,
+      0.0
+    ],
+    "wrist_forward_from_pelvis_mm": [
+      -52.29561399248626,
+      -20.023070118406537
+    ],
+    "wrist_forward_error_after_pelvis_translation_mm": [
+      0.0,
+      0.0
+    ]
+  },
+  "variants": {
+    "sapiens2_v10h": {
+      "original": {
+        "mpjpe_12_mm": 104.2687242226793,
+        "wrist_error_3d_mm": [
+          89.51749498963946,
+          100.56501990802926
+        ],
+        "wrist_forward_from_pelvis_mm": [
+          -89.2969928666017,
+          8.922481701968035
+        ],
+        "wrist_forward_error_after_pelvis_translation_mm": [
+          -37.00137887411544,
+          28.945551820374575
+        ]
+      },
+      "spine_swap": {
+        "mpjpe_12_mm": 188.70138998774874,
+        "wrist_error_3d_mm": [
+          471.24514857641043,
+          222.7210886731529
+        ],
+        "wrist_forward_from_pelvis_mm": [
+          -413.97791014895586,
+          -122.8795889602056
+        ],
+        "wrist_forward_error_after_pelvis_translation_mm": [
+          -361.68229615646965,
+          -102.85651884179906
+        ]
+      },
+      "wrist_forward_shift_after_swap_mm": [
+        -324.68091728235413,
+        -131.80207066217363
+      ]
+    },
+    "official_2d_v10h": {
+      "original": {
+        "mpjpe_12_mm": 39.01229466017434,
+        "wrist_error_3d_mm": [
+          58.33653306770434,
+          63.95341127174131
+        ],
+        "wrist_forward_from_pelvis_mm": [
+          -116.54810493515475,
+          -64.68002946836737
+        ],
+        "wrist_forward_error_after_pelvis_translation_mm": [
+          -64.25249094266849,
+          -44.65695934996084
+        ]
+      },
+      "spine_swap": {
+        "mpjpe_12_mm": 128.3945365288699,
+        "wrist_error_3d_mm": [
+          351.71775646362966,
+          361.1739962169981
+        ],
+        "wrist_forward_from_pelvis_mm": [
+          -352.2923968676874,
+          -294.83836234696184
+        ],
+        "wrist_forward_error_after_pelvis_translation_mm": [
+          -299.9967828752012,
+          -274.8152922285554
+        ]
+      },
+      "wrist_forward_shift_after_swap_mm": [
+        -235.74429193253263,
+        -230.1583328785945
+      ]
+    }
+  },
+  "archive_sha256": {
+    "spine_swap": "f1c926e2142d13200a76f34f0e4a6ac329b83c36324eeb26d8fad25ab62c06ed",
+    "official_motion": "ceb93565eebec96fe39f00d83a7206e21848ec8a58c2d4d48e5b73d75b5b6607",
+    "official_camera_poses": "ff9e538f5e4c2bdee5325f7f9d55285526e644b15ed5014262e691d40c75cc61",
+    "neutral_model": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+    "official_render_source": "e496bda777398b62593aa32b05cb3e1029d094543b1a46746148b4eb5f6657f0"
+  },
+  "picture": {
+    "path": "outputs/robomocap_spine_swap_wrists_20261209/robo0216_wrist_reference.jpg",
+    "sha256": "916b33bab1253e870f1152d3ab38733364fd6ea01d4ead139b5c1dd3aa092658"
+  }
+}
