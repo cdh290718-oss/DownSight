@@ -1,0 +1,28 @@
+{
+  "command": "bash runs/2026-12-09_robomocap_silhouette_diagnosis/run.sh",
+  "published_standing_commit": "fae32eaba64564f4483893ba4fe6c34ca2de8bf4",
+  "publication_base": "76ad96f63a93cf0c15c6d24e8d97c3463a0f6007",
+  "worktree_contains_unrelated_local_changes": true,
+  "diagnostic_reference_scripts": {
+    "runs/2026-12-03_video003_v9h_standing_rerender/rerender.py": "0daf4eed1721eced89045bf9a9a9c1723a8d50512bda743178cedabf2876fb8e",
+    "runs/2026-12-09_video004_silhouette_diagnosis/audit.py": "e3d6f6b01a47d5863bdd9fa8102e35c27e26bedf8b17a6f22a0ab7ee245ae186",
+    "runs/2026-12-09_video004_silhouette_diagnosis/detail.py": "e569356b8e8f8cafa529df19d59eeab91ecacfa54c351753b54d62a2012cdedf"
+  },
+  "first_exit_status": 1,
+  "first_failure": "Default single-sample facial pose tensors did not match the 90-frame batch.",
+  "final_exit_status": 0,
+  "local_figures": [
+    {
+      "path": "outputs/robomocap_silhouette_diagnosis_20261209/robo0177_side.jpg",
+      "sha256": "a465c6af901dc1efea89dc2db2b5f5128e9130a2c3388382796c8d6603097d18"
+    },
+    {
+      "path": "outputs/robomocap_silhouette_diagnosis_20261209/robo0216_side.jpg",
+      "sha256": "660a3b148e5f492b2140df86ed52d8f2d3efc20b8b41465ca75216173caa18a9"
+    },
+    {
+      "path": "outputs/robomocap_silhouette_diagnosis_20261209/wrist_detail.jpg",
+      "sha256": "51841d91ebaffc03cf1ffc5789e4ffac102597cc83436d3128016d1c7d09af35"
+    }
+  ]
+}
