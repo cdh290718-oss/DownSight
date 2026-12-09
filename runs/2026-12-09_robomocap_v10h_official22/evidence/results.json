@@ -1,0 +1,224 @@
+{
+  "input": {
+    "pair": "robo0216",
+    "session": "actions/dynamic_recovery/DR03/session_007",
+    "dataset_time_s": 7.23883584834608,
+    "clip_time_s": 2.233355999999958,
+    "frames": [
+      216,
+      216
+    ],
+    "stereo_delta_ms": 0.009005463425637572,
+    "reference_index": 869,
+    "reference_delta_ms": 2.8308183205858484,
+    "joint_names": [
+      "R_Shoulder",
+      "R_Elbow",
+      "R_Wrist",
+      "L_Shoulder",
+      "L_Elbow",
+      "L_Wrist",
+      "R_Hip",
+      "R_Knee",
+      "R_Ankle",
+      "L_Hip",
+      "L_Knee",
+      "L_Ankle"
+    ],
+    "views": {
+      "left": {
+        "image_sha256": "48fcf7acc1690b2bab39663eb065bac756d5e0217a9811c554438272298038a1",
+        "calibration_sha256": "44e5d30bd2ab3db9f92ab436f2611f546e651894998c8ac0f92a7fc656a3ba45",
+        "in_frame": 12
+      },
+      "right": {
+        "image_sha256": "17f5d7090b45a6621151197b6187e3e4f0b5b443511deb78abf83ac37be2cd9d",
+        "calibration_sha256": "1414bc30cb47a1f985a7a87928573b549ef3347621b36dc149d8616a94b7e7ba",
+        "in_frame": 12
+      }
+    },
+    "reference_motion_sha256": "ceb93565eebec96fe39f00d83a7206e21848ec8a58c2d4d48e5b73d75b5b6607",
+    "reference_camera_poses_sha256": "ff9e538f5e4c2bdee5325f7f9d55285526e644b15ed5014262e691d40c75cc61",
+    "projection_file_sha256": "13810612b8fa2f2dbbe7f2fe1147633ed1c93513596583f849ae2037221e19f2",
+    "reference_model_sha256": "b2a3686c9d6d218ff6822fba411c607a3c8125a70af340f384ce68bebecabe0e",
+    "max_pelvis_reconstruction_mm": 7.450580596923828e-06,
+    "official_joint_names": [
+      "pelvis",
+      "left_hip",
+      "right_hip",
+      "spine1",
+      "left_knee",
+      "right_knee",
+      "spine2",
+      "left_ankle",
+      "right_ankle",
+      "spine3",
+      "left_foot",
+      "right_foot",
+      "neck",
+      "left_collar",
+      "right_collar",
+      "head",
+      "left_shoulder",
+      "right_shoulder",
+      "left_elbow",
+      "right_elbow",
+      "left_wrist",
+      "right_wrist"
+    ],
+    "extra_joint_names": [
+      "pelvis",
+      "spine1",
+      "spine2",
+      "spine3",
+      "left_foot",
+      "right_foot",
+      "neck",
+      "left_collar",
+      "right_collar",
+      "head"
+    ],
+    "observations": {
+      "left": {
+        "observed_inside": 21,
+        "synthetic_head": true,
+        "head_z_mm": -2.5523372765940966,
+        "head_angle_from_optical_axis_deg": 90.83954405651242,
+        "original_camera_sha256": "44e5d30bd2ab3db9f92ab436f2611f546e651894998c8ac0f92a7fc656a3ba45"
+      },
+      "right": {
+        "observed_inside": 21,
+        "synthetic_head": true,
+        "head_z_mm": -3.7705499331393,
+        "head_angle_from_optical_axis_deg": 91.44774168647945,
+        "original_camera_sha256": "1414bc30cb47a1f985a7a87928573b549ef3347621b36dc149d8616a94b7e7ba"
+      }
+    },
+    "body_input_sha256": "aa2c8b38a71bb2ab4b4bf60c61dcb347e0d7dcfe1c4cb5bc2ca5b8641a85babe"
+  },
+  "metrics": {
+    "official_12_points": {
+      "mpjpe_12_mm": 42.522762393781655,
+      "pa_mpjpe_12_mm": 22.057151545419796,
+      "mpjpe_22_mm": 59.44075874575324,
+      "pa_mpjpe_22_mm": 40.22361982231061,
+      "added_10_mpjpe_mm": 79.74235436811912,
+      "joint_error_mm": {
+        "pelvis": 31.546149699992572,
+        "left_hip": 4.72369669931688,
+        "right_hip": 6.987606313785557,
+        "spine1": 59.07552729464359,
+        "left_knee": 55.57140862231324,
+        "right_knee": 30.323966575576563,
+        "spine2": 89.23304716319797,
+        "left_ankle": 117.07522689921669,
+        "right_ankle": 117.05641087529145,
+        "spine3": 116.49425453863905,
+        "left_foot": 135.22590601481772,
+        "right_foot": 136.5149317873166,
+        "neck": 27.470918909250408,
+        "left_collar": 60.80396334229225,
+        "right_collar": 58.79974261196823,
+        "head": 82.25910231907291,
+        "left_shoulder": 2.9308048156776607,
+        "right_shoulder": 5.411697499697656,
+        "left_elbow": 12.032577897036932,
+        "right_elbow": 29.557485966847192,
+        "left_wrist": 58.97566816027233,
+        "right_wrist": 69.6265984003478
+      },
+      "added_10_reprojection_rmse_px": 138.9093116745412,
+      "reprojection_22_rmse_px": 93.66818399171602,
+      "head_reprojection_px": [
+        375.76622564948553,
+        184.688740505502
+      ],
+      "head_axis_pitch_deg": -17.237206273457076,
+      "right_knee_deg": 118.80577081284548,
+      "local_neck_head_axis_angle_rad": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "pose_sha256": "30c567f142e61852158cb77397324c12dde9a75a00003e822fcb31738f939cd2",
+      "v10h_status": "refined",
+      "matched_hands": [
+        "left"
+      ],
+      "in_frame_21_reprojection_rmse_px": 70.83412468797617
+    },
+    "official_22_points": {
+      "mpjpe_12_mm": 100.92899799426469,
+      "pa_mpjpe_12_mm": 10.111023046075767,
+      "mpjpe_22_mm": 90.55136974151753,
+      "pa_mpjpe_22_mm": 18.05693490198482,
+      "added_10_mpjpe_mm": 78.09821583822092,
+      "joint_error_mm": {
+        "pelvis": 59.6593776159116,
+        "left_hip": 76.85339856011703,
+        "right_hip": 83.17858432638822,
+        "spine1": 39.30578091287207,
+        "left_knee": 117.1143132143487,
+        "right_knee": 114.10551817979726,
+        "spine2": 23.47517247199103,
+        "left_ankle": 176.72838426578213,
+        "right_ankle": 183.0494615571942,
+        "spine3": 12.831966169142095,
+        "left_foot": 207.7318277734813,
+        "right_foot": 215.34310927081358,
+        "neck": 65.59563623892356,
+        "left_collar": 34.86110641164088,
+        "right_collar": 43.43935595442985,
+        "head": 78.73882556300327,
+        "left_shoulder": 66.67455056466858,
+        "right_shoulder": 42.988608928381346,
+        "left_elbow": 68.79602054407671,
+        "right_elbow": 67.32021604829697,
+        "left_wrist": 109.02507688604558,
+        "right_wrist": 105.31384285607962
+      },
+      "added_10_reprojection_rmse_px": 88.1900591732708,
+      "reprojection_22_rmse_px": 60.06045677510206,
+      "head_reprojection_px": [
+        346.2238057965139,
+        154.49516757379598
+      ],
+      "head_axis_pitch_deg": 3.6656905305279546,
+      "right_knee_deg": 112.32307397206952,
+      "local_neck_head_axis_angle_rad": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "pose_sha256": "290f5711c67e7c892cf7d92d8319c94600539cd6e08485b913de4bf8d2c26b02",
+      "v10h_status": "v8h_selected",
+      "matched_hands": [
+        "left"
+      ],
+      "in_frame_21_reprojection_rmse_px": 18.885426536538876
+    }
+  },
+  "official_reference_head_axis_pitch_deg": 14.555315160124904,
+  "official_right_knee_deg": 109.9893711163403,
+  "official_neutral_model_sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+  "same_view_sha256": "68b29fa5a4fc5ea2bf538b7fc86f54380c38eb60e2d355e17b3b0bdb915e5515",
+  "selector_sha256": "bb5f8343091f6be7de549d26af69071baf9b5eba2a8c7b707a13eb8958561cea",
+  "image": {
+    "path": "outputs/robomocap_v10h_official22_20261209/robo0216_v10h_12_vs_22.jpg",
+    "sha256": "7c83d9a3be3dba8989f919469eb86b9883a0f72cfda86bd2133f94fcd1043a6e"
+  }
+}

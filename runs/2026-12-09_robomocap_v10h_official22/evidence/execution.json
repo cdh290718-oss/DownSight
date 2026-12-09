@@ -1,0 +1,64 @@
+{
+  "checkout_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "public_baseline": "ff22a2967bbf483bbda9a330e696de1264cb85dc",
+  "worktree_dirty": true,
+  "body_steps": 20000,
+  "exits": {
+    "release": 0,
+    "projection": 0,
+    "body": 0,
+    "seed": 0,
+    "early": 0,
+    "hands": 0,
+    "select": 0,
+    "evaluate": 1,
+    "evaluate_retry": 1,
+    "evaluate_verified": 0
+  },
+  "shell_syntax_check": "pass",
+  "reproduction_command": "bash runs/2026-12-09_robomocap_v10h_official22/run.sh <NEW_OUTPUT_DIR>",
+  "evaluation_errors": {
+    "evaluate": "KeyError: 'projection'",
+    "evaluate_retry": "KeyError: 'reference_delta_ms'"
+  },
+  "console_excerpt": {
+    "release": [
+      "v9h verified 42 parent and extension file pins",
+      "golden-d-2d-v10h verified 11 release file pins"
+    ],
+    "projection": [
+      "robo0216: 22 joints per eye, with one synthetic outside-frame head observation per view"
+    ],
+    "body": [
+      "step 20000 / 20000 feasible 1 / 1 mean loss 0.04802060127258301 elapsed_s 119.5",
+      "DONE 1 fits"
+    ],
+    "hands": [
+      "robo0216 {'left': ('right', 'left', True), 'right': 'D v3'}"
+    ],
+    "select": [
+      "Feasible 17 final 21",
+      "Forearm robo0216",
+      "robo0216 v8h_selected 0.648"
+    ],
+    "final_evaluation": [
+      "official_12_points {'mpjpe_12_mm': 42.522762393781655, 'mpjpe_22_mm': 59.44075874575324, 'head_axis_pitch_deg': -17.237206273457076, 'right_knee_deg': 118.80577081284548, 'v10h_status': 'refined'}",
+      "official_22_points {'mpjpe_12_mm': 100.92899799426469, 'mpjpe_22_mm': 90.55136974151753, 'head_axis_pitch_deg': 3.6656905305279546, 'right_knee_deg': 112.32307397206952, 'v10h_status': 'v8h_selected'}"
+    ]
+  },
+  "archive_sources_sha256": {
+    "run_v10h.py": "b03d23aac4f227144aa3642eec8bb76fb79027ef29d7113b313d7c8289deabc2",
+    "score_window.py": "cb73ed58c587c27e5929488ddc7450479435e3183ec83dc2613441af98a0e0f2",
+    "prepare_window.py": "31f3c85ebd518f04f546c8cb0180529dad66c712a32d4904583ff634102fc1c0"
+  },
+  "experiment_source_sha256": {
+    "prepare.py": "704200fcf9bea6e7fab2fc82200ee76179164a772fa944b99a5d4f1e02dab9d2",
+    "run.sh": "d5fec79694275cd910fd5ecb20e7a892dd97436d5c32aabf7bd04effd95fa04f",
+    "fit22.py": "520b55563323400a5b28ed731b4258dcf10f45c787673acb309000989477c923",
+    "evaluate.py": "0d3f0e4fe902994482b3ec8d28f5948cd5aa823c771479f7c2bdb3da290f94a3"
+  },
+  "hand_model_weights_sha256": {
+    "wilor": "22fb2660f6ac3f611919c9abd5c412372a212309d04fcf3697b291da25a29456",
+    "detector": "5ef3df44e42d2db52d4ffe91f83a22ce9925e2acc9abebf453f2c5d22e380033"
+  }
+}
