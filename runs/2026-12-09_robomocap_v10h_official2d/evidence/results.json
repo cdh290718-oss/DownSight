@@ -1,0 +1,164 @@
+{
+  "projection": {
+    "pair": "robo0216",
+    "session": "actions/dynamic_recovery/DR03/session_007",
+    "dataset_time_s": 7.23883584834608,
+    "clip_time_s": 2.233355999999958,
+    "frames": [
+      216,
+      216
+    ],
+    "stereo_delta_ms": 0.009005463425637572,
+    "reference_index": 869,
+    "reference_delta_ms": 2.8308183205858484,
+    "joint_names": [
+      "R_Shoulder",
+      "R_Elbow",
+      "R_Wrist",
+      "L_Shoulder",
+      "L_Elbow",
+      "L_Wrist",
+      "R_Hip",
+      "R_Knee",
+      "R_Ankle",
+      "L_Hip",
+      "L_Knee",
+      "L_Ankle"
+    ],
+    "views": {
+      "left": {
+        "image_sha256": "48fcf7acc1690b2bab39663eb065bac756d5e0217a9811c554438272298038a1",
+        "calibration_sha256": "44e5d30bd2ab3db9f92ab436f2611f546e651894998c8ac0f92a7fc656a3ba45",
+        "in_frame": 12
+      },
+      "right": {
+        "image_sha256": "17f5d7090b45a6621151197b6187e3e4f0b5b443511deb78abf83ac37be2cd9d",
+        "calibration_sha256": "1414bc30cb47a1f985a7a87928573b549ef3347621b36dc149d8616a94b7e7ba",
+        "in_frame": 12
+      }
+    },
+    "reference_motion_sha256": "ceb93565eebec96fe39f00d83a7206e21848ec8a58c2d4d48e5b73d75b5b6607",
+    "reference_camera_poses_sha256": "ff9e538f5e4c2bdee5325f7f9d55285526e644b15ed5014262e691d40c75cc61",
+    "projection_file_sha256": "13810612b8fa2f2dbbe7f2fe1147633ed1c93513596583f849ae2037221e19f2",
+    "reference_model_sha256": "b2a3686c9d6d218ff6822fba411c607a3c8125a70af340f384ce68bebecabe0e",
+    "max_pelvis_reconstruction_mm": 7.450580596923828e-06
+  },
+  "method": "golden-d-2d-v10h",
+  "selector_sha256": "bb5f8343091f6be7de549d26af69071baf9b5eba2a8c7b707a13eb8958561cea",
+  "protocol_sha256": "f46b11a53ab0320bf67c6b4232083bffd73a3142cb5abd9ca51fab833056f4a8",
+  "adapter_sha256": "b03d23aac4f227144aa3642eec8bb76fb79027ef29d7113b313d7c8289deabc2",
+  "window_scorer_sha256": "cb73ed58c587c27e5929488ddc7450479435e3183ec83dc2613441af98a0e0f2",
+  "pose_archive_sha256": "42a4d6a73f4c1cf83bcbb657a1cb91d3106708a214ae06e15b46734cd5d6f0ac",
+  "fit_beta": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "wilor_weights_sha256": {
+    "wilor": "22fb2660f6ac3f611919c9abd5c412372a212309d04fcf3697b291da25a29456",
+    "detector": "5ef3df44e42d2db52d4ffe91f83a22ce9925e2acc9abebf453f2c5d22e380033"
+  },
+  "v10h_sapiens2": {
+    "pose_sha256": "7f4e6773952e4bc74467006e81e8ffb01ee5afdc55dd7e1fc1451e9767ac2a5d",
+    "mpjpe_mm": 89.73157853411249,
+    "pa_mpjpe_mm": 82.63180973900612,
+    "joints_mm": [
+      25.562769321976006,
+      26.954448860453635,
+      60.450015463494644,
+      19.21509964935037,
+      31.077117651739854,
+      76.1174246964829,
+      47.26964625054581,
+      51.03148892102635,
+      311.6016953731552,
+      60.33137122503637,
+      111.72810151314236,
+      255.43976348294623
+    ],
+    "joints_pa_mm": [
+      40.86431138352979,
+      31.609255346403888,
+      39.716818439572684,
+      45.23929027274889,
+      37.69792240166996,
+      71.18218116906814,
+      62.98844723236088,
+      90.29016375702295,
+      247.60052609781852,
+      62.170426276445596,
+      79.5639284652333,
+      182.65844602619885
+    ],
+    "knee_pred_deg": {
+      "L": 148.43983458781133,
+      "R": 163.8640972156072
+    },
+    "status": "unresolved",
+    "matched_hands": [
+      "left"
+    ],
+    "knee_ref_deg": {
+      "L": 145.98825833912508,
+      "R": 109.98937733428868
+    }
+  },
+  "v10h_official_2d": {
+    "pose_sha256": "30c567f142e61852158cb77397324c12dde9a75a00003e822fcb31738f939cd2",
+    "mpjpe_mm": 42.522762393781655,
+    "pa_mpjpe_mm": 22.057151545419796,
+    "joints_mm": [
+      5.411697499697656,
+      29.557485966847192,
+      69.6265984003478,
+      2.9308048156776607,
+      12.032577897036932,
+      58.97566816027233,
+      6.987606313785557,
+      30.323966575576563,
+      117.05641087529145,
+      4.72369669931688,
+      55.57140862231324,
+      117.07522689921669
+    ],
+    "joints_pa_mm": [
+      19.480364347000222,
+      12.980795887073716,
+      22.771388471684823,
+      13.815887226051982,
+      16.175034205695255,
+      20.934063886159812,
+      39.01688804850962,
+      32.82915644136797,
+      29.496837915688257,
+      27.619997570097354,
+      9.605077021572864,
+      19.96032752413568
+    ],
+    "knee_pred_deg": {
+      "L": 149.31027575184993,
+      "R": 118.80577081284548
+    },
+    "status": "refined",
+    "matched_hands": [
+      "left"
+    ],
+    "knee_ref_deg": {
+      "L": 145.98826079101406,
+      "R": 109.9893711163403
+    }
+  },
+  "render": {
+    "path": "outputs/robomocap_v10h_official2d_20261209/robo0216_v10h_compare.jpg",
+    "sha256": "46e62c51fbe8f4e0fa63a9c702ee356287b7ae514032a1e430a385eb1404d435",
+    "width": 860,
+    "height": 1164
+  }
+}

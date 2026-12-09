@@ -1,0 +1,64 @@
+{
+  "repository_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "archive_source_commit": "aed3225dde787d37b16ae7de7012914c9b5a047d",
+  "worktree_dirty": true,
+  "shell_syntax": "pass",
+  "steps": 20000,
+  "exit_codes": {
+    "release": 0,
+    "projection": 0,
+    "prepare": 0,
+    "body": 0,
+    "seed": 0,
+    "early": 0,
+    "hands": 0,
+    "select": 0,
+    "compare": 0,
+    "render": 0,
+    "render_label": 0
+  },
+  "published_commands": {
+    "release": "bash runss/2026-12-03_golden_d_v10h/run.sh check",
+    "workflow": "bash runs/2026-12-09_robomocap_v10h_official2d/run.sh <NEW_OUTPUT>",
+    "render_label": "<BODY_PYTHON> -Bu runs/2026-12-09_robomocap_v10h_official2d/finish.py <WORKSPACE> <ARCHIVE> <OUTPUT> render"
+  },
+  "stdout_excerpt": {
+    "release": [
+      "v9h verified 42 parent and extension file pins",
+      "golden-d-2d-v10h verified 11 release file pins"
+    ],
+    "projection": [
+      "robo0216: projected 12 official points into each view"
+    ],
+    "body": [
+      "step 20000 / 20000 feasible 1 / 1 mean loss 0.0007336062262766063 elapsed_s 117.9",
+      "DONE 1 fits"
+    ],
+    "hands": [
+      "robo0216 {'left': ('right', 'left', True), 'right': 'D v3'}"
+    ],
+    "select": [
+      "Feasible 0 final None",
+      "Forearm robo0216",
+      "robo0216 refined 106.516"
+    ],
+    "render": [
+      "robo0216: wrote robo0216_v10h_compare.jpg"
+    ]
+  },
+  "render_revision": "Shortened the second-row label and rendered the verified pose arrays again.",
+  "source_sha256": {
+    "runs/2026-12-09_robomocap_v10h_official2d/prepare.py": "ff534f80d90a191f2821ee7c62b9245f85b3b2dcfd31139e12fd9e8e41c3733e",
+    "runs/2026-12-09_robomocap_v10h_official2d/finish.py": "1c3464f623fba9c7a5ba51f4da04ac4bb13b0e78aa663af82fa735e315f83b3c",
+    "runs/2026-12-09_robomocap_v10h_official2d/run.sh": "ddb339cabba047311ebd317985cf0b734c2be97335dbee4188c5c887f104389c",
+    "runss/2026-12-03_v9h_cpu_validation200/stages.py": "50604632ffd9c37ab4bcfbf7ae3c75967bf31a872d6893c7c362cc1f28950aa7",
+    "runss/2026-12-03_v9h_cpu_validation200/body_stage.py": "e594c98ef6c0cbb498dfe7b71fb477c818d2de36a2879c5bd523d36423454b50",
+    "runs/2026-12-03_v9h_v9_dv3_rw100/evaluate.py": "1e9046f492103d77b8a826516a4b9466fb2fab9a0f0d2eee7aed6e8c197142e0",
+    "runs/2026-12-04_rwfull_validation/stage.py": "a04d3f720061484d8d99004d2912ad425307d750fa164798faae19a56d5b76a7",
+    "egosmplx_pipeline/golden_d_views.py": "ab3bc3d98dccac53e493b003ce3450293de536b3eb68b2b39bf8106306d78f63",
+    "archive/run_v10h.py": "b03d23aac4f227144aa3642eec8bb76fb79027ef29d7113b313d7c8289deabc2",
+    "archive/score_window.py": "cb73ed58c587c27e5929488ddc7450479435e3183ec83dc2613441af98a0e0f2",
+    "archive/prepare_window.py": "31f3c85ebd518f04f546c8cb0180529dad66c712a32d4904583ff634102fc1c0"
+  },
+  "neutral_template_sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992"
+}
