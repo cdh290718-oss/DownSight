@@ -1,0 +1,273 @@
+{
+  "frames": [
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238
+  ],
+  "seconds": 3.0,
+  "source_video_sha256": "33a30c59366fe0a13530ac3038924a97e1da726bf517d2246879297783f0da0e",
+  "neutral_sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+  "source_motion_sha256": "ceb93565eebec96fe39f00d83a7206e21848ec8a58c2d4d48e5b73d75b5b6607",
+  "same_elbow_section_as_diagnosis": true,
+  "joint_error_max_mm": 0.00017881393432617188,
+  "palm_error_max_degrees": 6.955151775683201e-06,
+  "original": {
+    "elbow_mm": {
+      "median": [
+        28.831212937366388,
+        26.640230067347673
+      ],
+      "p05": [
+        22.793053214471144,
+        25.872993321393547
+      ]
+    },
+    "wrist_mm": {
+      "median": [
+        47.70254132345933,
+        47.5536552610034
+      ],
+      "p05": [
+        47.51408094788678,
+        47.27631067681324
+      ]
+    },
+    "crossings": {
+      "median": [
+        755.5,
+        0.0,
+        0.0
+      ],
+      "p05": [
+        677.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "elbow_transfer": {
+    "elbow_mm": {
+      "median": [
+        82.18912210324395,
+        82.58093422542595
+      ],
+      "p05": [
+        81.69386138350072,
+        80.78399206229314
+      ]
+    },
+    "wrist_mm": {
+      "median": [
+        17.929595808514577,
+        16.698420686739453
+      ],
+      "p05": [
+        17.005461736470565,
+        16.244833011835354
+      ]
+    },
+    "crossings": {
+      "median": [
+        720.5,
+        48.0,
+        44.0
+      ],
+      "p05": [
+        647.45,
+        7.0,
+        41.0
+      ]
+    }
+  },
+  "wrist_blend": {
+    "elbow_mm": {
+      "median": [
+        82.18912210324395,
+        82.58093422542595
+      ],
+      "p05": [
+        81.69386138350072,
+        80.78399206229314
+      ]
+    },
+    "wrist_mm": {
+      "median": [
+        46.28198395919681,
+        44.5862228687476
+      ],
+      "p05": [
+        45.65873427419069,
+        44.40883886884252
+      ]
+    },
+    "crossings": {
+      "median": [
+        612.0,
+        0.0,
+        0.0
+      ],
+      "p05": [
+        550.45,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "screenshots": {
+    "robo0172": {
+      "path": "outputs/robomocap_official_elbow_video_20261209/robo0172_comparison.jpg",
+      "sha256": "849608ca9056e8f2311a2ca6b2290dce62a1c31e1039dd8ffbb299f4632d554e"
+    },
+    "robo0215": {
+      "path": "outputs/robomocap_official_elbow_video_20261209/robo0215_comparison.jpg",
+      "sha256": "bf02f8804a91384b3bf8d2a95b636efff3befa98c975511d29dafe5d6ae9a71a"
+    }
+  },
+  "videos": {
+    "exact": {
+      "path": "outputs/robomocap_official_elbow_video_20261209/robomocap_official_elbow_exact.mp4",
+      "sha256": "1e4800cd2d8e79baec8e0562be6b3cd31ccc173912e9726aa4390e4b8ed94636",
+      "frames": 90,
+      "stream": {
+        "width": 860,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    },
+    "repaired": {
+      "path": "outputs/robomocap_official_elbow_video_20261209/robomocap_official_elbow_repaired.mp4",
+      "sha256": "56e60c756aebf25f163f340d2cf5dcef4854d435e02e280cc66dd4ac53c908b6",
+      "frames": 90,
+      "stream": {
+        "width": 860,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    },
+    "comparison": {
+      "path": "outputs/robomocap_official_elbow_video_20261209/robomocap_official_elbow_comparison.mp4",
+      "sha256": "83f847a393aeb161bb628bf633c1f8e9536f3ad792e6f98a881af9fea2e2a2d8",
+      "frames": 90,
+      "stream": {
+        "width": 1720,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    }
+  },
+  "exact_source_frames": 90,
+  "exit_status": 0,
+  "derived_verification": {
+    "wrist_width_at_least_75_percent_of_original": [
+      90,
+      90
+    ],
+    "pure_transfer_wrist_below_75_percent_of_original": [
+      90,
+      90
+    ],
+    "exact_elbow_sections_after_blending": true,
+    "total_intersections_nonincreasing_per_frame": true,
+    "wrist_region_intersections_total": [
+      0,
+      0
+    ],
+    "independent_pts_verified": true
+  }
+}
