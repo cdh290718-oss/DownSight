@@ -1,0 +1,135 @@
+{
+  "frame_count": 90,
+  "seconds": 3.0,
+  "original_video_sha256": "0f70f09403f40eed0b5302c9454c21681c46ba1d068d0563dad11d0332548c45",
+  "same_original_jpeg_count": 90,
+  "joint_shift_max_mm": 6.828569911354542e-05,
+  "palm_direction_max_error_deg": 7.279668393230618e-06,
+  "full_mesh_and_arm_intersection_counts_nonincreasing": true,
+  "paired_candidates_checked": 1024,
+  "adjusted_frames": 59,
+  "adjusted_arm_frames": [
+    44,
+    35
+  ],
+  "p05_wrist_width_mm": {
+    "before": [
+      16.358755518104875,
+      19.260659660575705
+    ],
+    "after": [
+      17.640665957797662,
+      25.722179688088747
+    ]
+  },
+  "wrist_thin_frames": {
+    "before": 57,
+    "after": 51
+  },
+  "elbow_center_p05_mm": {
+    "before": [
+      75.83115935211944,
+      78.62055971977885
+    ],
+    "after": [
+      76.32392353845638,
+      75.45783292510518
+    ]
+  },
+  "max_frame_to_frame_transfer_delta_deg": [
+    30.0,
+    30.0
+  ],
+  "max_allowed_transfer_step_deg": 30.0,
+  "candidate_grid_deg": [
+    -100.0,
+    -95.0,
+    -90.0,
+    -85.0,
+    -80.0,
+    -75.0,
+    -70.0,
+    -65.0,
+    -60.0,
+    -55.0,
+    -50.0,
+    -45.0,
+    -40.0,
+    -35.0,
+    -30.0,
+    -25.0,
+    -20.0,
+    -15.0,
+    -10.0,
+    -5.0,
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0,
+    35.0,
+    40.0,
+    45.0,
+    50.0,
+    55.0,
+    60.0,
+    65.0,
+    70.0,
+    75.0,
+    80.0,
+    85.0,
+    90.0,
+    95.0,
+    100.0
+  ],
+  "elbow_offsets_mm": [
+    -20,
+    0,
+    20
+  ],
+  "wrist_offsets_mm": [
+    -20,
+    -10,
+    0
+  ],
+  "preview": {
+    "frame": 162,
+    "seconds": 0.43335,
+    "side": "left",
+    "before_mm": 15.394101745807738,
+    "after_mm": 22.221792597705,
+    "screenshot": "outputs/robomocap_v10h_twist_balance_20261209/continuous/wrist_comparison.jpg",
+    "sha256": "940df0bf263ce09ffd612fa2892967075ec9052a6cbbfa65ccdea1c47f341928"
+  },
+  "videos": {
+    "repaired": {
+      "path": "outputs/robomocap_v10h_twist_balance_20261209/continuous/robomocap_v10h_twist_repaired.mp4",
+      "sha256": "7bbd41f40644716a17de601da6e70d4c355cca79c71d7706b5345f6c8dc2139b",
+      "frames": 90,
+      "stream": {
+        "width": 860,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    },
+    "comparison": {
+      "path": "outputs/robomocap_v10h_twist_balance_20261209/continuous/robomocap_v10h_twist_comparison.mp4",
+      "sha256": "b23068de7005d7b02dc356ca8c7f0ba1842c0124e4c248761a0da921a6957515",
+      "frames": 90,
+      "stream": {
+        "width": 1720,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    }
+  },
+  "exit_status": 0
+}

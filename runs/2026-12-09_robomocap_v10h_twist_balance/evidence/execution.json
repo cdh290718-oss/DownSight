@@ -1,0 +1,45 @@
+{
+  "execution_worktree_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "publication_base": "bd47b029437e3be5ce835fb9d0656c2f77545788",
+  "command": "bash runs/2026-12-09_robomocap_v10h_twist_balance/run.sh",
+  "probe_command": "bash runs/2026-12-09_robomocap_v10h_twist_balance/run.sh probe",
+  "first_run_exit_status": 0,
+  "first_run_summary": {
+    "wrist_thin_frames": {
+      "before": 57,
+      "after": 43
+    },
+    "max_frame_to_frame_transfer_delta_deg": [
+      80.0,
+      90.0
+    ],
+    "preview": {
+      "frame": 162,
+      "seconds": 0.43335,
+      "side": "left",
+      "before_mm": 15.394101745807738,
+      "after_mm": 20.42772823279905,
+      "screenshot": "outputs/robomocap_v10h_twist_balance_20261209/wrist_comparison.jpg",
+      "sha256": "1ebde7426c61f0bc48b341939c11880e8f63e16fcd30d7fb1ef1f5ca533151cb"
+    }
+  },
+  "continuous_python_exit_status": 0,
+  "first_continuous_wrapper_exit_status": 2,
+  "wrapper_issue": "The script file was edited to add a probe command while the original wrapper was still open. Python completed both encodes and verification before the wrapper read its changed tail.",
+  "shell_syntax_verified": true,
+  "edited_output_frames_verified": true,
+  "independent_video_probe": {
+    "repaired": {
+      "hash_ok": true,
+      "pts_equal_again": true,
+      "frame_count": 90
+    },
+    "comparison": {
+      "hash_ok": true,
+      "pts_equal_again": true,
+      "frame_count": 90
+    }
+  },
+  "probe_entry_exit_status": 0,
+  "probe_entry_output_matches_archive": true
+}
