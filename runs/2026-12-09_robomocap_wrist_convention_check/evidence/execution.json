@@ -1,0 +1,29 @@
+{
+  "github_baseline": "ff22a2967bbf483bbda9a330e696de1264cb85dc",
+  "local_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "local_worktree_existing_edits": true,
+  "command": "bash runs/2026-12-09_robomocap_wrist_convention_check/run.sh",
+  "script_sha256": {
+    "runs/2026-12-09_robomocap_official_elbow_diagnosis/audit_elbow.py": "ed54917c49fd209b9a1e584d0dcb33d04bf162ff3300da90f7ac8ab9168fba9c",
+    "runs/2026-12-09_robomocap_official_pose_standard_shape/render.py": "e496bda777398b62593aa32b05cb3e1029d094543b1a46746148b4eb5f6657f0",
+    "runs/2026-12-09_robomocap_silhouette_diagnosis/audit_robo.py": "9d4a9fe94735a7639abd1e58ed4eabb5d328f449cebaf90bf35d76288cdd8ead",
+    "runs/2026-12-09_video004_silhouette_diagnosis/audit.py": "e3d6f6b01a47d5863bdd9fa8102e35c27e26bedf8b17a6f22a0ab7ee245ae186",
+    "runs/2026-12-09_video004_silhouette_diagnosis/detail.py": "e569356b8e8f8cafa529df19d59eeab91ecacfa54c351753b54d62a2012cdedf",
+    "runs/2026-11-29_video004_wrist_geometry/audit.py": "687e9b4864d0f2f8254d245cac45e90bf2fcd036150ad9ee58d179f0210476eb",
+    "runs/2026-12-02_video003_v8h_torso/torso.py": "06824db70d4ca423e0420d2e9e18b5df830b8f86b9a4a75d9e483853d6e4cafb",
+    "runs/2026-12-02_video003_v8h_temporal/encode.py": "2a5125de582e376a8202cc1d145d8ac03b0254ff47da392942df088336434f05",
+    "egosmplx_pipeline/io.py": "a86de8aefd93027eb35519fb0c4d30b14108cbeb97d92bdde3c5dc77b620843f",
+    "runs/2026-12-09_robomocap_wrist_convention_check/check.py": "3723dd7d307a95a178898bf913794364fe74572575b0b94bb58534c814fac6be",
+    "runs/2026-12-09_robomocap_wrist_convention_check/run.sh": "ecf4a8a9296a5717fa0ddd98450fa979106a3423c5f0b7df288e76ff9b6168f5"
+  },
+  "run_exit_status": 0,
+  "run_stdout": [
+    "Wrist and hand audit complete.",
+    "All clips decoded and matched the source frame timestamps."
+  ],
+  "official_website_check": {
+    "source": "https://bitrobot-foundation.github.io/robomocap/viewer.js",
+    "title": "HH03 \u00b7 Handover while walking",
+    "recording": "media/egomotion-hh03.rrd?v=6"
+  }
+}
