@@ -1,0 +1,1184 @@
+{
+  "source_revision": "0d61e3cec1b349f41471ed7be95207f986b261f6",
+  "session": "actions/dynamic_recovery/DR03/session_007",
+  "files": [
+    {
+      "file": "head_rig.npz",
+      "path": "actions/dynamic_recovery/DR03/session_007/motions/head_rig.npz",
+      "size": 1149232,
+      "sha256": "c6d1fdb0102baf977f6a8e955e09a277bf8bded5eeede5216be07689b5db9a8f",
+      "lfs_sha256": "c6d1fdb0102baf977f6a8e955e09a277bf8bded5eeede5216be07689b5db9a8f"
+    },
+    {
+      "file": "hands_mano.npz",
+      "path": "actions/dynamic_recovery/DR03/session_007/motions/hands_mano.npz",
+      "size": 4541105,
+      "sha256": "4b2d26830817984a0a7d8d96f6f3566cdd5c4f9f0bd94afcad97ca0eef0962e3",
+      "lfs_sha256": "4b2d26830817984a0a7d8d96f6f3566cdd5c4f9f0bd94afcad97ca0eef0962e3"
+    },
+    {
+      "file": "markers.npz",
+      "path": "actions/dynamic_recovery/DR03/session_007/motions/markers.npz",
+      "size": 9008647,
+      "sha256": "40e562992a30b5207edab92902a926f383a9f04802190cbdf713696f22b29711",
+      "lfs_sha256": "40e562992a30b5207edab92902a926f383a9f04802190cbdf713696f22b29711"
+    },
+    {
+      "file": "skeleton.npz",
+      "path": "actions/dynamic_recovery/DR03/session_007/motions/skeleton.npz",
+      "size": 8997237,
+      "sha256": "147c88ef98c884ba3f337b36fc91b290824463ff6f32efbb056b58f4580a30ba",
+      "lfs_sha256": "147c88ef98c884ba3f337b36fc91b290824463ff6f32efbb056b58f4580a30ba"
+    }
+  ],
+  "npz": {
+    "hands_mano.npz": {
+      "arrays": {
+        "t": {
+          "shape": [
+            3868
+          ],
+          "dtype": "float64"
+        },
+        "frame_index": {
+          "shape": [
+            3868
+          ],
+          "dtype": "int64"
+        },
+        "slot_names": {
+          "shape": [
+            2
+          ],
+          "dtype": "<U5",
+          "values": [
+            "left",
+            "right"
+          ]
+        },
+        "global_orient": {
+          "shape": [
+            3868,
+            2,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "hand_pose": {
+          "shape": [
+            3868,
+            2,
+            15,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "betas": {
+          "shape": [
+            3868,
+            2,
+            10
+          ],
+          "dtype": "float32"
+        },
+        "betas_median": {
+          "shape": [
+            2,
+            10
+          ],
+          "dtype": "float32"
+        },
+        "wrist": {
+          "shape": [
+            3868,
+            2,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "joints_world": {
+          "shape": [
+            3868,
+            2,
+            21,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "joints_cam": {
+          "shape": [
+            3868,
+            2,
+            21,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "T_world_cam": {
+          "shape": [
+            3868,
+            4,
+            4
+          ],
+          "dtype": "float32"
+        },
+        "usable": {
+          "shape": [
+            3868,
+            2
+          ],
+          "dtype": "bool"
+        },
+        "detected": {
+          "shape": [
+            3868,
+            2
+          ],
+          "dtype": "bool"
+        },
+        "interpolated": {
+          "shape": [
+            3868,
+            2
+          ],
+          "dtype": "bool"
+        },
+        "body_consistent": {
+          "shape": [
+            3868,
+            2
+          ],
+          "dtype": "bool"
+        },
+        "wrist_to_smplx_m": {
+          "shape": [
+            3868,
+            2
+          ],
+          "dtype": "float32"
+        },
+        "wrist_dev_deg": {
+          "shape": [
+            3868,
+            2
+          ],
+          "dtype": "float32"
+        },
+        "joint_names": {
+          "shape": [
+            21
+          ],
+          "dtype": "<U7",
+          "values": [
+            "wrist",
+            "thumb1",
+            "thumb2",
+            "thumb3",
+            "thumb4",
+            "index1",
+            "index2",
+            "index3",
+            "index4",
+            "middle1",
+            "middle2",
+            "middle3",
+            "middle4",
+            "ring1",
+            "ring2",
+            "ring3",
+            "ring4",
+            "pinky1",
+            "pinky2",
+            "pinky3",
+            "pinky4"
+          ]
+        },
+        "convention": {
+          "shape": [],
+          "dtype": "<U481",
+          "values": "GSI hand tracking v2, 30 Hz head-camera frames. Native MANO per side (left = MANO_LEFT), flat_hand_mean=True (hand_pose absolute, axis-angle, 15x3). global_orient: axis-angle, world <- MANO root. wrist / joints_world: world (canonical Z-up, m), placed with the mocap head-camera pose T_world_cam (world <- left_front OpenCV optical). joints_cam: same joints in the left_front optical frame. NaN where not usable. body_consistent: wrist within 100 mm and 30 deg of the SMPL-X wrist."
+        }
+      },
+      "sha256": "4b2d26830817984a0a7d8d96f6f3566cdd5c4f9f0bd94afcad97ca0eef0962e3"
+    },
+    "head_rig.npz": {
+      "arrays": {
+        "rig_t": {
+          "shape": [
+            15484
+          ],
+          "dtype": "float64"
+        },
+        "rig_T_world_imu0": {
+          "shape": [
+            15484,
+            4,
+            4
+          ],
+          "dtype": "float32"
+        },
+        "rig_valid": {
+          "shape": [
+            15484
+          ],
+          "dtype": "bool"
+        },
+        "tracker_t": {
+          "shape": [
+            15484
+          ],
+          "dtype": "float64"
+        },
+        "tracker_frame_index": {
+          "shape": [
+            15484
+          ],
+          "dtype": "int64"
+        },
+        "tracker_position_m": {
+          "shape": [
+            15484,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "tracker_quaternion_xyzw": {
+          "shape": [
+            15484,
+            4
+          ],
+          "dtype": "float32"
+        },
+        "tracker_valid": {
+          "shape": [
+            15484
+          ],
+          "dtype": "bool"
+        }
+      },
+      "sha256": "c6d1fdb0102baf977f6a8e955e09a277bf8bded5eeede5216be07689b5db9a8f"
+    },
+    "markers.npz": {
+      "arrays": {
+        "t": {
+          "shape": [
+            15484
+          ],
+          "dtype": "float64"
+        },
+        "frame_index": {
+          "shape": [
+            15484
+          ],
+          "dtype": "int64"
+        },
+        "marker_names": {
+          "shape": [
+            53
+          ],
+          "dtype": "<U14",
+          "values": [
+            "HeadTop",
+            "LHeadFront",
+            "LHeadBack",
+            "RHeadFront",
+            "RHeadBack",
+            "C7",
+            "T10",
+            "CLAV",
+            "STRN",
+            "LShoulderFront",
+            "LShoulderBack",
+            "LUArmHigh",
+            "LElbow",
+            "LElbowIn",
+            "LForearm",
+            "LWristIn",
+            "LWristOut",
+            "LHandIn",
+            "LHandOut",
+            "RShoulderFront",
+            "RShoulderBack",
+            "RUArmHigh",
+            "RElbow",
+            "RElbowIn",
+            "RForearm",
+            "RWristIn",
+            "RWristOut",
+            "RHandIn",
+            "RHandOut",
+            "WaistLFront",
+            "WaistLSide",
+            "WaistLBack",
+            "WaistRFront",
+            "WaistRSide",
+            "WaistRBack",
+            "LThigh",
+            "LKnee",
+            "LKneeIn",
+            "LShin",
+            "LAnkleOut",
+            "LHeel",
+            "LMT5",
+            "LMT1",
+            "LToe",
+            "RThigh",
+            "RKnee",
+            "RKneeIn",
+            "RShin",
+            "RAnkleOut",
+            "RHeel",
+            "RMT5",
+            "RMT1",
+            "RToe"
+          ]
+        },
+        "markers_m": {
+          "shape": [
+            15484,
+            53,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "visible": {
+          "shape": [
+            15484,
+            53
+          ],
+          "dtype": "bool"
+        },
+        "relabelled": {
+          "shape": [
+            15484,
+            53
+          ],
+          "dtype": "bool"
+        },
+        "frame": {
+          "shape": [],
+          "dtype": "<U118",
+          "values": "Z-up, metres, levelled per Nokov capture block; z = 0 at the Nokov origin; x/y heading as Nokov (global, not per-take)"
+        },
+        "R_canon_nokov": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "capture_block": {
+          "shape": [],
+          "dtype": "<U18",
+          "values": "20260917-afternoon"
+        },
+        "mocap_rate_hz": {
+          "shape": [],
+          "dtype": "float64",
+          "values": 120.0
+        }
+      },
+      "sha256": "40e562992a30b5207edab92902a926f383a9f04802190cbdf713696f22b29711"
+    },
+    "skeleton.npz": {
+      "arrays": {
+        "t": {
+          "shape": [
+            15484
+          ],
+          "dtype": "float64"
+        },
+        "frame_index": {
+          "shape": [
+            15484
+          ],
+          "dtype": "int64"
+        },
+        "joint_names": {
+          "shape": [
+            23
+          ],
+          "dtype": "<U13",
+          "values": [
+            "Hips",
+            "Spine",
+            "Spine1",
+            "Spine2",
+            "Spine3",
+            "LeftShoulder",
+            "LeftArm",
+            "LeftForeArm",
+            "LeftHand",
+            "RightShoulder",
+            "RightArm",
+            "RightForeArm",
+            "RightHand",
+            "Neck",
+            "Head",
+            "LeftUpLeg",
+            "LeftLeg",
+            "LeftFoot",
+            "LeftToeBase",
+            "RightUpLeg",
+            "RightLeg",
+            "RightFoot",
+            "RightToeBase"
+          ]
+        },
+        "parents": {
+          "shape": [
+            23
+          ],
+          "dtype": "int64",
+          "values": [
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            4,
+            9,
+            10,
+            11,
+            4,
+            13,
+            0,
+            15,
+            16,
+            17,
+            0,
+            19,
+            20,
+            21
+          ]
+        },
+        "positions_m": {
+          "shape": [
+            15484,
+            23,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "quaternions_xyzw": {
+          "shape": [
+            15484,
+            23,
+            4
+          ],
+          "dtype": "float32"
+        },
+        "valid": {
+          "shape": [
+            15484
+          ],
+          "dtype": "bool"
+        },
+        "offsets_m": {
+          "shape": [
+            23,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "frame": {
+          "shape": [],
+          "dtype": "<U118",
+          "values": "Z-up, metres, levelled per Nokov capture block; z = 0 at the Nokov origin; x/y heading as Nokov (global, not per-take)"
+        },
+        "R_canon_nokov": {
+          "shape": [
+            3,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "capture_block": {
+          "shape": [],
+          "dtype": "<U18",
+          "values": "20260917-afternoon"
+        },
+        "mocap_rate_hz": {
+          "shape": [],
+          "dtype": "float64",
+          "values": 120.0
+        }
+      },
+      "sha256": "147c88ef98c884ba3f337b36fc91b290824463ff6f32efbb056b58f4580a30ba"
+    },
+    "smplx.npz": {
+      "arrays": {
+        "t": {
+          "shape": [
+            15484
+          ],
+          "dtype": "float64"
+        },
+        "frame_index": {
+          "shape": [
+            15484
+          ],
+          "dtype": "int64"
+        },
+        "valid": {
+          "shape": [
+            15484
+          ],
+          "dtype": "bool"
+        },
+        "solved_span": {
+          "shape": [
+            2
+          ],
+          "dtype": "int64"
+        },
+        "gender": {
+          "shape": [],
+          "dtype": "<U6"
+        },
+        "betas": {
+          "shape": [
+            16
+          ],
+          "dtype": "float32"
+        },
+        "global_orient": {
+          "shape": [
+            15484,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "body_pose": {
+          "shape": [
+            15484,
+            21,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "transl": {
+          "shape": [
+            15484,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "pelvis": {
+          "shape": [
+            15484,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "left_hand_pose": {
+          "shape": [
+            15484,
+            15,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "right_hand_pose": {
+          "shape": [
+            15484,
+            15,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "hands_observed": {
+          "shape": [],
+          "dtype": "bool",
+          "values": false
+        },
+        "T_world_wrist": {
+          "shape": [
+            15484,
+            2,
+            4,
+            4
+          ],
+          "dtype": "float32"
+        },
+        "wrist_names": {
+          "shape": [
+            2
+          ],
+          "dtype": "<U11",
+          "values": [
+            "left_wrist",
+            "right_wrist"
+          ]
+        },
+        "marker_names": {
+          "shape": [
+            53
+          ],
+          "dtype": "<U14",
+          "values": [
+            "HeadTop",
+            "LHeadFront",
+            "LHeadBack",
+            "RHeadFront",
+            "RHeadBack",
+            "C7",
+            "T10",
+            "CLAV",
+            "STRN",
+            "LShoulderFront",
+            "LShoulderBack",
+            "LUArmHigh",
+            "LElbow",
+            "LElbowIn",
+            "LForearm",
+            "LWristIn",
+            "LWristOut",
+            "LHandIn",
+            "LHandOut",
+            "RShoulderFront",
+            "RShoulderBack",
+            "RUArmHigh",
+            "RElbow",
+            "RElbowIn",
+            "RForearm",
+            "RWristIn",
+            "RWristOut",
+            "RHandIn",
+            "RHandOut",
+            "WaistLFront",
+            "WaistLSide",
+            "WaistLBack",
+            "WaistRFront",
+            "WaistRSide",
+            "WaistRBack",
+            "LThigh",
+            "LKnee",
+            "LKneeIn",
+            "LShin",
+            "LAnkleOut",
+            "LHeel",
+            "LMT5",
+            "LMT1",
+            "LToe",
+            "RThigh",
+            "RKnee",
+            "RKneeIn",
+            "RShin",
+            "RAnkleOut",
+            "RHeel",
+            "RMT5",
+            "RMT1",
+            "RToe"
+          ]
+        },
+        "marker_offsets": {
+          "shape": [
+            53,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "marker_joint": {
+          "shape": [
+            53
+          ],
+          "dtype": "int64",
+          "values": [
+            15,
+            15,
+            15,
+            15,
+            12,
+            6,
+            6,
+            14,
+            6,
+            13,
+            13,
+            16,
+            16,
+            16,
+            18,
+            18,
+            18,
+            20,
+            20,
+            14,
+            14,
+            17,
+            17,
+            17,
+            19,
+            19,
+            21,
+            21,
+            21,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            1,
+            4,
+            4,
+            4,
+            7,
+            7,
+            7,
+            7,
+            10,
+            2,
+            2,
+            2,
+            5,
+            5,
+            8,
+            11,
+            8,
+            11
+          ]
+        },
+        "marker_rmse_mm": {
+          "shape": [
+            53
+          ],
+          "dtype": "float32"
+        },
+        "frame_rmse_mm": {
+          "shape": [
+            15484
+          ],
+          "dtype": "float32"
+        },
+        "global_orient_nokov": {
+          "shape": [
+            15484,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "transl_nokov": {
+          "shape": [
+            15484,
+            3
+          ],
+          "dtype": "float32"
+        },
+        "surface_vertex": {
+          "shape": [
+            53
+          ],
+          "dtype": "int64"
+        },
+        "surface_rmse_mm": {
+          "shape": [
+            53
+          ],
+          "dtype": "float64"
+        }
+      },
+      "sha256": "ceb93565eebec96fe39f00d83a7206e21848ec8a58c2d4d48e5b73d75b5b6607"
+    },
+    "poses.npz": {
+      "arrays": {
+        "t_left": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "T_world_left": {
+          "shape": [
+            3870,
+            4,
+            4
+          ],
+          "dtype": "float32"
+        },
+        "valid_left": {
+          "shape": [
+            3870
+          ],
+          "dtype": "bool"
+        },
+        "t_right": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "T_world_right": {
+          "shape": [
+            3870,
+            4,
+            4
+          ],
+          "dtype": "float32"
+        },
+        "valid_right": {
+          "shape": [
+            3870
+          ],
+          "dtype": "bool"
+        },
+        "t_left_front": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "T_world_left_front": {
+          "shape": [
+            3870,
+            4,
+            4
+          ],
+          "dtype": "float32"
+        },
+        "valid_left_front": {
+          "shape": [
+            3870
+          ],
+          "dtype": "bool"
+        },
+        "t_right_front": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "T_world_right_front": {
+          "shape": [
+            3870,
+            4,
+            4
+          ],
+          "dtype": "float32"
+        },
+        "valid_right_front": {
+          "shape": [
+            3870
+          ],
+          "dtype": "bool"
+        },
+        "t_left_eye": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "T_world_left_eye": {
+          "shape": [
+            3870,
+            4,
+            4
+          ],
+          "dtype": "float32"
+        },
+        "valid_left_eye": {
+          "shape": [
+            3870
+          ],
+          "dtype": "bool"
+        },
+        "t_right_eye": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "T_world_right_eye": {
+          "shape": [
+            3870,
+            4,
+            4
+          ],
+          "dtype": "float32"
+        },
+        "valid_right_eye": {
+          "shape": [
+            3870
+          ],
+          "dtype": "bool"
+        }
+      },
+      "sha256": "ff9e538f5e4c2bdee5325f7f9d55285526e644b15ed5014262e691d40c75cc61"
+    },
+    "frame_timestamps.npz": {
+      "arrays": {
+        "head_left_frame_index": {
+          "shape": [
+            3870
+          ],
+          "dtype": "int64"
+        },
+        "head_left_t": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "head_left_t_device": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "head_right_frame_index": {
+          "shape": [
+            3870
+          ],
+          "dtype": "int64"
+        },
+        "head_right_t": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "head_right_t_device": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "head_left_front_frame_index": {
+          "shape": [
+            3870
+          ],
+          "dtype": "int64"
+        },
+        "head_left_front_t": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "head_left_front_t_device": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "head_right_front_frame_index": {
+          "shape": [
+            3870
+          ],
+          "dtype": "int64"
+        },
+        "head_right_front_t": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "head_right_front_t_device": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "head_left_eye_frame_index": {
+          "shape": [
+            3870
+          ],
+          "dtype": "int64"
+        },
+        "head_left_eye_t": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "head_left_eye_t_device": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "head_right_eye_frame_index": {
+          "shape": [
+            3870
+          ],
+          "dtype": "int64"
+        },
+        "head_right_eye_t": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "head_right_eye_t_device": {
+          "shape": [
+            3870
+          ],
+          "dtype": "float64"
+        },
+        "wrist_left_frame_index": {
+          "shape": [
+            3744
+          ],
+          "dtype": "int64"
+        },
+        "wrist_left_t": {
+          "shape": [
+            3744
+          ],
+          "dtype": "float64"
+        },
+        "wrist_left_t_device": {
+          "shape": [
+            3744
+          ],
+          "dtype": "float64"
+        },
+        "wrist_right_frame_index": {
+          "shape": [
+            3747
+          ],
+          "dtype": "int64"
+        },
+        "wrist_right_t": {
+          "shape": [
+            3747
+          ],
+          "dtype": "float64"
+        },
+        "wrist_right_t_device": {
+          "shape": [
+            3747
+          ],
+          "dtype": "float64"
+        },
+        "third_person_frame_index": {
+          "shape": [
+            3871
+          ],
+          "dtype": "int64"
+        },
+        "third_person_t": {
+          "shape": [
+            3871
+          ],
+          "dtype": "float64"
+        }
+      },
+      "sha256": "71f34ccdcc64943e83acfc6bd1dc9e70ecee2226974e961d2e9cd470d5e959fa"
+    }
+  },
+  "standard_smplx_body_order": [
+    "pelvis",
+    "left_hip",
+    "right_hip",
+    "spine1",
+    "left_knee",
+    "right_knee",
+    "spine2",
+    "left_ankle",
+    "right_ankle",
+    "spine3",
+    "left_foot",
+    "right_foot",
+    "neck",
+    "left_collar",
+    "right_collar",
+    "head",
+    "left_shoulder",
+    "right_shoulder",
+    "left_elbow",
+    "right_elbow",
+    "left_wrist",
+    "right_wrist"
+  ],
+  "sample_paths_depth_two": {
+    ".": [
+      "cameras",
+      "motions",
+      "raw",
+      "scene",
+      "sensors",
+      "videos",
+      "annotations.json",
+      "meta.json"
+    ],
+    "cameras": [
+      "gsi_online_calibration.json",
+      "poses.npz",
+      "slam.npz"
+    ],
+    "motions": [
+      "hands_mano.npz",
+      "head_rig.npz",
+      "markers.npz",
+      "skeleton.npz",
+      "smplx.npz"
+    ],
+    "raw": [
+      "audio.wav",
+      "manifest.json"
+    ],
+    "scene": [
+      "infer.json",
+      "views.npz"
+    ],
+    "sensors": [
+      "head_imu.npz",
+      "head_mag.npz",
+      "wrist_imu.npz",
+      "wrist_mag.npz"
+    ],
+    "videos": [
+      "frame_timestamps.npz",
+      "head_left.mp4",
+      "head_left_eye.mp4",
+      "head_left_front.mp4",
+      "head_right.mp4",
+      "head_right_eye.mp4",
+      "head_right_front.mp4",
+      "third_person.mp4",
+      "wrist_left.mp4",
+      "wrist_right.mp4"
+    ]
+  },
+  "metadata_keys": [
+    "alignment",
+    "batch",
+    "calibration",
+    "canonical",
+    "device_ids",
+    "flags",
+    "generated_at_utc",
+    "generated_by",
+    "participant",
+    "participant_source",
+    "primitive",
+    "release",
+    "rig_calibration_repair",
+    "rig_tracker",
+    "sanity",
+    "schema_version",
+    "session",
+    "session_id",
+    "smplx",
+    "streams",
+    "task",
+    "time_base",
+    "units"
+  ],
+  "annotation_keys": [
+    "episodes",
+    "instruction",
+    "primitive",
+    "schema_version",
+    "segments",
+    "source",
+    "time_reference"
+  ],
+  "sample_mocap_rate_hz": 120.0
+}
