@@ -1,0 +1,72 @@
+{
+  "videos": {
+    "standing": {
+      "path": "outputs/video004_v9h_smoother/video004_v9h_standing_smoother.mp4",
+      "sha256": "8fdbfdd04efc628042dc77d69b1f095b876c5a4a4efc4a4fcd5293a6b2579871",
+      "frames": 1400,
+      "stream": {
+        "width": 860,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 1422322
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0,
+      "decoded_sample_mean_abs_error_bgr": {
+        "v004_f0000": 0.8297390713657796,
+        "v004_f0466": 0.688448014065372,
+        "v004_f0700": 0.6748781267481819,
+        "v004_f0710": 0.6861843682570127,
+        "v004_f1399": 0.7030568209062575
+      }
+    },
+    "projection": {
+      "path": "outputs/video004_v9h_smoother/video004_v9h_smoother_mesh_stereo.mp4",
+      "sha256": "8fad2220e79737fe73acffc68dcf0f04a7e220817a2b08b81006745c622ccded",
+      "frames": 1400,
+      "duration_s": 23.705366666666666,
+      "size": [
+        2560,
+        720
+      ],
+      "pts_verified": true,
+      "decode_exit_status": 0,
+      "decoded_sample_mean_abs_error_bgr": {
+        "v004_f0000": 2.2656859447337965,
+        "v004_f0466": 2.5873940248842593,
+        "v004_f0700": 2.7065359157986113,
+        "v004_f0710": 2.7805510344328703,
+        "v004_f1399": 2.3560376880787035
+      }
+    },
+    "original": {
+      "path": "outputs/video004_v9h_smoother/video004_synced_original.mp4",
+      "sha256": "dd3d1e1ec8919f29a4b53497652eca4cedf2a7f5d339085c9af96268864d73bc",
+      "frames": 1400,
+      "duration_s": 23.705366666666666,
+      "size": [
+        2560,
+        720
+      ],
+      "pts_verified": true,
+      "decode_exit_status": 0,
+      "decoded_sample_mean_abs_error_bgr": {
+        "v004_f0000": 2.151541521990741,
+        "v004_f0466": 2.402239764178241,
+        "v004_f0700": 2.4915955946180555,
+        "v004_f0710": 2.5830629701967593,
+        "v004_f1399": 2.1445603660300927
+      }
+    }
+  },
+  "exact_pts_all_videos": true,
+  "frames": 1400,
+  "duration_s": 23.705366666666666,
+  "screenshot": {
+    "path": "outputs/video004_v9h_smoother/mesh/v004_f0710.png",
+    "sha256": "6cdf24e03dc03dcc3e79f518a3f958e071ccbfc701ec0ebe3a1033c79b2b3e19",
+    "seconds": 12.003433333333334,
+    "source_pose_selection": "unresolved"
+  },
+  "exit_status": 0
+}

@@ -1,0 +1,28 @@
+{
+  "execution_baseline": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "working_tree_contains_uncommitted_video004_archive_and_diagnostic": true,
+  "input_video_evidence": {
+    "runs/2026-12-08_video004_v9h_smoother/evidence/video.json": "f031f3ff1ef91a081a685ad435a173d976032d98b49f557b226660c04b4bfce3",
+    "runs/2026-12-08_video004_v9h_smoother/evidence/source.json": "f4383f08c6ba218195f03f15a5ec7bc24bdae0039d197ca498229de4bab5416d",
+    "runs/2026-12-08_video004_v9h_smoother/evidence/rendered.json": "527db0629f327f1f5ffcb75ca82202e050f618df3081a7d7da0dd0daa1318e75"
+  },
+  "command": "bash runs/2026-12-09_video004_silhouette_diagnosis/run.sh",
+  "audit_exit_status": 0,
+  "detail_first_exit_status": 1,
+  "detail_first_failure": "The detail preview zeroed one wrist, while the full-run comparison zeroed both wrists. Its baseline equality assertion caught the condition mismatch.",
+  "detail_retry_exit_status": 0,
+  "preview_files": [
+    {
+      "path": "outputs/video004_silhouette_diagnosis_20261209/side_comparison_f0595.jpg",
+      "sha256": "75db853123626ee3175ebc9b17bc3a65ac07cc002e4641115af2568a7b11c852"
+    },
+    {
+      "path": "outputs/video004_silhouette_diagnosis_20261209/side_comparison_f0710.jpg",
+      "sha256": "9d6a9fe1d0573a840161eeece1317bbead3da2bdc64c8cffb78aded1447c3e31"
+    },
+    {
+      "path": "outputs/video004_silhouette_diagnosis_20261209/wrist_comparison.jpg",
+      "sha256": "c96ced7c3b286bc0d2c9a33765a13f7da93ef983192138dd684ec6418fc5a7e9"
+    }
+  ]
+}

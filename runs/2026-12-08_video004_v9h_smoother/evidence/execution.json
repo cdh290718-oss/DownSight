@@ -1,0 +1,56 @@
+{
+  "baseline": "f7a51ede24105127060ef9b68866bca4507eb8b0",
+  "standing_reference_commit": "2ada804cc2b040a0e8b607dadb07c6590b532f9d",
+  "projection_reference_commit": "13a4f57ee644c4efce2f12c5ea52c9a30f5d166d",
+  "worktree_has_run_files_and_unrelated_local_changes": true,
+  "command": "bash runs/2026-12-08_video004_v9h_smoother/run.sh all",
+  "method_pin_check_exit_status": 0,
+  "python_syntax_check_exit_status": 0,
+  "shell_syntax_check_exit_status": 0,
+  "four_archived_pairs_smoke": {
+    "exit_status": 0,
+    "frame_count": 4,
+    "stages": [
+      "v9h selection",
+      "standing render",
+      "stereo projection",
+      "stereo original",
+      "common timeline and full video decode"
+    ],
+    "exact_pts_all_videos": true,
+    "timing": "Synthetic short sequence for entry-point verification only"
+  },
+  "smoke_first_attempt": {
+    "exit_status": 1,
+    "reason": "Archived solver module name shadowed the batch adapter; renamed the adapter."
+  },
+  "v8h_selector_collision_replay": {
+    "exit_status": 0,
+    "full_trial_values_equal_to_archived_v8h": {
+      "v004_new01": {
+        "sha256": "359b88af40800a2c5c5d9c379e2a72efad247c6c0d7952e0a82b810571b784d0",
+        "seconds": 11.15
+      },
+      "v004_new02": {
+        "sha256": "e1e3afbbed461dc7715953f1850809a2bcf36fa9def3a7595f8ec0710e888a93",
+        "seconds": 5.17
+      },
+      "v004_new03": {
+        "sha256": "5a4262ee4c144a308d07627652e25be22ef61552d2de6aaf0a9718cc863265a8",
+        "seconds": 3.33
+      },
+      "v004_new04": {
+        "sha256": "c4bbd850b537164bd8c51d2f524bf5f74a249285d8c78a036520018ccd553fc8",
+        "seconds": 4.25
+      }
+    }
+  },
+  "fresh_fit_smoke": {
+    "frame": "v004_new03",
+    "use": "archived detections with a fresh fit",
+    "body_fit_steps": 20000,
+    "body_fit_exit_status": 0,
+    "all_pipeline_steps_exit_status": 0,
+    "v9h_selection_status": "unresolved"
+  }
+}
