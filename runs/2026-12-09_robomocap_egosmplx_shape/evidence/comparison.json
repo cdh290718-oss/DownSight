@@ -1,0 +1,117 @@
+{
+  "frames": 90,
+  "seconds": 3.0,
+  "predicted_beta": [
+    -0.15449339151382446,
+    -0.06827442348003387,
+    0.15439099073410034,
+    -0.004989150445908308,
+    -0.14892429113388062,
+    0.061340272426605225,
+    0.11106295883655548,
+    -0.016501057893037796,
+    -0.06363772600889206,
+    -0.018019285053014755
+  ],
+  "original_jpeg_matches": 90,
+  "same_motion_parameters": true,
+  "reference": {
+    "motion_sha256": "ceb93565eebec96fe39f00d83a7206e21848ec8a58c2d4d48e5b73d75b5b6607",
+    "camera_pose_sha256": "ff9e538f5e4c2bdee5325f7f9d55285526e644b15ed5014262e691d40c75cc61",
+    "model_sha256": "b2a3686c9d6d218ff6822fba411c607a3c8125a70af340f384ce68bebecabe0e",
+    "template": "female",
+    "beta_count": 16,
+    "hands_observed": false,
+    "max_pelvis_residual_mm": 8.437597716692835e-05,
+    "max_sync_ms": 2.8641516540020007,
+    "purpose": "diagnostic comparison after EgoSMPLX prediction"
+  },
+  "torso_front_median_mm": {
+    "default": [
+      112.07541393242865,
+      143.09006760743227
+    ],
+    "egosmplx": [
+      111.71223706019032,
+      141.51922228418255
+    ],
+    "official": [
+      108.98960915756933,
+      113.91984670389877
+    ]
+  },
+  "torso_front_paired_delta_vs_default_mm": {
+    "egosmplx": [
+      -0.36432654645876994,
+      -1.5993647365887682
+    ],
+    "official": [
+      -3.0751568586813747,
+      -29.162051573404007
+    ]
+  },
+  "torso_front_residual_to_official_shape_mm": {
+    "default": [
+      3.0751568586813747,
+      29.162051573404007
+    ],
+    "egosmplx": [
+      2.6600636831617095,
+      27.5524198078853
+    ]
+  },
+  "rendered_height_median_mm": {
+    "default": 1566.531002521515,
+    "egosmplx": 1553.7949204444885,
+    "official": 1367.4483597278595
+  },
+  "wrist_min_median_mm": {
+    "default": [
+      33.597612492045464,
+      44.70990638069793
+    ],
+    "egosmplx": [
+      33.43170012624322,
+      44.26839811198369
+    ],
+    "official": [
+      29.457235204934932,
+      40.74353326989052
+    ]
+  },
+  "v10h_track_sha256": "42a4d6a73f4c1cf83bcbb657a1cb91d3106708a214ae06e15b46734cd5d6f0ac",
+  "prediction_receipt_sha256": "692d15f4eb92886027602bbbb44b22c0680017a2cd8209c5c27875d1ed416684",
+  "videos": {
+    "egosmplx": {
+      "path": "outputs/robomocap_egosmplx_shape_20261209/robomocap_egosmplx_shape_front_side.mp4",
+      "sha256": "2c804b874df59e6c08e808d77d0295ac48cd72ab62bb029e98dc643bb877a208",
+      "frames": 90,
+      "stream": {
+        "width": 860,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    },
+    "compare": {
+      "path": "outputs/robomocap_egosmplx_shape_20261209/robomocap_shape_comparison_side.mp4",
+      "sha256": "c38e7db1bce1865c77e65dca768e69e14091431777df31e6a4d624c3fb70c46b",
+      "frames": 90,
+      "stream": {
+        "width": 1290,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    }
+  },
+  "stills": [
+    "outputs/robomocap_egosmplx_shape_20261209/robo0177_shape_comparison.jpg",
+    "outputs/robomocap_egosmplx_shape_20261209/robo0216_shape_comparison.jpg"
+  ],
+  "exit_status": 0
+}
