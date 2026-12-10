@@ -1,0 +1,213 @@
+{
+  "frames": 90,
+  "metric_joint_order": [
+    "R_Shoulder",
+    "R_Elbow",
+    "R_Wrist",
+    "L_Shoulder",
+    "L_Elbow",
+    "L_Wrist",
+    "R_Hip",
+    "R_Knee",
+    "R_Ankle",
+    "L_Hip",
+    "L_Knee",
+    "L_Ankle"
+  ],
+  "variants": {
+    "official_22_points": {
+      "mpjpe_mm": {
+        "raw": 102.23260550745461,
+        "translation": 53.0220089254647,
+        "rigid": 52.84080187900046,
+        "similarity": 9.293782041981618,
+        "scale_from_optical_center": 12.297835101173675
+      },
+      "center_error_xyz_mean_mm": [
+        2.7106352888425187,
+        9.932033163113203,
+        92.75988110524179
+      ],
+      "center_error_norm_p5_median_p95_mm": [
+        84.4900883055096,
+        96.5589517812103,
+        98.95085663776362
+      ],
+      "rotation_p5_median_p95_deg": [
+        0.3742712151298356,
+        0.6632445126758233,
+        0.9133824439153412
+      ],
+      "scale_p5_median_p95": [
+        0.8737244941453162,
+        0.8764567091258577,
+        0.8786948748380262
+      ],
+      "optical_scale_p5_median_p95": [
+        0.8747796199464282,
+        0.8764815762236156,
+        0.8788130220885538
+      ],
+      "mean_depth_error_by_joint_mm": [
+        26.142202377329998,
+        53.08079688065177,
+        85.93502490365306,
+        43.32013659123571,
+        56.508067193513405,
+        92.07443361612727,
+        83.43751786137916,
+        114.59366598160966,
+        187.22221509638632,
+        76.10923568449628,
+        117.20815265070844,
+        177.4871244258109
+      ]
+    },
+    "sapiens2_points": {
+      "mpjpe_mm": {
+        "raw": 68.59785282977069,
+        "translation": 63.80488451204834,
+        "rigid": 56.13351870821156,
+        "similarity": 50.27015704535767,
+        "scale_from_optical_center": 59.92944089212709
+      },
+      "center_error_xyz_mean_mm": [
+        -7.307935516986404,
+        23.25706337202989,
+        32.09197258625773
+      ],
+      "center_error_norm_p5_median_p95_mm": [
+        26.454768827838766,
+        43.21402063411415,
+        51.60891904477896
+      ],
+      "rotation_p5_median_p95_deg": [
+        3.6268201005862006,
+        5.8120321262431,
+        8.632354146868668
+      ],
+      "scale_p5_median_p95": [
+        0.9044357988472991,
+        0.9444130835228011,
+        0.9517511818633928
+      ],
+      "optical_scale_p5_median_p95": [
+        0.9289024071825268,
+        0.9473719829193696,
+        0.9646352169947126
+      ],
+      "mean_depth_error_by_joint_mm": [
+        -6.156815846951296,
+        23.428349215898272,
+        67.97318417874847,
+        0.05551386660054496,
+        15.599194901660026,
+        74.5697599757534,
+        -22.711965711874125,
+        8.619994210304544,
+        84.4005875350809,
+        -13.903776428332462,
+        46.82061989507981,
+        106.40902524312465
+      ]
+    }
+  },
+  "official_pose_neutral_zero_beta_vs_actor_shape": {
+    "mpjpe_mm": {
+      "raw": 59.16995747361678,
+      "translation": 55.76679714694301,
+      "rigid": 55.47035329114796,
+      "similarity": 14.855440677376347,
+      "scale_from_optical_center": 37.20438312094286
+    },
+    "center_error_xyz_mean_mm": [
+      6.646277884033634,
+      -0.10968654544952791,
+      24.110005956836662
+    ],
+    "center_error_norm_p5_median_p95_mm": [
+      17.908374502692517,
+      27.764163390333028,
+      28.16186195438597
+    ],
+    "rotation_p5_median_p95_deg": [
+      1.2873846864280494,
+      1.5442961978349563,
+      1.7297209784709824
+    ],
+    "scale_p5_median_p95": [
+      0.8719096665444288,
+      0.8723233576314406,
+      0.8767697298362651
+    ],
+    "optical_scale_p5_median_p95": [
+      0.9316041403716705,
+      0.9346184022182045,
+      0.9387758271538915
+    ],
+    "mean_depth_error_by_joint_mm": [
+      -31.450645227618757,
+      -11.695455558870327,
+      14.695503385901679,
+      -41.505416090310064,
+      -19.212113839642022,
+      7.780304217259293,
+      18.05847748493153,
+      51.822323023168224,
+      123.70257511297376,
+      16.99058307536587,
+      50.76048544948224,
+      109.3734504493983
+    ]
+  },
+  "segment_lengths": {
+    "left_thigh": {
+      "zero_beta_length_mm": 382.7976137153476,
+      "official_length_mm": 334.3723708160818,
+      "official_over_zero_beta": 0.8734964870097797
+    },
+    "right_thigh": {
+      "zero_beta_length_mm": 365.4543648601854,
+      "official_length_mm": 330.02615744316296,
+      "official_over_zero_beta": 0.9030570959781123
+    },
+    "left_shin": {
+      "zero_beta_length_mm": 406.64637469965993,
+      "official_length_mm": 345.36312926677056,
+      "official_over_zero_beta": 0.8492959749655932
+    },
+    "right_shin": {
+      "zero_beta_length_mm": 411.5126131546228,
+      "official_length_mm": 337.09067540452554,
+      "official_over_zero_beta": 0.8191502875705712
+    },
+    "left_upper_arm": {
+      "zero_beta_length_mm": 267.557231219481,
+      "official_length_mm": 253.73203770630732,
+      "official_over_zero_beta": 0.9483280887227259
+    },
+    "right_upper_arm": {
+      "zero_beta_length_mm": 274.8713654610393,
+      "official_length_mm": 243.82206057715118,
+      "official_over_zero_beta": 0.8870405986749295
+    }
+  },
+  "triangulation": {
+    "mpjpe_mm": 0.0012013416979249191,
+    "max_joint_error_mm": 0.007176916449770704
+  },
+  "max_reference_time_delta_ms": 2.8641516540020007,
+  "source_sha256": {
+    "window": "985d0052b2c66cc2c9aca1726ed2825e24bc81f1e109234c48bd9382ba1cff95",
+    "output": "20ef1d5caa3d4beeaa0c5deb12a9ffd5731befbf43a3a9cc2ac503983854cd37",
+    "detector": "20b0e62892f5958d4509a94cc30869ef1117b4f01115be0c614602f7d7ebebdc",
+    "camera_track": "ff9e538f5e4c2bdee5325f7f9d55285526e644b15ed5014262e691d40c75cc61",
+    "motion": "ceb93565eebec96fe39f00d83a7206e21848ec8a58c2d4d48e5b73d75b5b6607",
+    "neutral_model": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+    "actor_model": "b2a3686c9d6d218ff6822fba411c607a3c8125a70af340f384ce68bebecabe0e"
+  },
+  "templates": {
+    "standard": "neutral_zero_beta",
+    "official": "female"
+  }
+}
