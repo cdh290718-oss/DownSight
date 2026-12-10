@@ -1,0 +1,178 @@
+{
+  "shape": {
+    "frames": 90,
+    "coefficients": 10,
+    "source_body_input_sha256": [
+      "27a016e29775591d02e32e972d5271173bfa0952207e0b15c244b0a0e73d762b",
+      "122438cf20c95c0e40e6d35b6926dd6004b61278bea983296897fe7ab1581bea",
+      "6c3ace4799a68cec055475372c534fa0592ff01a8d7251dda81acae730246378",
+      "37b70a97978d3f724a3b067e8971a49044d4d50a72498dbdd8a66565536bc249",
+      "3118acbe40d207edabc7fe176c0a3865536478d5ece888b58cbbabcccd06ccb6",
+      "03725b489d5d06371f13143b56dc3fc4e27f12a1a99cb4f45bdcea494a43b217",
+      "123771c9277f38ca03671672edcf2728ec5bd05f5e809813285d5d680e1589f3",
+      "e5e395f94e2a1cfeb5067211b3314b935aec4b5695fd04daed9eedc1128d428a",
+      "de6d1fb507548272fa5982cb21c2ebefd86964e5d71a97aef4044d4b1e68ea8c"
+    ],
+    "regularizer_mm_per_beta": 2.0,
+    "abs_beta_cap": 5.0,
+    "max_triangulation_ray_gap_mm": 0.0006997780981876879,
+    "optimizer_nfev": 14,
+    "bone_mae_before_mm": 29.542369717521286,
+    "bone_mae_after_mm": 7.955986218836098,
+    "bones": {
+      "left_hip": {
+        "target_mm": 101.8116959310641,
+        "zero_beta_mm": 112.54831012860427,
+        "fitted_mm": 110.31614844243845
+      },
+      "right_hip": {
+        "target_mm": 106.32384359442713,
+        "zero_beta_mm": 123.49584777174283,
+        "fitted_mm": 117.56502409429177
+      },
+      "spine1": {
+        "target_mm": 93.07567749704141,
+        "zero_beta_mm": 113.34157330288816,
+        "fitted_mm": 98.40501493163325
+      },
+      "left_knee": {
+        "target_mm": 334.3727975179065,
+        "zero_beta_mm": 382.7976413243271,
+        "fitted_mm": 328.1820326110452
+      },
+      "right_knee": {
+        "target_mm": 330.02635076567003,
+        "zero_beta_mm": 365.4543634146689,
+        "fitted_mm": 319.09612001634474
+      },
+      "spine2": {
+        "target_mm": 112.91871315996508,
+        "zero_beta_mm": 132.32467897386053,
+        "fitted_mm": 110.78186809410477
+      },
+      "left_ankle": {
+        "target_mm": 345.3636126709737,
+        "zero_beta_mm": 406.6463735009672,
+        "fitted_mm": 348.52968663602854
+      },
+      "right_ankle": {
+        "target_mm": 337.091105427742,
+        "zero_beta_mm": 411.5127346386116,
+        "fitted_mm": 351.1017578302713
+      },
+      "spine3": {
+        "target_mm": 50.20852094671169,
+        "zero_beta_mm": 60.54846143315633,
+        "fitted_mm": 51.894061151909604
+      },
+      "left_foot": {
+        "target_mm": 110.05991049792362,
+        "zero_beta_mm": 139.9000789579162,
+        "fitted_mm": 112.56239393029867
+      },
+      "right_foot": {
+        "target_mm": 105.18981617346441,
+        "zero_beta_mm": 138.13495825683805,
+        "fitted_mm": 111.52019397577769
+      },
+      "neck": {
+        "target_mm": 175.36131317106538,
+        "zero_beta_mm": 168.60505320049364,
+        "fitted_mm": 169.1095883013429
+      },
+      "left_collar": {
+        "target_mm": 114.20626304265699,
+        "zero_beta_mm": 97.04229277519622,
+        "fitted_mm": 91.68680837466663
+      },
+      "right_collar": {
+        "target_mm": 112.9258472253659,
+        "zero_beta_mm": 97.81296394532454,
+        "fitted_mm": 92.76063963046477
+      },
+      "head": {
+        "target_mm": 133.76970540955318,
+        "zero_beta_mm": 163.67353417779896,
+        "fitted_mm": 143.20690975495688
+      },
+      "left_shoulder": {
+        "target_mm": 91.07972247039015,
+        "zero_beta_mm": 133.37731857450868,
+        "fitted_mm": 102.14443528692811
+      },
+      "right_shoulder": {
+        "target_mm": 95.66292409943492,
+        "zero_beta_mm": 116.39394907896923,
+        "fitted_mm": 87.38086624771199
+      },
+      "left_elbow": {
+        "target_mm": 253.73328376278585,
+        "zero_beta_mm": 267.55725261272045,
+        "fitted_mm": 241.19801041579507
+      },
+      "right_elbow": {
+        "target_mm": 243.82236359694406,
+        "zero_beta_mm": 274.87139584819363,
+        "fitted_mm": 246.65295682567313
+      },
+      "left_wrist": {
+        "target_mm": 209.37798682661628,
+        "zero_beta_mm": 253.0665027986911,
+        "fitted_mm": 210.29962590806818
+      },
+      "right_wrist": {
+        "target_mm": 210.1795391749043,
+        "zero_beta_mm": 249.77924527892839,
+        "fitted_mm": 209.13963535814472
+      }
+    },
+    "shape_sha256": "77791750706ec5ee483110f427a009f79f10b6b2585288c5ac5bd78e05191299"
+  },
+  "body_stage": {
+    "fixed_zero_beta": {
+      "mpjpe_mm": 100.71007424578315,
+      "mean_depth_error_mm": 91.30195847416582
+    },
+    "shared_fitted_beta": {
+      "mpjpe_mm": 14.591942379765467,
+      "mean_depth_error_mm": 5.499246017118244
+    },
+    "preview": {
+      "frame": 216,
+      "path": "outputs/robomocap_22_fit_shape_20261210/robo0216_body_zero_vs_fitted_shape.jpg",
+      "sha256": "5cb99fefc447c6c700096facef5b1c43d31cc013ffa425e59e129e7b900c012c"
+    }
+  },
+  "fitted_beta_bound_hits": 2,
+  "selection_snapshot": {
+    "phase": "v10h_selection",
+    "state": "running",
+    "completed_frames": 23,
+    "expected_frames": 90
+  },
+  "input_archive_code_commit": "9c4e42d1bab3039a46bc1bd87ce17b7330308a5e",
+  "execution_checkout_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "worktree_dirty": true,
+  "completed_receipts": {
+    "shape_fit": 0,
+    "paired_body_stage": 0,
+    "renderer_preview": 0
+  },
+  "actual_commands": {
+    "shape": "<BODY_PYTHON> -Bu runs/2026-12-10_robomocap_22_fit_shape/shape.py <OUTPUT>",
+    "body_stage": "<BODY_PYTHON> -Bu runs/2026-12-10_robomocap_22_fit_shape/body_stage.py <OUTPUT>",
+    "resume": "python3 -Bu runs/2026-12-10_robomocap_22_fit_shape/finish_selection.py <OUTPUT>",
+    "fresh_run": "bash runs/2026-12-10_robomocap_22_fit_shape/run.sh <NEW_OUTPUT>"
+  },
+  "code_sha256": {
+    "supervise.py": "b6ee134752f602a5592370969b9ab1f18184c16120f91ff53d6abff1b1fab078",
+    "fit_clip.py": "e8ac6c5ae23d5fae1c8af02527291293b02151bf7527dfb37f4cabdeffd1dbe7",
+    "render_raw.py": "192814816a08ebdb65fe6c318df241bcf069f1bd093832416bd8f3f34552df58",
+    "finish_selection.py": "b8bfce2322a9edcc67ead7ca2b9bd6501c8d45b6a6ac5abc80f165038e5d90ce",
+    "verify.py": "d001e19678f4a7b09e4b2b2cc719fbd96ceaea540678f59fe106d22732ba9349",
+    "run.sh": "d2d9a20d412923c78ecb9f1d389221793b274929a0776462f084587361dbef8d",
+    "body_stage.py": "e50d91e91ef2cfc7d7dd86546880af2a3c9a06064abc52b51aebe3ebfa33aab1",
+    "shape.py": "6dba375cdbc9aa6b9900671cf81c0bc83fda989d9d19d08e896581668a4802c8",
+    "select_frame.py": "7fcd76f395330360337f88608fe0629b02cf5a4241498ed039b0e9e601e10a1a"
+  }
+}
