@@ -1,0 +1,193 @@
+{
+  "original_baseline": "f9abb075b40a9eaf3a2ff38661b01f7b4f57e5c9",
+  "training_preflight": "49641cab0f34ceadeff322598f64d53915b66328",
+  "worktree": {
+    "revision": "4c427579a03f017324cc2ed905f6550b7b67620d",
+    "worktree_dirty": true
+  },
+  "launch": "python3 -Bu runs/2026-12-10_robomocap_official22_in_frame/run.py outputs/robomocap_official22_in_frame_20261210",
+  "score_command": "<BODY_PYTHON> -Bu runs/2026-12-10_robomocap_official22_in_frame/score.py outputs/robomocap_official22_in_frame_20261210 --training-preflight outputs/robomocap_sapiens2_22_preflight_20261210 --skip-frame 216",
+  "score_exit_status": 0,
+  "selection": {
+    "early_4": {
+      "returncode": 0,
+      "seconds": 67.14107055589557
+    },
+    "early_0": {
+      "returncode": 0,
+      "seconds": 66.62688218802214
+    },
+    "select_5_1": {
+      "returncode": 0,
+      "seconds": 280.04741221293807
+    },
+    "early_1": {
+      "returncode": 0,
+      "seconds": 68.20917132496834
+    },
+    "hands": {
+      "returncode": 0,
+      "seconds": 100.53478044643998
+    },
+    "early_6": {
+      "returncode": 0,
+      "seconds": 66.97609114646912
+    },
+    "early_5": {
+      "returncode": 0,
+      "seconds": 69.00443544238806
+    },
+    "select_1_1": {
+      "returncode": 0,
+      "seconds": 74.27517405897379
+    },
+    "select_8_0": {
+      "returncode": 0,
+      "seconds": 72.14022994041443
+    },
+    "early_8": {
+      "returncode": 0,
+      "seconds": 69.12037552148104
+    },
+    "select_6_1": {
+      "returncode": -15,
+      "seconds": 1211.9517688453197
+    },
+    "select_7_1": {
+      "returncode": 0,
+      "seconds": 76.98832048848271
+    },
+    "select_4_0": {
+      "returncode": 0,
+      "seconds": 72.9595617800951
+    },
+    "body_7": {
+      "returncode": 0,
+      "seconds": 135.04073616862297
+    },
+    "select_1_0": {
+      "returncode": 0,
+      "seconds": 75.52179064229131
+    },
+    "select_2_0": {
+      "returncode": 0,
+      "seconds": 73.87145271152258
+    },
+    "body_4": {
+      "returncode": 0,
+      "seconds": 134.09390519186854
+    },
+    "prepare": {
+      "returncode": 0,
+      "seconds": 3.2142066918313503
+    },
+    "seed": {
+      "returncode": 0,
+      "seconds": 14.848883777856827
+    },
+    "select_5_0": {
+      "returncode": 0,
+      "seconds": 234.9193398207426
+    },
+    "select_8_1": {
+      "returncode": 0,
+      "seconds": 181.4090457484126
+    },
+    "select_0_0": {
+      "returncode": 0,
+      "seconds": 253.64788142219186
+    },
+    "select_2_1": {
+      "returncode": 0,
+      "seconds": 73.6290852651
+    },
+    "select_3_0": {
+      "returncode": 0,
+      "seconds": 72.35933519527316
+    },
+    "early_2": {
+      "returncode": 0,
+      "seconds": 68.96839631721377
+    },
+    "body_6": {
+      "returncode": 0,
+      "seconds": 136.3970890082419
+    },
+    "body_8": {
+      "returncode": 0,
+      "seconds": 138.7466062270105
+    },
+    "early_3": {
+      "returncode": 0,
+      "seconds": 69.1733965203166
+    },
+    "release": {
+      "returncode": 0,
+      "seconds": 0.1329990178346634
+    },
+    "body_0": {
+      "returncode": 0,
+      "seconds": 136.8482544720173
+    },
+    "body_5": {
+      "returncode": 0,
+      "seconds": 135.0584366992116
+    },
+    "select_7_0": {
+      "returncode": 0,
+      "seconds": 165.474495254457
+    },
+    "early_7": {
+      "returncode": 0,
+      "seconds": 65.94674703851342
+    },
+    "select_0_1": {
+      "returncode": 0,
+      "seconds": 154.93567199259996
+    },
+    "select_3_1": {
+      "returncode": 0,
+      "seconds": 73.14839236438274
+    },
+    "body_1": {
+      "returncode": 0,
+      "seconds": 136.71899695321918
+    },
+    "body_2": {
+      "returncode": 0,
+      "seconds": 137.61834483593702
+    },
+    "select_6_0": {
+      "returncode": 0,
+      "seconds": 329.20360081642866
+    },
+    "select_4_1": {
+      "returncode": 0,
+      "seconds": 76.44438147172332
+    },
+    "body_3": {
+      "returncode": 0,
+      "seconds": 134.07872569188476
+    }
+  },
+  "final_paired_count": 89,
+  "skipped_frame": 216,
+  "reason": "Operator requested omitting frame 216. The standard and auxiliary frame 216 selection processes were stopped.",
+  "partial_shard_6_1": {
+    "completed_before_cancel": [
+      210,
+      212,
+      214
+    ],
+    "independently_selected": [
+      218
+    ]
+  },
+  "body_score_exit_statuses": [
+    1,
+    0
+  ],
+  "body_score_retry_reason": "Isolate the module name to resolve an import conflict.",
+  "auxiliary_216_exit_status": 143,
+  "auxiliary_218_exit_status": 0
+}
