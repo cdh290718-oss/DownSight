@@ -1,0 +1,40 @@
+{
+  "publish_base": "61353053abc3a1a846fe8646df37a6b7d741d476",
+  "working_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "dirty_at_execution": true,
+  "cwd": "<WORKSPACE>",
+  "interpreter": "<BODY_PYTHON> from existing model_paths.json",
+  "stdout": [
+    "WARNING: You are using a SMPL model, with only 10 shape coefficients.",
+    "Checked 90 frames. Mode: render."
+  ],
+  "execution": [
+    {
+      "command": "bash runs/2026-12-10_robomocap_arm_temporal/run.sh outputs/robomocap_arm_temporal_scan_20261210",
+      "exit_status": 1,
+      "failure": "ValueError: matmul input core dimension differs (size 3 is different from 15) in batched finger fallback transpose. Replaced .T with swapaxes(-1, -2)."
+    },
+    {
+      "command": "bash runs/2026-12-10_robomocap_arm_temporal/run.sh outputs/robomocap_arm_temporal_scan_retry_20261210",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-10_robomocap_arm_temporal/run.sh outputs/robomocap_arm_temporal_swing_scan_20261210",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-10_robomocap_arm_temporal/run.sh outputs/robomocap_arm_temporal_wrist_scan_20261210",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-10_robomocap_arm_temporal/run.sh outputs/robomocap_arm_temporal_20261210 --render stable_35ms_wrist_90ms",
+      "exit_status": 0
+    }
+  ],
+  "reduced_workspace_log": "Environment paths are replaced by placeholders. Removed the informational MMCV deprecation notice.",
+  "assets": "Requires developer access to the archived RoboMoCap outputs and licensed SMPL-X model files.",
+  "code_sha256": {
+    "experiment.py": "725434ec4b22b02af3bc9b8e6efad446f406f4252fa1d7768674398eeca5f419",
+    "run.sh": "4bc2fd58fd36db4a3f0bb60bc3c3e18571cf6ea8e226584197a157924c641d81"
+  }
+}
