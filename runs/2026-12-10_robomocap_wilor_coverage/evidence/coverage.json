@@ -1,0 +1,4976 @@
+{
+  "command": "python -B runs/2026-12-10_robomocap_wilor_coverage/audit.py",
+  "exit_status": 0,
+  "own_inference": {
+    "archive": "robomocap_10h_3s_20261208",
+    "hands_log_sha256": "de677af542392924231b61c34c69c3c935ed08dae9f060c721735a58ad716278",
+    "mapped_frames": 90,
+    "total_model_outputs": 100,
+    "hands": [
+      52,
+      48
+    ],
+    "frames_by_hand_count": {
+      "1": 50,
+      "2": 25,
+      "0": 15
+    },
+    "boxes": {
+      "matched": 124,
+      "far from wrists": 35,
+      "ambiguous wrists": 5
+    },
+    "frames_with_no_boxes": 10,
+    "status_on_matched": {
+      "unresolved": 73,
+      "refined": 1,
+      "repaired": 1
+    }
+  },
+  "official_22_projection_input": {
+    "archive": "robomocap_v10h_official22_full_20261209",
+    "hands_log_sha256": "328df7a54ef014410d22a2945853d37ecc9c12866c06ec4b8d3f65d26902aea5",
+    "mapped_frames": 90,
+    "total_model_outputs": 94,
+    "hands": [
+      63,
+      31
+    ],
+    "frames_by_hand_count": {
+      "0": 14,
+      "1": 58,
+      "2": 18
+    },
+    "boxes": {
+      "far from wrists": 48,
+      "matched": 115,
+      "ambiguous wrists": 4
+    },
+    "frames_with_no_boxes": 10,
+    "status_on_matched": {
+      "v8h_selected": 60,
+      "unresolved": 4,
+      "refined": 10,
+      "repaired": 2
+    }
+  },
+  "wrist_analysis": {
+    "verified_pose_sha256": "42a4d6a73f4c1cf83bcbb657a1cb91d3106708a214ae06e15b46734cd5d6f0ac",
+    "source_geometry_sha256": "47806af5887c0b824e7e2e84a01e1136175fe89bf8fbac60e511476267f3be82",
+    "sides": [
+      "left",
+      "right"
+    ],
+    "wrist_and_finger_poses_written_only_on_matches": true,
+    "frames_narrowed_more_than_25_percent": [
+      0,
+      59,
+      57
+    ],
+    "matched_wrists_above_100_deg": [
+      48,
+      39
+    ],
+    "adjacent_match_switches": [
+      29,
+      23
+    ],
+    "match_switch_wrist_rotation_median_deg": [
+      155.49704586736533,
+      167.21871786065137
+    ],
+    "example": {
+      "frame": 162,
+      "clip_s": 0.43335,
+      "dataset_s": 5.43882484834604,
+      "matched": [
+        "left",
+        "right"
+      ],
+      "status": "unresolved",
+      "torso_mm": {
+        "raw": [
+          115.3832300845658,
+          141.28959181500832
+        ],
+        "final": [
+          111.84588287248039,
+          143.1762174720124
+        ],
+        "official_shape_same_pose": [
+          108.67155774673752,
+          113.06171988270175
+        ],
+        "official": [
+          97.71239897219988,
+          129.21230920068163
+        ]
+      },
+      "pitch_deg": {
+        "before_hand": [
+          2.8435553027286344,
+          -18.17022133123243
+        ],
+        "raw": [
+          2.8435584749632548,
+          -18.17022092141058
+        ],
+        "final": [
+          -0.33703784406439646,
+          -23.083743905945468
+        ],
+        "official": [
+          -2.352145830690934,
+          -3.559808809305705
+        ]
+      },
+      "wrist_deg": {
+        "body_before_hand": [
+          0.0,
+          0.0
+        ],
+        "v10h": [
+          122.6993179321289,
+          113.83280944824219
+        ],
+        "filter_45ms": [
+          165.45852661132812,
+          55.863094329833984
+        ],
+        "torso": [
+          164.90554809570312,
+          55.83198928833008
+        ],
+        "standing": [
+          164.90554809570312,
+          55.83198928833008
+        ],
+        "final": [
+          177.66635131835938,
+          56.362770080566406
+        ]
+      },
+      "wrist_min_mm": {
+        "before_hand": [
+          45.65659151118775,
+          44.891096172785886
+        ],
+        "raw": [
+          28.44751145087397,
+          35.59047190428424
+        ],
+        "final": [
+          15.394101745807738,
+          47.023411070833895
+        ],
+        "diagnostic_wrist_zero": [
+          45.821934274058165,
+          44.91070184649633
+        ]
+      },
+      "knee_deg": {
+        "raw": [
+          164.8836796925027,
+          161.69897313843552
+        ],
+        "final": [
+          163.19462889190976,
+          158.8991445427135
+        ],
+        "official": [
+          166.79156494140625,
+          167.268310546875
+        ]
+      }
+    }
+  },
+  "own_frames": [
+    {
+      "key": "robo0149",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.32557186484336853,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "a857451821fd27f73a6b05038227ccb9c534f8502f1c131e87b17315ea4c79fc"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        88.9009780883789,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0150",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.2592174708843231,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "0ccd540e1049451077018ee4a396bd0e9d3336d6e2dcfe68fa14078e3cfe239d"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        164.0492706298828,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0151",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.22361578047275543,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "bc863edd965aa1be3b8ff57d4a86bf2904bf52bcd5c2d633d30778c9232dd3f2"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        40.25896453857422
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0152",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.5113009214401245,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "9c82d656bac5a8eadb8f576c0f0ecfc1ac47a2b47cacdf20bdd13bc55ed8c4a7"
+        },
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.6221055388450623,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "d8f41e7350ecee9439f258a5724f630b29c5a0675fea66bafb7643334d6e9afe"
+        }
+      },
+      "detections": {
+        "ambiguous wrists": 1,
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        170.8188934326172,
+        166.48719787597656
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0153",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.4261307418346405,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "fe9487f28c53727dee5659efecabf7b75f42e6e6c2042bc9aef900527b6b91b2"
+        },
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.2617829442024231,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "97f9ea8635a1b8ca0f73e5c31e6a2dac81bde20fc07f0f0bf71ead4e91134a11"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        168.6795654296875,
+        159.91827392578125
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0154",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0155",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.387549489736557,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "7f969920e0e08f4ae1dee7372e3908601b7184a4f936ac46349fcda9be468d27"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        176.9146728515625,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0156",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.560532808303833,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "258acd17417ab688372b355aeb9be24dad8d2a3a06cd907b71e16e3f89461413"
+        }
+      },
+      "detections": {
+        "ambiguous wrists": 1,
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        178.66954040527344,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0157",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.24779874086380005,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "f092fcb4b8dd1f9075470a1d7945340329d16232d48f148160eeb3820f701800"
+        },
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.41830265522003174,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "7f47bc886c6d51dba344711727ef68e8243933a6c806d4abf570b28ce9f7bfbc"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        162.15219116210938,
+        166.22142028808594
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0158",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.41160693764686584,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "f034de15183e0249f7016f63467830015e9db690a069d174f1980006c4d0f5e6"
+        },
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.519205629825592,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "6d7f067ca4f8e408191a8ac3610a5080d973c75a668630eeb387f200e2509d42"
+        }
+      },
+      "detections": {
+        "ambiguous wrists": 1,
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        147.38719177246094,
+        173.14959716796875
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0159",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.5283468961715698,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "c50a3fcca0ab974bb448ba0a228f22f342a12613a228c7bc631e7e545f14ac4a"
+        },
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.4578510522842407,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "9993724360e93df68aeb108d25b984a4883a636d5be970d9a24c704239ee9003"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        155.733642578125,
+        160.5718231201172
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0160",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3069327473640442,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "f8c6ad382f407ae01b8c3ab2cfe86f2e7451a70f234a4d7abd784ae6d4128173"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        168.7727813720703,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0161",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.5362971425056458,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "4c149202555a28d25cbe2607cbadee78a5cc636f3f54fac98c1892ce88acc3d1"
+        },
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.4840349853038788,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "55dd8097dc91e7211142dcca88456734e0b31f24c624b70b0dd928045fb9e700"
+        }
+      },
+      "detections": {
+        "matched": 3
+      },
+      "raw_wrist_deg": [
+        141.36143493652344,
+        156.36349487304688
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0162",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.5379307270050049,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "ef11dca427a7a13106ed515d8c4e934b5780d8f288f173ab5ad00614102a58f7"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.24895717203617096,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "2f1a4b56f1651b88a5d6dd4dc1c85f7dc905eace71174d42cea3e0d6feeed4f7"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        122.6993179321289,
+        113.83280944824219
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0163",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3535788953304291,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "a07c824411f6326910a983affc29a8c1eb866c000d44e3e02a701e9b88e4a7d8"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        151.72389221191406,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0164",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3718384802341461,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "3b9b50c258cf2ba58226daebab4f3b5bb597bbd324208a61f4f0a23e5bb12922"
+        }
+      },
+      "detections": {
+        "far from wrists": 1,
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        151.91793823242188,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0165",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.4098092317581177,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "082d622cedf49877ab641d43242b61f85198cc0963d3be8408bb04221cd551dc"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        166.56423950195312,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0166",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.2755298316478729,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "bed719187bfe6397aed9f83eca1dfc84069a3c786664ddbbebdae15798a31946"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        172.7281494140625,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0167",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.27200961112976074,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "eefc30bbb9ae784b4a3e934a20c266892d56f52cd4ca02ed57900a7c81e2f504"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        165.9862060546875,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0168",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.5373902320861816,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "0d000b09fe4c1e40cafc32c2a436fe70d5410827885b08468fd717e9ebef7111"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        170.28863525390625,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0169",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.35907241702079773,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "8a6b00a805d6dee7fa94b4576ff3b18d379247779c668a600fecf01e2401cd30"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        163.05311584472656,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0170",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.4499008357524872,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "9b0e91455a121e359662aab140e81daa9895489d2cf158a228cd9f81c00cd69e"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        153.1942901611328,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0171",
+      "status": "refined",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.3166479170322418,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "d086ceddcf08a6b015f2c54b71a91e2acb8c7b8f4dec0728fa0e0e6fb841c868"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        98.1173324584961,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0172",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.2785530090332031,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "9e3250ebacf80e1b4df263e6a8fbd3210bdfe5890dd91e6541f37bcbfe195901"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        155.00999450683594,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0173",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0174",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.28916245698928833,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "aaa970a80dc38d389e8482609da0f6a7823ea93db2da92d287c7f7a82a1e63e6"
+        }
+      },
+      "detections": {
+        "far from wrists": 1,
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        176.94093322753906,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0175",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.2435404360294342,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "8127b251588619b98a5b6721b986c28687f0a977cfd8b77341e249de13470d1a"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        151.5641326904297
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0176",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.31479784846305847,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "dcdd8272b0037095682837f540e249d3ba50314ca937922848f081812dfc77ac"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.2434912919998169,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "3ccf0543a3b9c11aba6b9d37212ca0d799b9e997fc09521950d7ffba2ead8f81"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        153.38331604003906,
+        106.03327941894531
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0177",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.23417538404464722,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "2761f3a0a1d3f5da6b183f62f197bda9790518c3b4a9ff0e101ef461de7b73d7"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.24229596555233002,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "1eb74b55be590e132f62b9df22ee167857545b15af50b4efa51e4b155ef026e1"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        165.2232666015625,
+        106.69988250732422
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0178",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3060906231403351,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "3f13eb9ef47330d8701a202d4b602d43a8822a6a429586a68e682035689fa1c5"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.3197338283061981,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "e3de53300d98342913addcdaf77f26539b2b322f98ada84cf2ca944306fd7cdf"
+        }
+      },
+      "detections": {
+        "matched": 3
+      },
+      "raw_wrist_deg": [
+        172.08493041992188,
+        171.31764221191406
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0179",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.3895220458507538,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "56ee50c651c05864442e871a9fe36bd293ef5fb6c92f1526b0edbc1b5ab86829"
+        }
+      },
+      "detections": {
+        "matched": 3
+      },
+      "raw_wrist_deg": [
+        0.0,
+        171.7528076171875
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0180",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {
+        "far from wrists": 2
+      },
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0181",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.6537394523620605,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "87077f4531fd03e7dbbfbad6159c3e1876adf5110fb8875836b75021c8dc7171"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        172.53257751464844
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0182",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.4496079087257385,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "06a40c9235fd1f82fd92675c38137aff7ea54ef0d2e5318633f0a9c9e3bfde66"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.5431337952613831,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "2230c400a2c6515556b2fe197f9b2971485b5cabaa0ab014a75733dec91d5278"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        175.4374237060547,
+        174.493408203125
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0183",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.6626812815666199,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "b453a112574b98b5067fc909fe676f73ac72c73c722f0e4df488b4d0e24cf1be"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        169.81283569335938
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0184",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.4563933312892914,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "53c3703f70974198324ae3527b79f67b05fe13e3c183a6176d710fe18fdf7554"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        164.48416137695312,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0185",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.33219704031944275,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "6531097e6738708eb175ed860c02d4702d03205a2b5b420bac263f7de02d9424"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.6184725165367126,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "097496c694d2bda8e0abc0d247282a5722e5ea1120379e389685f6caf7963586"
+        }
+      },
+      "detections": {
+        "matched": 3
+      },
+      "raw_wrist_deg": [
+        176.55523681640625,
+        169.53025817871094
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0186",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.5231757164001465,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "a9b0365ad91e05268fbb5fff38da2294cf6212f9a38edc15ac590b69e8a06259"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        168.59349060058594
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0187",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.295065701007843,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "3b78ea66b7df1fbd1e9534f34725eb1a77614b273ff11c6dfbf2d60b874d9269"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.6175775527954102,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "b7f9e32fa9e538bca00aea95b635b10c9e89fe7a6f04b9b395c58b59258cc9c9"
+        }
+      },
+      "detections": {
+        "matched": 3
+      },
+      "raw_wrist_deg": [
+        156.3096466064453,
+        172.8730010986328
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0188",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.2961932122707367,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "d5c7a32b294b3dd57f031a2438c74217614e5dac4010f06f56a3b0e3bd034cac"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.29867494106292725,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "e02e07cccc564ff8ad7c30cb4974171a9a89c625d204ad2868d58f8875106768"
+        }
+      },
+      "detections": {
+        "matched": 3
+      },
+      "raw_wrist_deg": [
+        176.05584716796875,
+        175.01319885253906
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0189",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.4478912055492401,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "e8152e1424b795e0b25d12b78a79f6d76b8c16428706dcc94a3ff3891f74923c"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        165.65609741210938,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0190",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.2106815129518509,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "18eb216e7feda5740112c123a95bc946018f95d3b7d0d3b162068d93e1d2b1d8"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.4135555922985077,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "8a962479eeb769c67c4ddc5974b5dec729dcdf91d3fbb3b8b755ec7697a4459c"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        153.110107421875,
+        178.34397888183594
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0191",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {
+        "far from wrists": 2
+      },
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0192",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.2355179339647293,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "eea95dc207921cb70645dc8b556f01059fd6549b69b7b9be26f2104a2cd8e472"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        153.9470977783203,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0193",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3391038179397583,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "1d31dbfb302cca62ceed685799844237e9827bbbae8331b46bcef4134b95e6ef"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.30758941173553467,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "9fa25a8bd6e19713d0c8b0e57ed8e5ef3f50eec7fd88a41a542c4536f66343c3"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        159.90968322753906,
+        156.65643310546875
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0194",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.5895121097564697,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "7f635eec9367b496a391ac5fbb160b8f33342313bc4214e440262edba0fccc47"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.2708700895309448,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "0da85bdb9d394c5a1abb79e714343c5a4ec1e79fe0e7da0cfbb97bec57363195"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        151.81710815429688,
+        165.72999572753906
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0195",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.369615763425827,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "ab552edc2c8575cabe418bde5cf1ff60250f9d23dddaa9b1277e8a52912a3e4d"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        159.380859375,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0196",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.4823911190032959,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "bbf6681a396ca0ce39af7245e6f55a511bb2b856b8bd159c9dab835af4ba00d8"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        154.6771240234375,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0197",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3163570761680603,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "9337c4890eb6c0231ca83be89cad9348b673bc06dc0701777a2bbbd87087cb43"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        149.13746643066406,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0198",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3997482359409332,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "c174e2de06df12763576f7692071014bba2d4fe5c92db2bf724906175068a23b"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.5919561982154846,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "a399841b4e4ca1a87d596d9cc6e15831b3636492a84fa4783c1abbedc169e1f0"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        152.265625,
+        169.22735595703125
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0199",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3829636871814728,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "329181924ec6e0b0c221dca51d152599e9a5e7777e47c65522165010d2535334"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.4887722134590149,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "283ac5450bea292eec44d315d5390b9af511482094d906897baffceffd6e07e4"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        116.2183837890625,
+        166.07577514648438
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0200",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.21077552437782288,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "c05eba3a670ade5fe9710fda67b58bc03ad29d6c145569f73b96aea988a37869"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        0.0,
+        167.5357208251953
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0201",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.4596502184867859,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "62fb183e5cf96fbc9a117cfe24641e171ac0e1ab158abf72c18199154c77df35"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        164.74940490722656
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0202",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.20426695048809052,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "9c1aeaf4242fad774f6535889e91f55dd7235d2e4c4d519229c32d529d7365d6"
+        }
+      },
+      "detections": {
+        "far from wrists": 1,
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        156.57492065429688
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0203",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.29108676314353943,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "5ae602de35cebcc87382c0d7b9aec9c948abc20a4a10ddf6a40c4ef1b5263b92"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        162.2838134765625
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0204",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.26968079805374146,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "90c6107e45100530d07e04c4b2958a0859829a924d7dbce7d0d6ec7f82341ccc"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        163.76080322265625
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0205",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.48884183168411255,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "ca20e16cb68fa91a6b877661c21d388d505277fa2e098f42bed9bf7c2fb5880e"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.35119104385375977,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "b324e022fb22c73e132d805f18a5b91b9ab44a1fc7835fb2e4efc21f0595dadf"
+        }
+      },
+      "detections": {
+        "ambiguous wrists": 1,
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        148.86471557617188,
+        167.21871948242188
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0206",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.23816147446632385,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "1c57c4c3d2e38da66c7330b3a3ba1095b5c1a0521152cbe6a4efbee41a8d01eb"
+        }
+      },
+      "detections": {
+        "ambiguous wrists": 1,
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        175.15737915039062,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0207",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {},
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0208",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {},
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0209",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.28819239139556885,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "2838d88318225d47aacaa203f991ccf07b787292a5a3801379911f9f8b4244b0"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.23578184843063354,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "89c614ba4a93ec595f9f566d5f29000745c0665d6d1be0c8e91cfe37045b5935"
+        }
+      },
+      "detections": {
+        "far from wrists": 1,
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        127.22834777832031,
+        172.3837432861328
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0210",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {},
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0211",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {},
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0212",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {},
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0213",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {},
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0214",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.28056246042251587,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "b7a0dd48e0922533cbdc32b92d08503106054db084dd2924963146c351898249"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        155.49703979492188,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0215",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.43328583240509033,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "6cfb033d87d070a51bac46dc0f95df722be996918cb5cd91a3b4c85cb961af26"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        144.5006103515625,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0216",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.4855797588825226,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "d721c2ea29ac78a5be733daeac10615a07a1180b1f70ba44df4db06536e73580"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        125.07203674316406,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0217",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.415015310049057,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "24417e2338001baeda8090052b2e22d1e98586dd6e64e8dfda7b2290e9e6c17d"
+        },
+        "right": {
+          "eye": "right",
+          "view": "wide",
+          "score": 0.29597312211990356,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "137edef131888fd6265c8b6b8700e937f8340ed2429affde6cc37501d54abd27"
+        }
+      },
+      "detections": {
+        "matched": 3
+      },
+      "raw_wrist_deg": [
+        49.212825775146484,
+        111.30827331542969
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0218",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.21510650217533112,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "c164517fd4a2327a877c726fd8e7b4b1b751828d500835d574f6ed968dfc8a21"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        87.0909194946289
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0219",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.48866772651672363,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "d0021ee4ad33c67cfa22aa4895d3f6572035b0aad5fb34d98d61952005e4a1af"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        0.0,
+        28.151046752929688
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0220",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "wide",
+          "score": 0.5045786499977112,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "f32f0c9c272613a526f4d66cf2080491b4cf3b357c5384f597889e51e356ef95"
+        }
+      },
+      "detections": {
+        "matched": 3,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        50.980995178222656
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0221",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "wide",
+          "score": 0.4368835985660553,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "5e67aa1a4432f04475380dc0d9f855336dacf53fd5ac7939c3f35217a0c55586"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 2
+      },
+      "raw_wrist_deg": [
+        0.0,
+        5.51337194442749
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0222",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.6539146304130554,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "fab2910f13e43add67f3a7ca2a3ac5c80943a6c7ddb17bbd2405d494a1e9677d"
+        }
+      },
+      "detections": {
+        "matched": 2
+      },
+      "raw_wrist_deg": [
+        0.0,
+        6.82764196395874
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0223",
+      "status": "repaired",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.5725197792053223,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "cf5d22ada68f7c612c6f8deb5e43d1a3f2834ca22e86ef11c8f164134bd3af72"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 2
+      },
+      "raw_wrist_deg": [
+        0.0,
+        9.344890594482422
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0224",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.21339502930641174,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "66a9606138de772692377a455c736c9b6073b6badb5c29846142367be060ddea"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 2
+      },
+      "raw_wrist_deg": [
+        0.0,
+        8.429853439331055
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0225",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.2522418797016144,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "e9344f549d941f578a20b24b0b3bf763fa66a8315874672cdaa5603bdee604e2"
+        },
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.4844244718551636,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "8bf85c1e5f49dabecaed0dea0ad822be376b999245581248ebe9a88d8943066a"
+        }
+      },
+      "detections": {
+        "matched": 3,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        86.71510314941406,
+        118.98041534423828
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0226",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "wide",
+          "score": 0.20291729271411896,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "40f25ed432104e72d455f97e83cca3eec0126bb8f658bc3b09623f286f21fc32"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 3
+      },
+      "raw_wrist_deg": [
+        0.0,
+        122.54021453857422
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0227",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.542056679725647,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "c822a4f3240eca76b99c97187e9f09585bd4be6eda49aa492e014f0489dd6cc5"
+        },
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.28183841705322266,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "fe50d9fd88bed85760d82011acab4886a48f779e489495fae3bfe3aa2bd6b6d5"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        119.22126007080078,
+        111.11656188964844
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0228",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.30033278465270996,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "fea243c32e55f8b3507d85faa644f0387afeb934f344cd75d51207f0a41c6e65"
+        },
+        "right": {
+          "eye": "right",
+          "view": "wide",
+          "score": 0.24652107059955597,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "f5915ac4c1afbbb6fabe6f50bfd12db51cc33cea171fcae148c8b62aeaf89e82"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        167.56614685058594,
+        117.84929656982422
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0229",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.4149725139141083,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "cc121a7c5edc615f2cd97f3835c0fb6ca10a02e6e979c9d2d6e9c99b4132cb15"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        83.14356231689453
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0230",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.30701330304145813,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "b962c4e01cc2b848d3a15effca51933ff6c4e129dc4d2bac49b71090783dad4a"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        126.75221252441406,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0231",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {},
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0232",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0233",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {},
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0234",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {},
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0235",
+      "status": "unresolved",
+      "hands": {},
+      "detections": {},
+      "raw_wrist_deg": [
+        0.0,
+        0.0
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ]
+    },
+    {
+      "key": "robo0236",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.31984615325927734,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "79f06a496496ae7310109069a0483497d6a973c12728c6bdc1549a556f8fb0e8"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        171.9776153564453
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0237",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.37254568934440613,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "b6d8bbffce1ee3adb12877760a62173c65a2e7b3f8f9cfaedb9e23cc23e18d67"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        166.5382080078125
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "key": "robo0238",
+      "status": "unresolved",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.29385265707969666,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "a9fe77caa9fda3b64f7a7204ee6823666bdd79945da8a85a2aace909f029bd0e"
+        }
+      },
+      "detections": {
+        "matched": 1
+      },
+      "raw_wrist_deg": [
+        0.0,
+        179.56822204589844
+      ],
+      "wrist_narrowed_25_percent": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ]
+    }
+  ],
+  "official_22_frames": [
+    {
+      "key": "robo0149",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0150",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.5542264580726624,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "4789f2e66730cae31ee2c427fa74e25340f15f3071bd570feacdf3c45b1605cb"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0151",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3665492534637451,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "e15bb98909805cb43bb995e2ab86e507f7c233540f124bff6271de67464ec2ce"
+        },
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.3445022702217102,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "9e4107164dbef0bd38f8905b4bbd80c3e4b671c6209a064dead9b2fac3bd1681"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0152",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.46830421686172485,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "ccdb008d2f2a5df8d267d2acce8d53dddb915fca6a2165395755e6bbe33e3e07"
+        },
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.5587021708488464,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "e2e81335d871ac8ac8e647291dd97be14cc144e1ecf973e7d2c7057ddb1cab1f"
+        }
+      },
+      "detections": {
+        "ambiguous wrists": 1,
+        "matched": 3
+      }
+    },
+    {
+      "key": "robo0153",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.49038586020469666,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "def3b07f49727c6dbc9be72806a10b16a745b37bef994e92da3299316ae0cf8d"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0154",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.4101465344429016,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "b8dc45f76bf89660334bf459b5ced9761c6db8dd3ae313c997ec61b9d3fdd81e"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0155",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.649668276309967,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "1f4cd9620592b78c96996609ad6ad25ca03765c511d4422be9275a3c05ba9beb"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0156",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.578345775604248,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "22d62c78e064c510511cc2be22730f940c555312fa89b1d9cfb00990bb39bf03"
+        }
+      },
+      "detections": {
+        "ambiguous wrists": 1,
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0157",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.36231574416160583,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "93227e1f42e99f84ede57861d5bbe8550fbb38aef141c544dfdd7c3e9fb82609"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0158",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.42729315161705017,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "2602e8f5767dde571125398a6616c6b6f6090d28adf042c13316d88cf4c333e9"
+        },
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.24163644015789032,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "16deef9bfefebb19409518aaff32f58db6ff2f712bc599c4e0f81b0de6608109"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0159",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.4148978888988495,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "99b311249453a2ac4e74e2e71947fb1f707d1305f0f0b3beccf24db231dcecd5"
+        },
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.35079479217529297,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "654f6729d205dd966e03df0acfccadac7cb2aa86404386a221c103d57006c1bf"
+        }
+      },
+      "detections": {
+        "matched": 3
+      }
+    },
+    {
+      "key": "robo0160",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.5276339650154114,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "9584eddbb286c5b81dee49b9a4dcb8bdaf53828af152a8535420177f7837c911"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0161",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.6106447577476501,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "3811079fa6a6e13c19f81846705b089f58112c976b0ddc887567dce67b4ea935"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.400816410779953,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "63f8a111712a516315b83ad3aa4031ebcd945afed66bc47ed346c19fd1f714ee"
+        }
+      },
+      "detections": {
+        "matched": 3
+      }
+    },
+    {
+      "key": "robo0162",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.35449182987213135,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "15cdf77779fbdbee50e7e6ce44a9a4310b7e5f0d555770e05f3ad35935eeb9b2"
+        },
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.26674386858940125,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "62b4b4bdcee2910628ec7952670c0bb6ac7e34a4d913b3b04c7e8b6f1db89033"
+        }
+      },
+      "detections": {
+        "matched": 3
+      }
+    },
+    {
+      "key": "robo0163",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.5087880492210388,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "5ddde3925de962630372b5211816dc20e4548ab2518351dc308145dd50d13115"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0164",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0165",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.34479421377182007,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "66d1e5d844ff9569070d4d8198738247e65e40523b2d420917997c8311d5a683"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0166",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.4054332375526428,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "c07ef937cd69bce5e6f2bd75dd0955457717517f28f9072a9567f6704c6f2733"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0167",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.39563605189323425,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "67d29a611c625b8ccf93ec398ddb5238f89a0466b66e7d530026860f10dfe55c"
+        }
+      },
+      "detections": {
+        "far from wrists": 1,
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0168",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.38470613956451416,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "bdd9585eea0a0687b13e20aabdb9af96e68c412fafed2e39a219a92793fec589"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0169",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {}
+    },
+    {
+      "key": "robo0170",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.491081565618515,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "4c4a661431e33ce6886d00ffbb11386b1db809a3d8c8bffe7942f05e60d37ab7"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.5908781886100769,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "b96ce626be52fb7d57bdd8d681575c8e75fcaf5e66d6700323cd8b95407fa3dc"
+        }
+      },
+      "detections": {
+        "matched": 3
+      }
+    },
+    {
+      "key": "robo0171",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.2420210987329483,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "66e045a953aa4e8ed4bdeb888b076317832fb1bbbc8dd23bd919156aada38a94"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0172",
+      "status": "refined",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.3098551332950592,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "7c4826d706b75bdd31b97f8b4856ea34008b788513238019a88d1084490cc760"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0173",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.3295811712741852,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "c5ee4f31abaf147eaa2ee950e05424486e19fd27eb50815b86469ce80fbe32cd"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0174",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.2982184588909149,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "1c69d19f24c25c985c3a32862d044127992b2530f297c1d082fbb8f3769bc94a"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0175",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.33003365993499756,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "93c5ef6a3b62b9496950c1e78e149b111d115e8e925323ecbd27c951a3ab1e3c"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.35642990469932556,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "177b289deb6fc769c610c931ec8cc6c22d70bc17dd14cbc8840de02d637eda11"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0176",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.37354496121406555,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "0877dbe31e63eba8a0b9d898a876a43000029cf186b81b341260d702eb3135bb"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.23728542029857635,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "7366055d4ef65cf6cef5198565cc74ad9db1dc06665a217031ce0447330add36"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0177",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.35601598024368286,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "7394db41ae61f47b3c4785e9d9154c3b071e3cccdbd5298e888ab406006d6153"
+        },
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.32555943727493286,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "4543982c1d95b72668d4f574cdd85016574764822674d9a69a3084613176b074"
+        }
+      },
+      "detections": {
+        "matched": 3
+      }
+    },
+    {
+      "key": "robo0178",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.25745803117752075,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "ece971deda82b9fea0e8badc6841aab835e682f3d666a561b81817b1a0f33455"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0179",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.26840949058532715,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "c3e09fe267bc31983cf87b74ad029c14f0d567fed238b2c5eccc8f352f3e8ecf"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0180",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0181",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.4080510139465332,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "309ed474505026311b4aa79f773e89b1a53d805833fdbce4ff6054d47229ee7b"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0182",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.32497772574424744,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "843d4eb17e96ee818f2a3a48342f5d4bf1a7af4e8124b0b26c317f1cabe1e0ee"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0183",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0184",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.43842655420303345,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "a1c0c61edbc6489c74a5da349a573d0284d277854d280b7ee259c86b9e4dcd87"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0185",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.313427209854126,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "f4179aec0cc97076df2869012f04517ab35af07780a6973034aa679dba8beecf"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0186",
+      "status": "repaired",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.2555689513683319,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "00b23e15b5537b067ba7e34592700aface55fc3c66b8996616bae40530ff8ffc"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0187",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.42171940207481384,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "2c6f0a75c7027d24599c95097ce687bd9752aee3c508b989af2154579aab405b"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 2
+      }
+    },
+    {
+      "key": "robo0188",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3276689648628235,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "dfdc12cbd3b9687a75393a4f3bcef132e1917496377c1740a61482d238107567"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0189",
+      "status": "refined",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.36356091499328613,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "4a9aee14387d46987feec58cc184c5a2f76b4d949e9a647761591b15d7e09948"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0190",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {}
+    },
+    {
+      "key": "robo0191",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.23030537366867065,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "72882a97d74024e67124939ac33fbd2f228e8e64e42fa908be147726b05e7abb"
+        }
+      },
+      "detections": {
+        "far from wrists": 2,
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0192",
+      "status": "refined",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3767050504684448,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "a06189883a690545042899aa524315ad708ff27394edc3cb19fe3b6647cb3e73"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0193",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3685368001461029,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "8d10e9cafdfc4c507cd92d824684fc7a7a23a0402a4f0e125ea6aff7abab8c7c"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0194",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.4876774549484253,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "9eb17129ba1805b867a03054adf62c4529a47b8f7808af09346f0b9c5c889c45"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0195",
+      "status": "refined",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3157867193222046,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "9dde5ede577b8448b3e6a15e125bbe877f494db75404240e69410490a4436be2"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0196",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.3341563045978546,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "7eba78e133aa9b6f6e5749ba6fab961c22dbe4d71c1dda064667e3be62202b1d"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0197",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.4300970137119293,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "561727588c0bc89b0c9ba42ec3274f73042207a3290eee1bd17d0031251069fa"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0198",
+      "status": "refined",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.4033794403076172,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "83adf40d1cd377c37a4d676dbf683f2c21b34818795bf08bc7047db3d65edd11"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0199",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.41133740544319153,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "77312a4d2eafb32a198719e4f72ce13598b757aee5fe4b1c95e1e351d30f8895"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0200",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.24017389118671417,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "134158d5f9904466c4d574958a3b397f5f4187903bc738fb54fff2c502c1449c"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0201",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.4285094439983368,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "392be4c6dbf6d93da368676b4baaf5b533393af8b7ed476ba617f7ea3ea98372"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0202",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {}
+    },
+    {
+      "key": "robo0203",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.211457297205925,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "6b34970f0134cf8fb98c290aa2f445372a2a2e7c4d7d1b5c2400af81add4cf07"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.7189902663230896,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "aa510a6ac185b1d9d8d88c73b653ba84139baa60c099e23cdfdc7ee6d05cf489"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0204",
+      "status": "refined",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.23764827847480774,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "e1fd52a07bb3fe8d2ed0ef87e2a7332defc20ac452b44c4538f1267a9ddd95a7"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.6328721642494202,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "c3fb05eccd2cabe2707aeff98b7c40b2f9d3bd492c7df510829da9997e7528fd"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0205",
+      "status": "refined",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.40042176842689514,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "d565767db18a994c20f94862b39de001523674368222ebac301645f6218199ab"
+        }
+      },
+      "detections": {
+        "ambiguous wrists": 1,
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0206",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.2017204910516739,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "c8ee72643d6e4ec90846a87da4f3bbb03aec6cdbd90df768bb12f9fda92848f7"
+        }
+      },
+      "detections": {
+        "ambiguous wrists": 1,
+        "far from wrists": 1,
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0207",
+      "status": "v8h_selected",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.3112979233264923,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "cda09666f7c46f8bb93b45ecf4f8bfba93d31a59f5e500e913a5ec67c7a04d11"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0208",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.3287769556045532,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "c1b97c0df6289063aef6cf897bedc8130fddd55ef85ae73ce205075b8a5eeeff"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.21711482107639313,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "2feb26dda27021c5d2e5ccafdd0da58f68edc74fa4828c18f12788f996b118f8"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0209",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.3750093877315521,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "3687c97863c27ba6f1abe8cf9348041bffd617848dc7d90d3c3cecd68e501196"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0210",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.23128992319107056,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "3c9035718abe60a7950a071d0b06ab1d46f281227d9eae56a10c85ac55faa88c"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0211",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {}
+    },
+    {
+      "key": "robo0212",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.4296365976333618,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "5d14d6eded4f42e8a04b5e3db90c87ab9ef6aa4aa0a0218bf501fb9a22db5513"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0213",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {}
+    },
+    {
+      "key": "robo0214",
+      "status": "refined",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.36085259914398193,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "39d6576fcc20fcda0f45c3e2d89a1cdf0cc6261642661dd7eb84710e084c3ccc"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0215",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {}
+    },
+    {
+      "key": "robo0216",
+      "status": "refined",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.38959792256355286,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "f37e365ac76cc9f8a8d5f171e785f9fe4973708038c27d90ae920b841619a289"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0217",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.37548527121543884,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "3ac23d3099e45b7bbc2972c0ddfcbb789ea0c5e19e60de565e0fc289630327b1"
+        },
+        "right": {
+          "eye": "right",
+          "view": "wide",
+          "score": 0.29597312211990356,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "137edef131888fd6265c8b6b8700e937f8340ed2429affde6cc37501d54abd27"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0218",
+      "status": "v8h_selected",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.21510650217533112,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "c164517fd4a2327a877c726fd8e7b4b1b751828d500835d574f6ed968dfc8a21"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0219",
+      "status": "v8h_selected",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.48866772651672363,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "d0021ee4ad33c67cfa22aa4895d3f6572035b0aad5fb34d98d61952005e4a1af"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0220",
+      "status": "v8h_selected",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "wide",
+          "score": 0.5045786499977112,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "f32f0c9c272613a526f4d66cf2080491b4cf3b357c5384f597889e51e356ef95"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 2
+      }
+    },
+    {
+      "key": "robo0221",
+      "status": "repaired",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "wide",
+          "score": 0.4368835985660553,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "5e67aa1a4432f04475380dc0d9f855336dacf53fd5ac7939c3f35217a0c55586"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 4
+      }
+    },
+    {
+      "key": "robo0222",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "left",
+          "view": "left",
+          "score": 0.39871302247047424,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "3c5f85e1788e3eed6cdcc5c8aa96cf3afab75d684416dad98f0972b5dd7f6af4"
+        },
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.6539146304130554,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "fab2910f13e43add67f3a7ca2a3ac5c80943a6c7ddb17bbd2405d494a1e9677d"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0223",
+      "status": "v8h_selected",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.5725197792053223,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "cf5d22ada68f7c612c6f8deb5e43d1a3f2834ca22e86ef11c8f164134bd3af72"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0224",
+      "status": "v8h_selected",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.21339502930641174,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "66a9606138de772692377a455c736c9b6073b6badb5c29846142367be060ddea"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0225",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.697163462638855,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "6c485df5539b63d287d7e8e3389965f85a4cc7c02d1e301cb49ee5564090ff56"
+        },
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.4844244718551636,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "8bf85c1e5f49dabecaed0dea0ad822be376b999245581248ebe9a88d8943066a"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 2
+      }
+    },
+    {
+      "key": "robo0226",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.5165879130363464,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "f0d295c6e1b4494ffb5aeed90550b6b9a9b458f1007e451edfa2962652ba1cb0"
+        }
+      },
+      "detections": {
+        "far from wrists": 5,
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0227",
+      "status": "unresolved",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.5195264220237732,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "52187bd935f67c3bf42f9c0ba94ad98df0889cb8174f1fd25ef7a014c5cbf95f"
+        },
+        "right": {
+          "eye": "left",
+          "view": "wide",
+          "score": 0.28183841705322266,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "fe50d9fd88bed85760d82011acab4886a48f779e489495fae3bfe3aa2bd6b6d5"
+        }
+      },
+      "detections": {
+        "matched": 2
+      }
+    },
+    {
+      "key": "robo0228",
+      "status": "v8h_selected",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "wide",
+          "score": 0.24652107059955597,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "f5915ac4c1afbbb6fabe6f50bfd12db51cc33cea171fcae148c8b62aeaf89e82"
+        }
+      },
+      "detections": {
+        "matched": 1,
+        "far from wrists": 1
+      }
+    },
+    {
+      "key": "robo0229",
+      "status": "v8h_selected",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.2897557318210602,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "7fa3c203082e201e0eb39d1bc0c6c3923a951e9533517ec5d5c6f5ced992ac10"
+        }
+      },
+      "detections": {
+        "matched": 2,
+        "far from wrists": 2
+      }
+    },
+    {
+      "key": "robo0230",
+      "status": "v8h_selected",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.31208088994026184,
+          "detector_side": "right",
+          "side_corrected": true,
+          "output_sha256": "bf850e8ab9867e2d909147c0639f9c656405465daa9dacc5ea816b35a0369a8a"
+        }
+      },
+      "detections": {
+        "far from wrists": 2,
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0231",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {}
+    },
+    {
+      "key": "robo0232",
+      "status": "v8h_selected",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.27472376823425293,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "b1932fb881f5f8f7267847e9d35ae5b23fc97f96eb4977d68570c2e446e54141"
+        }
+      },
+      "detections": {
+        "far from wrists": 1,
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0233",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {}
+    },
+    {
+      "key": "robo0234",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {}
+    },
+    {
+      "key": "robo0235",
+      "status": "v8h_selected",
+      "hands": {},
+      "detections": {}
+    },
+    {
+      "key": "robo0236",
+      "status": "v8h_selected",
+      "hands": {
+        "right": {
+          "eye": "left",
+          "view": "right",
+          "score": 0.4140619933605194,
+          "detector_side": "right",
+          "side_corrected": false,
+          "output_sha256": "c3fb77b2623f7bfc826f9259fc2eb081e0398f88c89697aed9324438196042e2"
+        }
+      },
+      "detections": {
+        "far from wrists": 2,
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0237",
+      "status": "v8h_selected",
+      "hands": {
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.25703686475753784,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "f81f9a19012acc0beef5eeb77985c0e736c082e44adb33d28518f136f8fe7e6a"
+        }
+      },
+      "detections": {
+        "matched": 1
+      }
+    },
+    {
+      "key": "robo0238",
+      "status": "refined",
+      "hands": {
+        "left": {
+          "eye": "right",
+          "view": "left",
+          "score": 0.2724406123161316,
+          "detector_side": "left",
+          "side_corrected": false,
+          "output_sha256": "9de29ac0812de3e6e3e4d6e6530bd96733f96c0aab0a8bc5a87a9b3af9c06b52"
+        },
+        "right": {
+          "eye": "right",
+          "view": "right",
+          "score": 0.2565283477306366,
+          "detector_side": "left",
+          "side_corrected": true,
+          "output_sha256": "faa676a9719b58325a3f4030585f1bec5558d873e691a740039cd53b9962ffbf"
+        }
+      },
+      "detections": {
+        "matched": 3
+      }
+    }
+  ]
+}
