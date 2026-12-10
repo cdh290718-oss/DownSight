@@ -1,0 +1,172 @@
+{
+  "index_base": 0,
+  "original_channel_count": 308,
+  "proposed_channel_count": 318,
+  "supervised_joint_count": 22,
+  "channels_reused": 12,
+  "channels_added": 10,
+  "original_sapiens_neck_channel": 69,
+  "mapping": [
+    {
+      "name": "pelvis",
+      "smplx_id": 0,
+      "channel": 308,
+      "initialization": "new",
+      "horizontal_flip_channel": 308
+    },
+    {
+      "name": "left_hip",
+      "smplx_id": 1,
+      "channel": 9,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 10
+    },
+    {
+      "name": "right_hip",
+      "smplx_id": 2,
+      "channel": 10,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 9
+    },
+    {
+      "name": "spine1",
+      "smplx_id": 3,
+      "channel": 309,
+      "initialization": "new",
+      "horizontal_flip_channel": 309
+    },
+    {
+      "name": "left_knee",
+      "smplx_id": 4,
+      "channel": 11,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 12
+    },
+    {
+      "name": "right_knee",
+      "smplx_id": 5,
+      "channel": 12,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 11
+    },
+    {
+      "name": "spine2",
+      "smplx_id": 6,
+      "channel": 310,
+      "initialization": "new",
+      "horizontal_flip_channel": 310
+    },
+    {
+      "name": "left_ankle",
+      "smplx_id": 7,
+      "channel": 13,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 14
+    },
+    {
+      "name": "right_ankle",
+      "smplx_id": 8,
+      "channel": 14,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 13
+    },
+    {
+      "name": "spine3",
+      "smplx_id": 9,
+      "channel": 311,
+      "initialization": "new",
+      "horizontal_flip_channel": 311
+    },
+    {
+      "name": "left_foot",
+      "smplx_id": 10,
+      "channel": 312,
+      "initialization": "new",
+      "horizontal_flip_channel": 313
+    },
+    {
+      "name": "right_foot",
+      "smplx_id": 11,
+      "channel": 313,
+      "initialization": "new",
+      "horizontal_flip_channel": 312
+    },
+    {
+      "name": "neck",
+      "smplx_id": 12,
+      "channel": 314,
+      "initialization": "new",
+      "horizontal_flip_channel": 314
+    },
+    {
+      "name": "left_collar",
+      "smplx_id": 13,
+      "channel": 315,
+      "initialization": "new",
+      "horizontal_flip_channel": 316
+    },
+    {
+      "name": "right_collar",
+      "smplx_id": 14,
+      "channel": 316,
+      "initialization": "new",
+      "horizontal_flip_channel": 315
+    },
+    {
+      "name": "head",
+      "smplx_id": 15,
+      "channel": 317,
+      "initialization": "new",
+      "horizontal_flip_channel": 317
+    },
+    {
+      "name": "left_shoulder",
+      "smplx_id": 16,
+      "channel": 5,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 6
+    },
+    {
+      "name": "right_shoulder",
+      "smplx_id": 17,
+      "channel": 6,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 5
+    },
+    {
+      "name": "left_elbow",
+      "smplx_id": 18,
+      "channel": 7,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 8
+    },
+    {
+      "name": "right_elbow",
+      "smplx_id": 19,
+      "channel": 8,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 7
+    },
+    {
+      "name": "left_wrist",
+      "smplx_id": 20,
+      "channel": 62,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 41
+    },
+    {
+      "name": "right_wrist",
+      "smplx_id": 21,
+      "channel": 41,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 62
+    }
+  ],
+  "sources": {
+    "smplx_joint_order": "https://github.com/vchoutas/smplx/blob/main/smplx/joint_names.py#L19-L41",
+    "sapiens2_channels": "https://github.com/facebookresearch/sapiens2/blob/7e5bae88456ac418ff0e58e74106c9fe192055d4/sapiens/pose/configs/_base_/keypoints308.py",
+    "rw_existing_mapping": "https://github.com/cdh290718-oss/DownSight/blob/main/runs/2026-11-16_sapiens-unrealego-audit/evidence/audit.json",
+    "robomocap_annotation": "https://arxiv.org/html/2611.10994#S4.SS4",
+    "official22_head_handling": "../../2026-12-10_robomocap_official22_torso_explanation/evidence/diagnosis.json"
+  }
+}
