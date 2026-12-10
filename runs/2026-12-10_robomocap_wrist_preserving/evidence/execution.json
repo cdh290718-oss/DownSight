@@ -1,0 +1,29 @@
+{
+  "publish_base": "2254f635a0cd7fd8ca50b2c50f6fe41cb27a5732",
+  "working_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "worktree_dirty": true,
+  "cwd": "<WORKSPACE>",
+  "interpreter": "<BODY_PYTHON> from existing model_paths.json",
+  "commands": [
+    {
+      "command": "bash runs/2026-12-10_robomocap_wrist_preserving/run.sh outputs/robomocap_wrist_preserving_scan_20261210",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-10_robomocap_wrist_preserving/run.sh outputs/robomocap_wrist_preserving_20261210 --render roll_balance",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-10_robomocap_wrist_preserving/run.sh outputs/robomocap_wrist_local_short_20261210 --render local_short",
+      "exit_status": 0
+    }
+  ],
+  "hash_check_exit_status": 0,
+  "assets": "Requires developer access to archived RoboMoCap outputs and licensed SMPL-X models.",
+  "log_redaction": "Use repository-relative paths and placeholders. Omit the generic dependency deprecation notice.",
+  "warning": "You are using a SMPL model, with only 10 shape coefficients.",
+  "code_sha256": {
+    "experiment.py": "c12fab21943121e3787906bd7203d992ffb32b8608ac91a12c6feba4891a2ed6",
+    "run.sh": "a77de877a93ead1946fd015653ebb147ec0c56ab8cc60c20a3dd84fac388b551"
+  }
+}
