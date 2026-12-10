@@ -1,0 +1,25 @@
+{
+  "experiment_base": "1d4dd7f9bd998dffbbcf5cf91fee1cba8794294f",
+  "publish_base": "5cc2d7e1f6bc1161698542541d44f597f6650616",
+  "working_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "worktree_dirty": true,
+  "cwd": "<WORKSPACE>",
+  "interpreter": "<BODY_PYTHON> from the existing model_paths.json",
+  "commands": [
+    {
+      "command": "bash runs/2026-12-10_robomocap_finger_temporal/run.sh outputs/robomocap_finger_temporal_scan_20261210",
+      "exit_status": 0
+    },
+    {
+      "command": "bash runs/2026-12-10_robomocap_finger_temporal/run.sh outputs/robomocap_finger_temporal_20261210 --render smooth_75ms",
+      "exit_status": 0
+    }
+  ],
+  "verification_exit_status": 0,
+  "access": "Requires developer-machine RoboMoCap render and motion artifacts, and licensed SMPL-X models.",
+  "warnings": [
+    "Generic MMCV deprecation notice.",
+    "You are using a SMPL model, with only 10 shape coefficients."
+  ],
+  "redaction": "Repository-relative paths and placeholders replace absolute paths. Full logs are local."
+}
