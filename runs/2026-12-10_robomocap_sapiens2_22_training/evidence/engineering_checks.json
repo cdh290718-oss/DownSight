@@ -1,0 +1,71 @@
+{
+  "exit_status": 0,
+  "original_pixel_restore_max_abs_error_px": 6.737434023307287e-05,
+  "masked_rmse_test": {
+    "total": {
+      "valid_points": 2,
+      "rmse_px": 7.905694150420948
+    },
+    "original12": {
+      "valid_points": 2,
+      "rmse_px": 7.905694150420948
+    },
+    "added10": {
+      "valid_points": 0,
+      "rmse_px": null
+    },
+    "eyes": {
+      "left": {
+        "valid_points": 1,
+        "rmse_px": 5.0
+      },
+      "right": {
+        "valid_points": 1,
+        "rmse_px": 10.0
+      }
+    },
+    "joints": {
+      "first": {
+        "valid_points": 2,
+        "rmse_px": 7.905694150420948
+      },
+      "second": {
+        "valid_points": 0,
+        "rmse_px": null
+      }
+    }
+  },
+  "reused_local_probe": {
+    "pelvis_residual_max_mm": 5.50785424920492e-05,
+    "max_body_sync_ms": 2.8644849873842304,
+    "eligible_pairs": 3870,
+    "selected": 125,
+    "head_counts": [
+      0,
+      0
+    ],
+    "valid_pairs_strict_increasing": true,
+    "exit_status": 0
+  },
+  "smoke": {
+    "file_sha256": "a34d4cea7ecf31c6cc3ba606e6541680c5c286a940891bb03d4caea8368a35a3",
+    "classifier": "engineering_smoke_same_local_samples",
+    "trainable_blocks": [
+      0,
+      8
+    ],
+    "tested_final_heldout": false,
+    "input_images": {
+      "train": 8,
+      "val": 8,
+      "test": 8
+    },
+    "valid_points_per_smoke_eval": 163,
+    "finite_loss": [
+      0.003076288616284728,
+      0.002293098485097289
+    ],
+    "script_sha256": "58dc1d0805e490e40f64a64c042db39438ace78118276815a9467fad0ac21447",
+    "rw20000_adapter_sha256": "57be3cd654227a7a3ecb3a7a29bdff544f7288fc63d14f41ef71226e7d971c98"
+  }
+}

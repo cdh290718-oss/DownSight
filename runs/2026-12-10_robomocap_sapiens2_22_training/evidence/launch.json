@@ -1,0 +1,38 @@
+{
+  "experiment_base": "ffb808eda52d441752fe1bd780a04e12e3115c95",
+  "working_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "dirty": true,
+  "local_workdir": "<WORKSPACE>",
+  "stage": "download_at_handoff",
+  "acquisition_confirmed": true,
+  "recovered_download_error": {
+    "exit_status": 1,
+    "error": "AttributeError: 'PosixPath' object has no attribute 'link_to'",
+    "recovery": "Used os.link and checked existing staged files before adopting them."
+  },
+  "recovered_smoke_error": {
+    "exit_status": 1,
+    "error": "NameError: name 'json' is not defined",
+    "recovery": "Imported json and reran the two-stage smoke check."
+  },
+  "completed_files": 157,
+  "verified_bytes": 2648949758,
+  "planned_files": 220,
+  "prepared_sessions": 17,
+  "head_labels_in_prepared_sessions": 0,
+  "job": {
+    "session": "sapiens22",
+    "running": true,
+    "command": "bash runs/2026-12-10_robomocap_sapiens2_22_training/job.sh outputs/robomocap_sapiens2_22_training_20261210",
+    "log": "outputs/robomocap_sapiens2_22_training_20261210/job.log",
+    "test_output": "outputs/robomocap_sapiens2_22_training_20261210/test_rmse.json"
+  },
+  "sources": {
+    "plan.py": "a83a78fc251550758df26d84f631c8a1560708f2ad345b603545b8666eb03099",
+    "prepare.py": "67f28e20728c7e203a07ddc5eda9b628ddeaa6abcb65c0bde8200f8a607475db",
+    "run.sh": "6cea1708200271cbff835f3730d95b39df7b08c8034001bdd133960b2feae827",
+    "download.py": "d2c1fa9dc7395287f54a02079ad509c90235c5afa56088ca0536a4851a05db67",
+    "train.py": "58dc1d0805e490e40f64a64c042db39438ace78118276815a9467fad0ac21447",
+    "job.sh": "957bb96d8b5c501b7d1ddf4e71ce3e5dc0d782fc5c07a3964527d9f2a88fd778"
+  }
+}
