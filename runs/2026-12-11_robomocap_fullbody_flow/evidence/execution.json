@@ -1,0 +1,38 @@
+{
+  "exit_status": 0,
+  "public_baseline": "2bad263d439b9d3089be8d3a563983a3fc8c906f",
+  "working_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "worktree_has_changes": true,
+  "command": "bash runs/2026-12-11_robomocap_fullbody_flow/run.sh outputs/robomocap_fullbody_flow_20261211 --epochs 16 --device cuda",
+  "actual_environment": "Python 3.10, PyTorch 2.7.0+cu128, one GPU, CPU clip evaluation",
+  "source_sha256": {
+    "guided.py": "60dd6deb50a81d6105ed9168ef0b9e5341358999f0eac28cefaeaf28503ddf8c",
+    "model.py": "2d54a55c092eedc67a3df7c41b3b3584bc6f2dc2ad29a24992c01e9db8b8ae95",
+    "run.sh": "bc47f2802b32515c6af9d2f014c265a45d249c4c6e44b0e0c51a758819036de2",
+    "clip.py": "6614a85cd1012d369bfc88b266b5f5ba7f6aae26723658c117fa7ddb99126b0d",
+    "train.py": "d06a1c17aedacb455df2af1f2c64e197b8b661c3f6b6dcf5ec3f3c5866559d41"
+  },
+  "checkpoint_reload": {
+    "exit_status": 0,
+    "settings": {
+      "device": "cpu",
+      "window": 48,
+      "shape": [
+        2,
+        48,
+        21,
+        3
+      ]
+    },
+    "checkpoint_sha256": "6bd309351e5b09d18a6ab3992c675b937a66db2c4d54876c0ed71a2f353f0dfb",
+    "fixed_outputs_zero": true
+  },
+  "completed_camera_frame_validation": true,
+  "previous_failures": [
+    {
+      "exit_status": 1,
+      "error": "Default Python selected CUDA 13.0 with a driver exposing CUDA 12.2.",
+      "recovery": "Reran in the existing PyTorch 2.7.0 CUDA 12.8 environment."
+    }
+  ]
+}

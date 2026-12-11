@@ -1,0 +1,312 @@
+{
+  "exit_status": 0,
+  "source_revision": "9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d",
+  "neutral_sha256": "376021446ddc86e99acacd795182bbef903e61d33b76b9d8b359c2b0865bd992",
+  "acquisition_sha256": "f98321b2b63c030f50191baaf68957ae082202854987a41b20043fd4ef9ed1e0",
+  "windows_sha256": "492e11ca7d5527f6daddfd406219d7f306de2faf11d432fba8350804fc2880b1",
+  "target_excluded": "actions/dynamic_recovery/DR03/session_007",
+  "excluded_sessions": [
+    {
+      "session": "actions/locomotion_primitives/P22/session_017",
+      "participant_code": "P08"
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D46/session_007",
+      "participant_code": "P08"
+    },
+    {
+      "session": "actions/locomanipulation/LM29/session_021",
+      "participant_code": "P08"
+    }
+  ],
+  "participants": {
+    "train": [
+      "P01",
+      "P03",
+      "P05",
+      "P07",
+      "P10",
+      "P13",
+      "P14"
+    ],
+    "val": [
+      "P04",
+      "P06"
+    ],
+    "test": [
+      "P02",
+      "P09"
+    ]
+  },
+  "windows": {
+    "train": 5122,
+    "val": 751,
+    "test": 750
+  },
+  "sessions": [
+    {
+      "session": "actions/locomotion_primitives/P02/session_002",
+      "participant_code": "P10",
+      "split": "train",
+      "motion_sha256": "d1c75fc7aefc63213a49ce0c680c13c3777752db91576c7acf630b7204c96f11",
+      "windows": 244,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D42/session_002",
+      "participant_code": "P10",
+      "split": "train",
+      "motion_sha256": "1aa6efe65c4eb4ac4d05d5b7c8e55a21bce7b6fda8e281882a05b84495b88a98",
+      "windows": 186,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomanipulation/LM18/session_013",
+      "participant_code": "P10",
+      "split": "train",
+      "motion_sha256": "a069077776288f85a1ade94ca5babbab7ef636d77e3f21682f01788dec229fec",
+      "windows": 244,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_primitives/P15/session_008",
+      "participant_code": "P05",
+      "split": "train",
+      "motion_sha256": "f22929f355ef3f20ddf98171818a2fdab10ac42df38f0df3cd6ab7abe348c57b",
+      "windows": 244,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D41/session_006",
+      "participant_code": "P05",
+      "split": "train",
+      "motion_sha256": "b9a65b0e4f265dd1e0ae10d52a9c794555c72b023525d352c95c76192df81824",
+      "windows": 256,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomanipulation/LM15/session_009",
+      "participant_code": "P05",
+      "split": "train",
+      "motion_sha256": "4336b5af1d6c5030cda1082abbdd2a21816a68162e80064b5e9c1c5df6c87e17",
+      "windows": 244,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_primitives/P19/session_012",
+      "participant_code": "P03",
+      "split": "train",
+      "motion_sha256": "ad006ac6000b31e280883a8552f8ce3309a3ca4464699db2dc692a5ff86378e0",
+      "windows": 242,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D50/session_008",
+      "participant_code": "P03",
+      "split": "train",
+      "motion_sha256": "59ee889ff48ba701d1b1e4354f2057aa8363fee4d7c3e8d44a6045f3ba128f4a",
+      "windows": 257,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomanipulation/LM65/session_008",
+      "participant_code": "P03",
+      "split": "train",
+      "motion_sha256": "77b04d94dce628b735a819ce2bfd5a6ae32bdd9199cce38640358dc8c11ca163",
+      "windows": 248,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_primitives/P39/session_011",
+      "participant_code": "P13",
+      "split": "train",
+      "motion_sha256": "5c48e5c85f199cd5b6f2b0e75f22b3c4bc4006fa4706e89d29e37152b0686340",
+      "windows": 249,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D03/session_013",
+      "participant_code": "P13",
+      "split": "train",
+      "motion_sha256": "42ad576688050eec8561aaaa6dae3ae75093d75950312cdfd2f259fb70a25b3c",
+      "windows": 253,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomanipulation/LM85/session_043",
+      "participant_code": "P13",
+      "split": "train",
+      "motion_sha256": "15152fc319b8b08782ef43c33af74e631eedd53114b128cae1c40b6a9f0f0aed",
+      "windows": 244,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_primitives/P21/session_007",
+      "participant_code": "P01",
+      "split": "train",
+      "motion_sha256": "ec61ea6a2daa02cae22415bcb7930dc90c76780421ef04308ea6d0deb0be7081",
+      "windows": 244,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D54/session_003",
+      "participant_code": "P01",
+      "split": "train",
+      "motion_sha256": "7b903ec3edc5780d4cef4dac63b98c00ded05cf9e011e890485170ca627c16b3",
+      "windows": 244,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomanipulation/LM21/session_001",
+      "participant_code": "P01",
+      "split": "train",
+      "motion_sha256": "3c52caca57f8606c0a43dbe697e91034ac2d90a432e6e815909679139291af69",
+      "windows": 256,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_primitives/P06/session_015",
+      "participant_code": "P07",
+      "split": "train",
+      "motion_sha256": "371201c30a9fa1f5452b9561533131ebf9116e4c49e1064bb5b243bcfe92bf98",
+      "windows": 244,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D59/session_001",
+      "participant_code": "P07",
+      "split": "train",
+      "motion_sha256": "e428f409d4f11f3f43a8f0cd5779a7b451f95019abb8bc57a03918530e6e4719",
+      "windows": 231,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomanipulation/LM17/session_006",
+      "participant_code": "P07",
+      "split": "train",
+      "motion_sha256": "18deaabb1c5fc7fc99d4c854755f1717beb9094648d9a3383e0528e86b6dd435",
+      "windows": 243,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_primitives/P20/session_008",
+      "participant_code": "P14",
+      "split": "train",
+      "motion_sha256": "f257d9f6ff63d54bebb7fa2da202eecbe00b22a9c2e47e818721bf507e56180b",
+      "windows": 257,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D02/session_011",
+      "participant_code": "P14",
+      "split": "train",
+      "motion_sha256": "4aeb263163e18aa8cfd8827f94d3640ff37e5fa9dd18537c39d36f536251dd39",
+      "windows": 248,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomanipulation/LM66/session_014",
+      "participant_code": "P14",
+      "split": "train",
+      "motion_sha256": "f24d7fbdeecda0aaf5e4fe1e1e8d0c10d67d2494b6b8beec58115f34eaeb2785",
+      "windows": 244,
+      "sample_stride": 12
+    },
+    {
+      "session": "actions/locomotion_primitives/P09/session_011",
+      "participant_code": "P06",
+      "split": "val",
+      "motion_sha256": "c8eac1eb948f128317de1679813f68f99c97ef0d87843ee664c57f9b2d2198be",
+      "windows": 122,
+      "sample_stride": 24
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D04/session_011",
+      "participant_code": "P06",
+      "split": "val",
+      "motion_sha256": "f01f347cd2acf3c65979f6749292a2b5077d2e2a2eb76e4b5c9fe003f88eff53",
+      "windows": 122,
+      "sample_stride": 24
+    },
+    {
+      "session": "actions/locomanipulation/LM85/session_046",
+      "participant_code": "P06",
+      "split": "val",
+      "motion_sha256": "fc0811cc9f8a981940f6f6d057b77794074e2d76ab7a017200f3991f50c7fb7c",
+      "windows": 135,
+      "sample_stride": 24
+    },
+    {
+      "session": "actions/locomotion_primitives/P03/session_021",
+      "participant_code": "P04",
+      "split": "val",
+      "motion_sha256": "da70f910a046df77241f15f2ea42671ce78c45d2d63344122995b5ff6e6014dc",
+      "windows": 122,
+      "sample_stride": 24
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D41/session_025",
+      "participant_code": "P04",
+      "split": "val",
+      "motion_sha256": "67ba4e357c50f4160eaa794f46c5c7b68da8b2f4064f507e1983282382793062",
+      "windows": 128,
+      "sample_stride": 24
+    },
+    {
+      "session": "actions/locomanipulation/LM70/session_021",
+      "participant_code": "P04",
+      "split": "val",
+      "motion_sha256": "c2e7a29d2fbebef1fa35a451d9c78ddcaf8a589ad656997fdbc40a956705680d",
+      "windows": 122,
+      "sample_stride": 24
+    },
+    {
+      "session": "actions/locomotion_primitives/P21/session_019",
+      "participant_code": "P02",
+      "split": "test",
+      "motion_sha256": "c24d76b0742b647dd3f20a0797ef1dc5bfc12436e37dd62c5160166237977ef7",
+      "windows": 122,
+      "sample_stride": 24
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D02/session_006",
+      "participant_code": "P02",
+      "split": "test",
+      "motion_sha256": "9be71aa1dfa88edd79d73a41fc50d962673b3bbd78f18f5d974f178d5428f210",
+      "windows": 122,
+      "sample_stride": 24
+    },
+    {
+      "session": "actions/locomanipulation/LM24/session_016",
+      "participant_code": "P02",
+      "split": "test",
+      "motion_sha256": "21f535bcdae5e3788b55c43f29d7e8694b8bf84d4455d0bdba05168eb709fb32",
+      "windows": 127,
+      "sample_stride": 24
+    },
+    {
+      "session": "actions/locomotion_primitives/P01/session_020",
+      "participant_code": "P09",
+      "split": "test",
+      "motion_sha256": "0152b502290d7a685f71fdf0b84bc1bd6b220f6eb0dadf0a55ff364b865920c2",
+      "windows": 122,
+      "sample_stride": 24
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D29/session_009",
+      "participant_code": "P09",
+      "split": "test",
+      "motion_sha256": "334233bfa648402a04c3208be9f689cda699b7cf934eb54063b366726fdfc5fa",
+      "windows": 122,
+      "sample_stride": 24
+    },
+    {
+      "session": "actions/locomanipulation/LM23/session_029",
+      "participant_code": "P09",
+      "split": "test",
+      "motion_sha256": "305de98ab5084bde22d82516f49ff22d6d63a07faf64bbe7bb13f96b01d84102",
+      "windows": 135,
+      "sample_stride": 24
+    }
+  ]
+}

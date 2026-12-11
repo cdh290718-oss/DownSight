@@ -1,0 +1,327 @@
+{
+  "exit_status": 0,
+  "frames": [
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238
+  ],
+  "source_video": {
+    "path": "outputs/robomocap_v7_official22_20261210/robomocap_v7_official22_raw.mp4",
+    "sha256": "9f3b0306e6abd5e7538d5818871476dffecdfd06837a73570165065b631713a3",
+    "frames": 90,
+    "stream": {
+      "width": 860,
+      "height": 582,
+      "time_base": "1/60000",
+      "duration_ts": 180000
+    },
+    "pts_identical": true,
+    "decode_exit_status": 0
+  },
+  "videos": {
+    "refined": {
+      "path": "outputs/robomocap_fullbody_flow_20261211/robomocap_body_flow_refined.mp4",
+      "sha256": "ea0e3fb59bfafa3dbfc3bfa517f2aa9f0d9bcf1915706c23583364dfc31fd1ee",
+      "frames": 90,
+      "stream": {
+        "width": 860,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    },
+    "comparison": {
+      "path": "outputs/robomocap_fullbody_flow_20261211/robomocap_body_flow_comparison.mp4",
+      "sha256": "58e766acddc5df8ef4e7b64408db8f5db71c45ebd860c091d718447515b92a68",
+      "frames": 90,
+      "stream": {
+        "width": 860,
+        "height": 1164,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    }
+  },
+  "checkpoint_sha256": "6bd309351e5b09d18a6ab3992c675b937a66db2c4d54876c0ed71a2f353f0dfb",
+  "output_pose_sha256": "31836a29a30b00fa106a142119068e78dd2badcc0ef66354b59e9b1243b0e92b",
+  "camera_sha256": "ff9e538f5e4c2bdee5325f7f9d55285526e644b15ed5014262e691d40c75cc61",
+  "official_reference_sha256": "356d85a2718eca549757b4fca448f40ed888e843be088c880523ae74630a9f46",
+  "rendered": "geometry_and_flow",
+  "geometry_gate_passed": true,
+  "shape_ratio": 1.1718597888807687,
+  "active_repairs_per_channel": [
+    0,
+    3,
+    2,
+    0,
+    3,
+    6,
+    87,
+    2,
+    0,
+    90,
+    0,
+    0,
+    90,
+    90,
+    90,
+    0,
+    90,
+    90,
+    0,
+    3,
+    0
+  ],
+  "geometry": {
+    "v7": {
+      "rmse_px": 18.651350021362305,
+      "shoulder_elbow_rmse_px": 15.498476028442383,
+      "shoulder_surface_cost": [
+        0.10568228363990784,
+        0.06416180729866028
+      ]
+    },
+    "direct_0.25": {
+      "rmse_px": 23.492826461791992,
+      "shoulder_elbow_rmse_px": 28.831390380859375,
+      "shoulder_surface_cost": [
+        0.10472507774829865,
+        0.06229250505566597
+      ]
+    },
+    "direct_0.50": {
+      "rmse_px": 36.1855354309082,
+      "shoulder_elbow_rmse_px": 52.135498046875,
+      "shoulder_surface_cost": [
+        0.10890446603298187,
+        0.05699204280972481
+      ]
+    },
+    "direct_0.75": {
+      "rmse_px": 52.55602264404297,
+      "shoulder_elbow_rmse_px": 78.58352661132812,
+      "shoulder_surface_cost": [
+        0.11046488583087921,
+        0.05592186376452446
+      ]
+    },
+    "direct_1.00": {
+      "rmse_px": 71.43120574951172,
+      "shoulder_elbow_rmse_px": 107.78925323486328,
+      "shoulder_surface_cost": [
+        0.11142206937074661,
+        0.059086643159389496
+      ]
+    },
+    "geometry": {
+      "rmse_px": 17.840452194213867,
+      "shoulder_elbow_rmse_px": 15.35197639465332,
+      "shoulder_surface_cost": [
+        0.09804674237966537,
+        0.05851214751601219
+      ]
+    },
+    "geometry_and_flow": {
+      "rmse_px": 17.83953857421875,
+      "shoulder_elbow_rmse_px": 15.4019193649292,
+      "shoulder_surface_cost": [
+        0.0995100885629654,
+        0.06108012795448303
+      ]
+    }
+  },
+  "solver_trace": {
+    "geometry": [
+      {
+        "step": 0,
+        "loss": 2.485761880874634,
+        "shoulder_elbow_rmse_px": 15.498476028442383,
+        "prior": 0.10393977165222168
+      },
+      {
+        "step": 25,
+        "loss": 2.5490777492523193,
+        "shoulder_elbow_rmse_px": 15.418503761291504,
+        "prior": 0.10623794049024582
+      },
+      {
+        "step": 50,
+        "loss": 2.445574998855591,
+        "shoulder_elbow_rmse_px": 15.217865943908691,
+        "prior": 0.11252323538064957
+      },
+      {
+        "step": 75,
+        "loss": 2.4176299571990967,
+        "shoulder_elbow_rmse_px": 15.309969902038574,
+        "prior": 0.11535200476646423
+      },
+      {
+        "step": 95,
+        "loss": 2.409684896469116,
+        "shoulder_elbow_rmse_px": 15.35197639465332,
+        "prior": 0.11605242639780045
+      }
+    ],
+    "geometry_and_flow": [
+      {
+        "step": 0,
+        "loss": 2.568913698196411,
+        "shoulder_elbow_rmse_px": 15.498476028442383,
+        "prior": 0.10393977165222168
+      },
+      {
+        "step": 25,
+        "loss": 2.6347603797912598,
+        "shoulder_elbow_rmse_px": 15.437582969665527,
+        "prior": 0.10228846967220306
+      },
+      {
+        "step": 50,
+        "loss": 2.5285966396331787,
+        "shoulder_elbow_rmse_px": 15.216154098510742,
+        "prior": 0.10091369599103928
+      },
+      {
+        "step": 75,
+        "loss": 2.4999823570251465,
+        "shoulder_elbow_rmse_px": 15.348934173583984,
+        "prior": 0.09968772530555725
+      },
+      {
+        "step": 95,
+        "loss": 2.4917967319488525,
+        "shoulder_elbow_rmse_px": 15.4019193649292,
+        "prior": 0.09932518005371094
+      }
+    ]
+  },
+  "official": {
+    "v7": {
+      "local_rotation_mean_deg": 26.756806121210257,
+      "shoulder_elbow_mean_deg": 34.25527282744407,
+      "pelvis_mean_mm": 58.98876339736897
+    },
+    "direct_0.25": {
+      "local_rotation_mean_deg": 25.40014459900264,
+      "shoulder_elbow_mean_deg": 31.838663377895404,
+      "pelvis_mean_mm": 58.98875073776324
+    },
+    "direct_0.50": {
+      "local_rotation_mean_deg": 24.296428800029695,
+      "shoulder_elbow_mean_deg": 30.139899787238093,
+      "pelvis_mean_mm": 58.98875073776324
+    },
+    "direct_0.75": {
+      "local_rotation_mean_deg": 23.521413766951017,
+      "shoulder_elbow_mean_deg": 29.346782821577506,
+      "pelvis_mean_mm": 58.98875073776324
+    },
+    "direct_1.00": {
+      "local_rotation_mean_deg": 23.16060028716848,
+      "shoulder_elbow_mean_deg": 29.611544727248663,
+      "pelvis_mean_mm": 58.98875073776324
+    },
+    "geometry": {
+      "local_rotation_mean_deg": 25.750045596492104,
+      "shoulder_elbow_mean_deg": 34.103105639561804,
+      "pelvis_mean_mm": 58.98876339736897
+    },
+    "geometry_and_flow": {
+      "local_rotation_mean_deg": 26.108791009836313,
+      "shoulder_elbow_mean_deg": 33.98349228661827,
+      "pelvis_mean_mm": 58.98876339736897
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "exit_status": 0,
+  "device": "cuda",
+  "epochs": 16,
+  "selected_epoch": 16,
+  "checkpoint_sha256": "6bd309351e5b09d18a6ab3992c675b937a66db2c4d54876c0ed71a2f353f0dfb",
+  "trainable_parameters": 376639,
+  "batch": 48,
+  "window": 48,
+  "samples": {
+    "train": 5122,
+    "val": 751,
+    "test": 750
+  },
+  "frames_per_second": 30,
+  "integration_steps": 12,
+  "history": [
+    {
+      "epoch": 1,
+      "mean_flow_loss": 0.2162247598171234,
+      "val_score": 43.262852236517126,
+      "body_rotation_mae_deg": 35.5219769923765,
+      "pelvis_error_mm": 77.40875244140625,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 36.336428367493795,
+      "elbow_mae_deg": 38.377723185264095,
+      "legs_mae_deg": 35.685903604217295
+    },
+    {
+      "epoch": 2,
+      "mean_flow_loss": 0.16378353536128998,
+      "val_score": 38.27207463667792,
+      "body_rotation_mae_deg": 32.16803296492499,
+      "pelvis_error_mm": 61.0404167175293,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 33.19495372228951,
+      "elbow_mae_deg": 36.40187783188967,
+      "legs_mae_deg": 32.67617735823664
+    },
+    {
+      "epoch": 3,
+      "mean_flow_loss": 0.1378553807735443,
+      "val_score": 33.74661489103783,
+      "body_rotation_mae_deg": 28.69053197477806,
+      "pelvis_error_mm": 50.560829162597656,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 28.61281441440191,
+      "elbow_mae_deg": 35.38823176368503,
+      "legs_mae_deg": 29.829812702582867
+    },
+    {
+      "epoch": 4,
+      "mean_flow_loss": 0.12112856656312943,
+      "val_score": 31.166040934837298,
+      "body_rotation_mae_deg": 26.711274852073625,
+      "pelvis_error_mm": 44.54766082763672,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 26.94086740825549,
+      "elbow_mae_deg": 34.72046670065737,
+      "legs_mae_deg": 27.951739738450627
+    },
+    {
+      "epoch": 5,
+      "mean_flow_loss": 0.10946603119373322,
+      "val_score": 29.467388085641076,
+      "body_rotation_mae_deg": 25.363060311593223,
+      "pelvis_error_mm": 41.043277740478516,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 25.590973504131874,
+      "elbow_mae_deg": 34.67805129650518,
+      "legs_mae_deg": 26.63521804234287
+    },
+    {
+      "epoch": 6,
+      "mean_flow_loss": 0.10177899897098541,
+      "val_score": 27.780931054903917,
+      "body_rotation_mae_deg": 23.996721612765246,
+      "pelvis_error_mm": 37.84209442138672,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 23.278879323458003,
+      "elbow_mae_deg": 33.504241943014236,
+      "legs_mae_deg": 25.404397562141707
+    },
+    {
+      "epoch": 7,
+      "mean_flow_loss": 0.09626390784978867,
+      "val_score": 26.86925559802983,
+      "body_rotation_mae_deg": 23.266771467170454,
+      "pelvis_error_mm": 36.02484130859375,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 22.915927814377586,
+      "elbow_mae_deg": 32.798505249502554,
+      "legs_mae_deg": 24.47237771535409
+    },
+    {
+      "epoch": 8,
+      "mean_flow_loss": 0.09191427379846573,
+      "val_score": 26.01284614850202,
+      "body_rotation_mae_deg": 22.489193118106513,
+      "pelvis_error_mm": 35.23653030395508,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 22.54083128647986,
+      "elbow_mae_deg": 31.818488445871086,
+      "legs_mae_deg": 23.688300210356275
+    },
+    {
+      "epoch": 9,
+      "mean_flow_loss": 0.08849096298217773,
+      "val_score": 25.474994347047883,
+      "body_rotation_mae_deg": 22.060308906984407,
+      "pelvis_error_mm": 34.146854400634766,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 22.26117038998514,
+      "elbow_mae_deg": 31.473627711400077,
+      "legs_mae_deg": 22.95661028488267
+    },
+    {
+      "epoch": 10,
+      "mean_flow_loss": 0.08640387654304504,
+      "val_score": 24.961679159324884,
+      "body_rotation_mae_deg": 21.65013283364129,
+      "pelvis_error_mm": 33.11546325683594,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 21.60885277806186,
+      "elbow_mae_deg": 31.126430566375326,
+      "legs_mae_deg": 22.701186851372466
+    },
+    {
+      "epoch": 11,
+      "mean_flow_loss": 0.08419923484325409,
+      "val_score": 24.68795933320173,
+      "body_rotation_mae_deg": 21.412090345164618,
+      "pelvis_error_mm": 32.758689880371094,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 22.240084321617953,
+      "elbow_mae_deg": 30.808587085000877,
+      "legs_mae_deg": 22.246284279867574
+    },
+    {
+      "epoch": 12,
+      "mean_flow_loss": 0.08193967491388321,
+      "val_score": 24.22212811493312,
+      "body_rotation_mae_deg": 21.028561411136735,
+      "pelvis_error_mm": 31.935667037963867,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 21.018470554977572,
+      "elbow_mae_deg": 30.89020318741244,
+      "legs_mae_deg": 22.078390629608357
+    },
+    {
+      "epoch": 13,
+      "mean_flow_loss": 0.08091794699430466,
+      "val_score": 23.97682183091784,
+      "body_rotation_mae_deg": 20.811310127426626,
+      "pelvis_error_mm": 31.65511703491211,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 21.030219276063637,
+      "elbow_mae_deg": 30.666593646136587,
+      "legs_mae_deg": 21.677402927414814
+    },
+    {
+      "epoch": 14,
+      "mean_flow_loss": 0.08027201890945435,
+      "val_score": 23.76748115977262,
+      "body_rotation_mae_deg": 20.648392796125158,
+      "pelvis_error_mm": 31.19088363647461,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 20.587102382116182,
+      "elbow_mae_deg": 30.327242205496557,
+      "legs_mae_deg": 21.64343564655668
+    },
+    {
+      "epoch": 15,
+      "mean_flow_loss": 0.0791630670428276,
+      "val_score": 23.744323848015874,
+      "body_rotation_mae_deg": 20.626535342461676,
+      "pelvis_error_mm": 31.177885055541992,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 20.869106963363635,
+      "elbow_mae_deg": 30.1321394327252,
+      "legs_mae_deg": 21.523912180973277
+    },
+    {
+      "epoch": 16,
+      "mean_flow_loss": 0.07743878662586212,
+      "val_score": 23.653106935069964,
+      "body_rotation_mae_deg": 20.567692620799946,
+      "pelvis_error_mm": 30.854143142700195,
+      "changed_body_joints": 239895,
+      "changed_pelvis_samples": 11935,
+      "shoulder_mae_deg": 21.02964771335655,
+      "elbow_mae_deg": 30.07666322224606,
+      "legs_mae_deg": 21.423563559018
+    }
+  ],
+  "held_out": {
+    "val": {
+      "initial": {
+        "body_rotation_mae_deg": 34.21215031864659,
+        "pelvis_error_mm": 75.76350402832031,
+        "changed_body_joints": 239895,
+        "changed_pelvis_samples": 11935,
+        "shoulder_mae_deg": 35.97590008911732,
+        "elbow_mae_deg": 33.904077759248054,
+        "legs_mae_deg": 33.65796639805155
+      },
+      "smooth": {
+        "body_rotation_mae_deg": 27.867612628433466,
+        "pelvis_error_mm": 61.3546171686375,
+        "changed_body_joints": 239895,
+        "changed_pelvis_samples": 11935,
+        "shoulder_mae_deg": 29.380499942215124,
+        "elbow_mae_deg": 27.729103827590517,
+        "legs_mae_deg": 27.416542675808195
+      },
+      "flow": {
+        "body_rotation_mae_deg": 20.567692620799946,
+        "pelvis_error_mm": 30.854143142700195,
+        "changed_body_joints": 239895,
+        "changed_pelvis_samples": 11935,
+        "shoulder_mae_deg": 21.02964771335655,
+        "elbow_mae_deg": 30.07666322224606,
+        "legs_mae_deg": 21.423563559018
+      }
+    },
+    "test": {
+      "initial": {
+        "body_rotation_mae_deg": 34.21296860792451,
+        "pelvis_error_mm": 78.60232543945312,
+        "changed_body_joints": 238758,
+        "changed_pelvis_samples": 11776,
+        "shoulder_mae_deg": 35.81294811946801,
+        "elbow_mae_deg": 34.02878832321805,
+        "legs_mae_deg": 33.446594482610074
+      },
+      "smooth": {
+        "body_rotation_mae_deg": 27.852283859434777,
+        "pelvis_error_mm": 63.68060546528637,
+        "changed_body_joints": 238758,
+        "changed_pelvis_samples": 11776,
+        "shoulder_mae_deg": 29.337391289301035,
+        "elbow_mae_deg": 27.773138947502318,
+        "legs_mae_deg": 27.113807459601688
+      },
+      "flow": {
+        "body_rotation_mae_deg": 21.854549178620214,
+        "pelvis_error_mm": 30.780136108398438,
+        "changed_body_joints": 238758,
+        "changed_pelvis_samples": 11776,
+        "shoulder_mae_deg": 22.157361848857338,
+        "elbow_mae_deg": 30.184566996306327,
+        "legs_mae_deg": 23.079213454803874
+      }
+    }
+  },
+  "training_sessions": {
+    "train": 21,
+    "val": 6,
+    "test": 6
+  }
+}
