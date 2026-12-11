@@ -1,0 +1,7202 @@
+{
+  "training_data_sha256": "362d31a487b440ef1cac47d355c985cfeaf66d5c36937a7069f9014c7ec28af2",
+  "split_counts": {
+    "train": 20000,
+    "val": 1500,
+    "test": 1500
+  },
+  "existing_training_status_during_check": {
+    "phase": "validation",
+    "epoch": 5
+  },
+  "execution_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "exit_status": 0,
+  "scope": "fit versus shoe-marker forefoot roll screening in two sessions",
+  "sessions": [
+    {
+      "session": "actions/dynamic_recovery/DR03/session_003",
+      "split": {
+        "train": 250
+      },
+      "counts": {
+        "all": {
+          "images": 250,
+          "valid_label_counts": [
+            250,
+            250
+          ],
+          "over_deg": {
+            "10": {
+              "joint_labels": 496,
+              "images": 250
+            },
+            "20": {
+              "joint_labels": 494,
+              "images": 250
+            },
+            "30": {
+              "joint_labels": 492,
+              "images": 250
+            },
+            "45": {
+              "joint_labels": 480,
+              "images": 250
+            }
+          }
+        },
+        "previously_verified_window": {
+          "images": 12,
+          "valid_label_counts": [
+            12,
+            12
+          ],
+          "over_deg": {
+            "10": {
+              "joint_labels": 24,
+              "images": 12
+            },
+            "20": {
+              "joint_labels": 24,
+              "images": 12
+            },
+            "30": {
+              "joint_labels": 24,
+              "images": 12
+            },
+            "45": {
+              "joint_labels": 24,
+              "images": 12
+            }
+          }
+        },
+        "outside_window": {
+          "images": 238,
+          "valid_label_counts": [
+            238,
+            238
+          ],
+          "over_deg": {
+            "10": {
+              "joint_labels": 472,
+              "images": 238
+            },
+            "20": {
+              "joint_labels": 470,
+              "images": 238
+            },
+            "30": {
+              "joint_labels": 468,
+              "images": 238
+            },
+            "45": {
+              "joint_labels": 456,
+              "images": 238
+            }
+          }
+        }
+      },
+      "rows": [
+        {
+          "row": 13512,
+          "eye": "left",
+          "frame": 8,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.87197134477032,
+            85.62308298145206
+          ]
+        },
+        {
+          "row": 13513,
+          "eye": "right",
+          "frame": 8,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.87197134477032,
+            85.62308298145206
+          ]
+        },
+        {
+          "row": 13514,
+          "eye": "left",
+          "frame": 25,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.45105829897021,
+            85.8099745928122
+          ]
+        },
+        {
+          "row": 13515,
+          "eye": "right",
+          "frame": 25,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.45105829897021,
+            85.8099745928122
+          ]
+        },
+        {
+          "row": 13516,
+          "eye": "left",
+          "frame": 42,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.93865301772985,
+            86.06599286076187
+          ]
+        },
+        {
+          "row": 13517,
+          "eye": "right",
+          "frame": 42,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.93865301772985,
+            86.06599286076187
+          ]
+        },
+        {
+          "row": 13518,
+          "eye": "left",
+          "frame": 59,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.8237527279658,
+            87.51341049718296
+          ]
+        },
+        {
+          "row": 13519,
+          "eye": "right",
+          "frame": 59,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.8237527279658,
+            87.51341049718296
+          ]
+        },
+        {
+          "row": 13520,
+          "eye": "left",
+          "frame": 76,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.90311202216718,
+            83.46411051632072
+          ]
+        },
+        {
+          "row": 13521,
+          "eye": "right",
+          "frame": 76,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.90311202216718,
+            83.46411051632072
+          ]
+        },
+        {
+          "row": 13522,
+          "eye": "left",
+          "frame": 93,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.05407797547386,
+            77.9372302720846
+          ]
+        },
+        {
+          "row": 13523,
+          "eye": "right",
+          "frame": 93,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.05407797547386,
+            77.9372302720846
+          ]
+        },
+        {
+          "row": 13524,
+          "eye": "left",
+          "frame": 110,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            28.079699013892515,
+            77.16906404105362
+          ]
+        },
+        {
+          "row": 13525,
+          "eye": "right",
+          "frame": 110,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            28.079699013892515,
+            77.16906404105362
+          ]
+        },
+        {
+          "row": 13526,
+          "eye": "left",
+          "frame": 127,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.37162730413874,
+            98.66565063104997
+          ]
+        },
+        {
+          "row": 13527,
+          "eye": "right",
+          "frame": 127,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.37162730413874,
+            98.66565063104997
+          ]
+        },
+        {
+          "row": 13528,
+          "eye": "left",
+          "frame": 144,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            52.23519371842089,
+            88.8308151739234
+          ]
+        },
+        {
+          "row": 13529,
+          "eye": "right",
+          "frame": 144,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            52.23519371842089,
+            88.8308151739234
+          ]
+        },
+        {
+          "row": 13530,
+          "eye": "left",
+          "frame": 161,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            74.76324957399866,
+            95.62269212962815
+          ]
+        },
+        {
+          "row": 13531,
+          "eye": "right",
+          "frame": 161,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            74.76324957399866,
+            95.62269212962815
+          ]
+        },
+        {
+          "row": 13532,
+          "eye": "left",
+          "frame": 178,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            54.5482282835438,
+            87.14975803045068
+          ]
+        },
+        {
+          "row": 13533,
+          "eye": "right",
+          "frame": 178,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            54.5482282835438,
+            87.14975803045068
+          ]
+        },
+        {
+          "row": 13534,
+          "eye": "left",
+          "frame": 195,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            81.59963540162447,
+            88.5185462453548
+          ]
+        },
+        {
+          "row": 13535,
+          "eye": "right",
+          "frame": 195,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            81.59963540162447,
+            88.5185462453548
+          ]
+        },
+        {
+          "row": 13536,
+          "eye": "left",
+          "frame": 212,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.13228931225336,
+            91.38188529707013
+          ]
+        },
+        {
+          "row": 13537,
+          "eye": "right",
+          "frame": 212,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.13228931225336,
+            91.38188529707013
+          ]
+        },
+        {
+          "row": 13538,
+          "eye": "left",
+          "frame": 229,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.02799431435871,
+            85.4777911704394
+          ]
+        },
+        {
+          "row": 13539,
+          "eye": "right",
+          "frame": 229,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.02799431435871,
+            85.4777911704394
+          ]
+        },
+        {
+          "row": 13540,
+          "eye": "left",
+          "frame": 246,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.64014059675242,
+            84.44480736999057
+          ]
+        },
+        {
+          "row": 13541,
+          "eye": "right",
+          "frame": 246,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.64014059675242,
+            84.44480736999057
+          ]
+        },
+        {
+          "row": 13542,
+          "eye": "left",
+          "frame": 263,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.35290527065321,
+            83.59991241660968
+          ]
+        },
+        {
+          "row": 13543,
+          "eye": "right",
+          "frame": 263,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.35290527065321,
+            83.59991241660968
+          ]
+        },
+        {
+          "row": 13544,
+          "eye": "left",
+          "frame": 280,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.12945065637143,
+            77.97270285306281
+          ]
+        },
+        {
+          "row": 13545,
+          "eye": "right",
+          "frame": 280,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.12945065637143,
+            77.97270285306281
+          ]
+        },
+        {
+          "row": 13546,
+          "eye": "left",
+          "frame": 297,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            67.33631883980001,
+            66.866933401637
+          ]
+        },
+        {
+          "row": 13547,
+          "eye": "right",
+          "frame": 297,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            67.33631883980001,
+            66.866933401637
+          ]
+        },
+        {
+          "row": 13548,
+          "eye": "left",
+          "frame": 314,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.82232830950333,
+            99.84296410221569
+          ]
+        },
+        {
+          "row": 13549,
+          "eye": "right",
+          "frame": 314,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.82232830950333,
+            99.84296410221569
+          ]
+        },
+        {
+          "row": 13550,
+          "eye": "left",
+          "frame": 331,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.55306918730271,
+            90.59816379745945
+          ]
+        },
+        {
+          "row": 13551,
+          "eye": "right",
+          "frame": 331,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.55306918730271,
+            90.59816379745945
+          ]
+        },
+        {
+          "row": 13552,
+          "eye": "left",
+          "frame": 348,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.18131055510534,
+            95.87163195480082
+          ]
+        },
+        {
+          "row": 13553,
+          "eye": "right",
+          "frame": 348,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.18131055510534,
+            95.87163195480082
+          ]
+        },
+        {
+          "row": 13554,
+          "eye": "left",
+          "frame": 365,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            58.29376533944111,
+            89.78926361285329
+          ]
+        },
+        {
+          "row": 13555,
+          "eye": "right",
+          "frame": 365,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            58.29376533944111,
+            89.78926361285329
+          ]
+        },
+        {
+          "row": 13556,
+          "eye": "left",
+          "frame": 382,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.73027361279638,
+            101.39022269531813
+          ]
+        },
+        {
+          "row": 13557,
+          "eye": "right",
+          "frame": 382,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.73027361279638,
+            101.39022269531813
+          ]
+        },
+        {
+          "row": 13558,
+          "eye": "left",
+          "frame": 399,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            82.15258522928156,
+            90.23144430190223
+          ]
+        },
+        {
+          "row": 13559,
+          "eye": "right",
+          "frame": 399,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            82.15258522928156,
+            90.23144430190223
+          ]
+        },
+        {
+          "row": 13560,
+          "eye": "left",
+          "frame": 416,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.96781309420815,
+            90.10797328266433
+          ]
+        },
+        {
+          "row": 13561,
+          "eye": "right",
+          "frame": 416,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.96781309420815,
+            90.10797328266433
+          ]
+        },
+        {
+          "row": 13562,
+          "eye": "left",
+          "frame": 433,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.16826689771774,
+            87.78094142613668
+          ]
+        },
+        {
+          "row": 13563,
+          "eye": "right",
+          "frame": 433,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.16826689771774,
+            87.78094142613668
+          ]
+        },
+        {
+          "row": 13564,
+          "eye": "left",
+          "frame": 450,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.22459607602417,
+            82.55958934906946
+          ]
+        },
+        {
+          "row": 13565,
+          "eye": "right",
+          "frame": 450,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.22459607602417,
+            82.55958934906946
+          ]
+        },
+        {
+          "row": 13566,
+          "eye": "left",
+          "frame": 467,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            71.76173587346746,
+            80.92177723629001
+          ]
+        },
+        {
+          "row": 13567,
+          "eye": "right",
+          "frame": 467,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            71.76173587346746,
+            80.92177723629001
+          ]
+        },
+        {
+          "row": 13568,
+          "eye": "left",
+          "frame": 484,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            88.30295465133457,
+            60.06513797427952
+          ]
+        },
+        {
+          "row": 13569,
+          "eye": "right",
+          "frame": 484,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            88.30295465133457,
+            60.06513797427952
+          ]
+        },
+        {
+          "row": 13570,
+          "eye": "left",
+          "frame": 501,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.61001583327283,
+            95.33853554150447
+          ]
+        },
+        {
+          "row": 13571,
+          "eye": "right",
+          "frame": 501,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.61001583327283,
+            95.33853554150447
+          ]
+        },
+        {
+          "row": 13572,
+          "eye": "left",
+          "frame": 518,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            69.0554170596851,
+            94.36186818725682
+          ]
+        },
+        {
+          "row": 13573,
+          "eye": "right",
+          "frame": 518,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            69.0554170596851,
+            94.36186818725682
+          ]
+        },
+        {
+          "row": 13574,
+          "eye": "left",
+          "frame": 535,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.55936087606838,
+            95.40198628009091
+          ]
+        },
+        {
+          "row": 13575,
+          "eye": "right",
+          "frame": 535,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.55936087606838,
+            95.40198628009091
+          ]
+        },
+        {
+          "row": 13576,
+          "eye": "left",
+          "frame": 552,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            58.72939234290929,
+            91.49318020767295
+          ]
+        },
+        {
+          "row": 13577,
+          "eye": "right",
+          "frame": 552,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            58.72939234290929,
+            91.49318020767295
+          ]
+        },
+        {
+          "row": 13578,
+          "eye": "left",
+          "frame": 569,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            81.48981872121246,
+            97.29145311986703
+          ]
+        },
+        {
+          "row": 13579,
+          "eye": "right",
+          "frame": 569,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            81.48981872121246,
+            97.29145311986703
+          ]
+        },
+        {
+          "row": 13580,
+          "eye": "left",
+          "frame": 586,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.05757199106563,
+            96.21238236145686
+          ]
+        },
+        {
+          "row": 13581,
+          "eye": "right",
+          "frame": 586,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.05757199106563,
+            96.21238236145686
+          ]
+        },
+        {
+          "row": 13582,
+          "eye": "left",
+          "frame": 603,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.93428065762541,
+            91.79422961567488
+          ]
+        },
+        {
+          "row": 13583,
+          "eye": "right",
+          "frame": 603,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.93428065762541,
+            91.79422961567488
+          ]
+        },
+        {
+          "row": 13584,
+          "eye": "left",
+          "frame": 620,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.63818096916614,
+            91.81910364466718
+          ]
+        },
+        {
+          "row": 13585,
+          "eye": "right",
+          "frame": 620,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.63818096916614,
+            91.81910364466718
+          ]
+        },
+        {
+          "row": 13586,
+          "eye": "left",
+          "frame": 637,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.4271925929281,
+            90.64393385444053
+          ]
+        },
+        {
+          "row": 13587,
+          "eye": "right",
+          "frame": 637,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.4271925929281,
+            90.64393385444053
+          ]
+        },
+        {
+          "row": 13588,
+          "eye": "left",
+          "frame": 654,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.87289172323479,
+            86.2986258244216
+          ]
+        },
+        {
+          "row": 13589,
+          "eye": "right",
+          "frame": 654,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.87289172323479,
+            86.2986258244216
+          ]
+        },
+        {
+          "row": 13590,
+          "eye": "left",
+          "frame": 671,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            50.25874493192508,
+            73.29463821508384
+          ]
+        },
+        {
+          "row": 13591,
+          "eye": "right",
+          "frame": 671,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            50.25874493192508,
+            73.29463821508384
+          ]
+        },
+        {
+          "row": 13592,
+          "eye": "left",
+          "frame": 688,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            73.711691025423,
+            18.50860784329569
+          ]
+        },
+        {
+          "row": 13593,
+          "eye": "right",
+          "frame": 688,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            73.711691025423,
+            18.50860784329569
+          ]
+        },
+        {
+          "row": 13594,
+          "eye": "left",
+          "frame": 705,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            52.80539269145903,
+            94.98790106038669
+          ]
+        },
+        {
+          "row": 13595,
+          "eye": "right",
+          "frame": 705,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            52.80539269145903,
+            94.98790106038669
+          ]
+        },
+        {
+          "row": 13596,
+          "eye": "left",
+          "frame": 722,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.48838592751747,
+            102.06117008397062
+          ]
+        },
+        {
+          "row": 13597,
+          "eye": "right",
+          "frame": 722,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.48838592751747,
+            102.06117008397062
+          ]
+        },
+        {
+          "row": 13598,
+          "eye": "left",
+          "frame": 739,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.23438285256839,
+            65.19782613082778
+          ]
+        },
+        {
+          "row": 13599,
+          "eye": "right",
+          "frame": 739,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.23438285256839,
+            65.19782613082778
+          ]
+        },
+        {
+          "row": 13600,
+          "eye": "left",
+          "frame": 756,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            74.89670070036067,
+            94.66765318364101
+          ]
+        },
+        {
+          "row": 13601,
+          "eye": "right",
+          "frame": 756,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            74.89670070036067,
+            94.66765318364101
+          ]
+        },
+        {
+          "row": 13602,
+          "eye": "left",
+          "frame": 773,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.43075966600857,
+            97.56311989857136
+          ]
+        },
+        {
+          "row": 13603,
+          "eye": "right",
+          "frame": 773,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.43075966600857,
+            97.56311989857136
+          ]
+        },
+        {
+          "row": 13604,
+          "eye": "left",
+          "frame": 790,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            82.3622667658951,
+            93.96660080541147
+          ]
+        },
+        {
+          "row": 13605,
+          "eye": "right",
+          "frame": 790,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            82.3622667658951,
+            93.96660080541147
+          ]
+        },
+        {
+          "row": 13606,
+          "eye": "left",
+          "frame": 807,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.77495520518025,
+            93.64527350246634
+          ]
+        },
+        {
+          "row": 13607,
+          "eye": "right",
+          "frame": 807,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.77495520518025,
+            93.64527350246634
+          ]
+        },
+        {
+          "row": 13608,
+          "eye": "left",
+          "frame": 824,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.53238656575122,
+            92.24964582147011
+          ]
+        },
+        {
+          "row": 13609,
+          "eye": "right",
+          "frame": 824,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.53238656575122,
+            92.24964582147011
+          ]
+        },
+        {
+          "row": 13610,
+          "eye": "left",
+          "frame": 841,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.73416743389856,
+            90.58820880977471
+          ]
+        },
+        {
+          "row": 13611,
+          "eye": "right",
+          "frame": 841,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.73416743389856,
+            90.58820880977471
+          ]
+        },
+        {
+          "row": 13612,
+          "eye": "left",
+          "frame": 858,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            62.27748169432038,
+            85.59438989456366
+          ]
+        },
+        {
+          "row": 13613,
+          "eye": "right",
+          "frame": 858,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            62.27748169432038,
+            85.59438989456366
+          ]
+        },
+        {
+          "row": 13614,
+          "eye": "left",
+          "frame": 875,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.05132939329894,
+            1.4156052648630109
+          ]
+        },
+        {
+          "row": 13615,
+          "eye": "right",
+          "frame": 875,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.05132939329894,
+            1.4156052648630109
+          ]
+        },
+        {
+          "row": 13616,
+          "eye": "left",
+          "frame": 892,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            53.010768956238266,
+            94.50448647434065
+          ]
+        },
+        {
+          "row": 13617,
+          "eye": "right",
+          "frame": 892,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            53.010768956238266,
+            94.50448647434065
+          ]
+        },
+        {
+          "row": 13618,
+          "eye": "left",
+          "frame": 909,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.52566854543896,
+            94.68133652392748
+          ]
+        },
+        {
+          "row": 13619,
+          "eye": "right",
+          "frame": 909,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.52566854543896,
+            94.68133652392748
+          ]
+        },
+        {
+          "row": 13620,
+          "eye": "left",
+          "frame": 926,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.69968221750511,
+            86.86575287504532
+          ]
+        },
+        {
+          "row": 13621,
+          "eye": "right",
+          "frame": 926,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.69968221750511,
+            86.86575287504532
+          ]
+        },
+        {
+          "row": 13622,
+          "eye": "left",
+          "frame": 943,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            58.52461612045648,
+            92.1564694003041
+          ]
+        },
+        {
+          "row": 13623,
+          "eye": "right",
+          "frame": 943,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            58.52461612045648,
+            92.1564694003041
+          ]
+        },
+        {
+          "row": 13624,
+          "eye": "left",
+          "frame": 960,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.35047772318885,
+            98.0719402540508
+          ]
+        },
+        {
+          "row": 13625,
+          "eye": "right",
+          "frame": 960,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.35047772318885,
+            98.0719402540508
+          ]
+        },
+        {
+          "row": 13626,
+          "eye": "left",
+          "frame": 977,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.1420102614687,
+            94.102899706064
+          ]
+        },
+        {
+          "row": 13627,
+          "eye": "right",
+          "frame": 977,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.1420102614687,
+            94.102899706064
+          ]
+        },
+        {
+          "row": 13628,
+          "eye": "left",
+          "frame": 994,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.23941408007607,
+            92.91301461685737
+          ]
+        },
+        {
+          "row": 13629,
+          "eye": "right",
+          "frame": 994,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.23941408007607,
+            92.91301461685737
+          ]
+        },
+        {
+          "row": 13630,
+          "eye": "left",
+          "frame": 1011,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.6042999967327,
+            89.39859491189927
+          ]
+        },
+        {
+          "row": 13631,
+          "eye": "right",
+          "frame": 1011,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.6042999967327,
+            89.39859491189927
+          ]
+        },
+        {
+          "row": 13632,
+          "eye": "left",
+          "frame": 1028,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.29424858869923,
+            83.47425864232265
+          ]
+        },
+        {
+          "row": 13633,
+          "eye": "right",
+          "frame": 1028,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.29424858869923,
+            83.47425864232265
+          ]
+        },
+        {
+          "row": 13634,
+          "eye": "left",
+          "frame": 1045,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            86.67907683271766,
+            79.19032265793197
+          ]
+        },
+        {
+          "row": 13635,
+          "eye": "right",
+          "frame": 1045,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            86.67907683271766,
+            79.19032265793197
+          ]
+        },
+        {
+          "row": 13636,
+          "eye": "left",
+          "frame": 1062,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            61.183967060076654,
+            95.89395418354215
+          ]
+        },
+        {
+          "row": 13637,
+          "eye": "right",
+          "frame": 1062,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            61.183967060076654,
+            95.89395418354215
+          ]
+        },
+        {
+          "row": 13638,
+          "eye": "left",
+          "frame": 1079,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.66592435032683,
+            94.57147076750381
+          ]
+        },
+        {
+          "row": 13639,
+          "eye": "right",
+          "frame": 1079,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.66592435032683,
+            94.57147076750381
+          ]
+        },
+        {
+          "row": 13640,
+          "eye": "left",
+          "frame": 1096,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.92622091750361,
+            98.32325215518883
+          ]
+        },
+        {
+          "row": 13641,
+          "eye": "right",
+          "frame": 1096,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.92622091750361,
+            98.32325215518883
+          ]
+        },
+        {
+          "row": 13642,
+          "eye": "left",
+          "frame": 1113,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            70.14280025239697,
+            91.72460545804279
+          ]
+        },
+        {
+          "row": 13643,
+          "eye": "right",
+          "frame": 1113,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            70.14280025239697,
+            91.72460545804279
+          ]
+        },
+        {
+          "row": 13644,
+          "eye": "left",
+          "frame": 1130,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.09555693041624,
+            92.88716245416106
+          ]
+        },
+        {
+          "row": 13645,
+          "eye": "right",
+          "frame": 1130,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.09555693041624,
+            92.88716245416106
+          ]
+        },
+        {
+          "row": 13646,
+          "eye": "left",
+          "frame": 1147,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            89.70022102369808,
+            84.9491306782508
+          ]
+        },
+        {
+          "row": 13647,
+          "eye": "right",
+          "frame": 1147,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            89.70022102369808,
+            84.9491306782508
+          ]
+        },
+        {
+          "row": 13648,
+          "eye": "left",
+          "frame": 1164,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            82.39691394458097,
+            94.48320143384409
+          ]
+        },
+        {
+          "row": 13649,
+          "eye": "right",
+          "frame": 1164,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            82.39691394458097,
+            94.48320143384409
+          ]
+        },
+        {
+          "row": 13650,
+          "eye": "left",
+          "frame": 1181,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.53266144311733,
+            95.1720863936637
+          ]
+        },
+        {
+          "row": 13651,
+          "eye": "right",
+          "frame": 1181,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.53266144311733,
+            95.1720863936637
+          ]
+        },
+        {
+          "row": 13652,
+          "eye": "left",
+          "frame": 1197,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.88638043129443,
+            93.21989047201046
+          ]
+        },
+        {
+          "row": 13653,
+          "eye": "right",
+          "frame": 1197,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.88638043129443,
+            93.21989047201046
+          ]
+        },
+        {
+          "row": 13654,
+          "eye": "left",
+          "frame": 1213,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.86197562391679,
+            86.34641829502735
+          ]
+        },
+        {
+          "row": 13655,
+          "eye": "right",
+          "frame": 1213,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.86197562391679,
+            86.34641829502735
+          ]
+        },
+        {
+          "row": 13656,
+          "eye": "left",
+          "frame": 1229,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            71.89935623282396,
+            82.12425522131349
+          ]
+        },
+        {
+          "row": 13657,
+          "eye": "right",
+          "frame": 1229,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            71.89935623282396,
+            82.12425522131349
+          ]
+        },
+        {
+          "row": 13658,
+          "eye": "left",
+          "frame": 1245,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            81.78072455322504,
+            40.92180323383917
+          ]
+        },
+        {
+          "row": 13659,
+          "eye": "right",
+          "frame": 1245,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            81.78072455322504,
+            40.92180323383917
+          ]
+        },
+        {
+          "row": 13660,
+          "eye": "left",
+          "frame": 1261,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            56.826398662495244,
+            93.74903806363253
+          ]
+        },
+        {
+          "row": 13661,
+          "eye": "right",
+          "frame": 1261,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            56.826398662495244,
+            93.74903806363253
+          ]
+        },
+        {
+          "row": 13662,
+          "eye": "left",
+          "frame": 1277,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            44.38641756237769,
+            93.80502391009094
+          ]
+        },
+        {
+          "row": 13663,
+          "eye": "right",
+          "frame": 1277,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            44.38641756237769,
+            93.80502391009094
+          ]
+        },
+        {
+          "row": 13664,
+          "eye": "left",
+          "frame": 1293,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.37309205538189,
+            92.92725470872514
+          ]
+        },
+        {
+          "row": 13665,
+          "eye": "right",
+          "frame": 1293,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.37309205538189,
+            92.92725470872514
+          ]
+        },
+        {
+          "row": 13666,
+          "eye": "left",
+          "frame": 1309,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            66.79298790334968,
+            91.88718664538473
+          ]
+        },
+        {
+          "row": 13667,
+          "eye": "right",
+          "frame": 1309,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            66.79298790334968,
+            91.88718664538473
+          ]
+        },
+        {
+          "row": 13668,
+          "eye": "left",
+          "frame": 1325,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.19778163102112,
+            102.4860676898318
+          ]
+        },
+        {
+          "row": 13669,
+          "eye": "right",
+          "frame": 1325,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.19778163102112,
+            102.4860676898318
+          ]
+        },
+        {
+          "row": 13670,
+          "eye": "left",
+          "frame": 1341,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.68753069046232,
+            93.81322638578925
+          ]
+        },
+        {
+          "row": 13671,
+          "eye": "right",
+          "frame": 1341,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.68753069046232,
+            93.81322638578925
+          ]
+        },
+        {
+          "row": 13672,
+          "eye": "left",
+          "frame": 1357,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.77496865840004,
+            94.51370502096539
+          ]
+        },
+        {
+          "row": 13673,
+          "eye": "right",
+          "frame": 1357,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.77496865840004,
+            94.51370502096539
+          ]
+        },
+        {
+          "row": 13674,
+          "eye": "left",
+          "frame": 1373,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.24316812843048,
+            97.04320666595025
+          ]
+        },
+        {
+          "row": 13675,
+          "eye": "right",
+          "frame": 1373,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.24316812843048,
+            97.04320666595025
+          ]
+        },
+        {
+          "row": 13676,
+          "eye": "left",
+          "frame": 1389,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.25958047012452,
+            92.27206182043668
+          ]
+        },
+        {
+          "row": 13677,
+          "eye": "right",
+          "frame": 1389,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.25958047012452,
+            92.27206182043668
+          ]
+        },
+        {
+          "row": 13678,
+          "eye": "left",
+          "frame": 1405,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.35561965546661,
+            89.55566599769712
+          ]
+        },
+        {
+          "row": 13679,
+          "eye": "right",
+          "frame": 1405,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.35561965546661,
+            89.55566599769712
+          ]
+        },
+        {
+          "row": 13680,
+          "eye": "left",
+          "frame": 1421,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            66.5780051909681,
+            85.58841733657012
+          ]
+        },
+        {
+          "row": 13681,
+          "eye": "right",
+          "frame": 1421,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            66.5780051909681,
+            85.58841733657012
+          ]
+        },
+        {
+          "row": 13682,
+          "eye": "left",
+          "frame": 1437,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.94416129692931,
+            2.478199581798549
+          ]
+        },
+        {
+          "row": 13683,
+          "eye": "right",
+          "frame": 1437,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.94416129692931,
+            2.478199581798549
+          ]
+        },
+        {
+          "row": 13684,
+          "eye": "left",
+          "frame": 1453,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            58.200090957989836,
+            96.26550647686886
+          ]
+        },
+        {
+          "row": 13685,
+          "eye": "right",
+          "frame": 1453,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            58.200090957989836,
+            96.26550647686886
+          ]
+        },
+        {
+          "row": 13686,
+          "eye": "left",
+          "frame": 1469,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.86153548169369,
+            93.16773566112724
+          ]
+        },
+        {
+          "row": 13687,
+          "eye": "right",
+          "frame": 1469,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.86153548169369,
+            93.16773566112724
+          ]
+        },
+        {
+          "row": 13688,
+          "eye": "left",
+          "frame": 1485,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.51630942609165,
+            99.86102362944354
+          ]
+        },
+        {
+          "row": 13689,
+          "eye": "right",
+          "frame": 1485,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.51630942609165,
+            99.86102362944354
+          ]
+        },
+        {
+          "row": 13690,
+          "eye": "left",
+          "frame": 1501,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            45.9569186995312,
+            97.3063549228219
+          ]
+        },
+        {
+          "row": 13691,
+          "eye": "right",
+          "frame": 1501,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            45.9569186995312,
+            97.3063549228219
+          ]
+        },
+        {
+          "row": 13692,
+          "eye": "left",
+          "frame": 1517,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.52888503123883,
+            98.40509345287914
+          ]
+        },
+        {
+          "row": 13693,
+          "eye": "right",
+          "frame": 1517,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.52888503123883,
+            98.40509345287914
+          ]
+        },
+        {
+          "row": 13694,
+          "eye": "left",
+          "frame": 1533,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            83.6559774007842,
+            96.18567826076446
+          ]
+        },
+        {
+          "row": 13695,
+          "eye": "right",
+          "frame": 1533,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            83.6559774007842,
+            96.18567826076446
+          ]
+        },
+        {
+          "row": 13696,
+          "eye": "left",
+          "frame": 1549,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            81.67198736664714,
+            95.39525595487902
+          ]
+        },
+        {
+          "row": 13697,
+          "eye": "right",
+          "frame": 1549,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            81.67198736664714,
+            95.39525595487902
+          ]
+        },
+        {
+          "row": 13698,
+          "eye": "left",
+          "frame": 1565,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.71605049206084,
+            93.19046965004382
+          ]
+        },
+        {
+          "row": 13699,
+          "eye": "right",
+          "frame": 1565,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.71605049206084,
+            93.19046965004382
+          ]
+        },
+        {
+          "row": 13700,
+          "eye": "left",
+          "frame": 1581,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.43460170611927,
+            84.86650860972661
+          ]
+        },
+        {
+          "row": 13701,
+          "eye": "right",
+          "frame": 1581,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.43460170611927,
+            84.86650860972661
+          ]
+        },
+        {
+          "row": 13702,
+          "eye": "left",
+          "frame": 1597,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            34.75052512895358,
+            72.14843893199809
+          ]
+        },
+        {
+          "row": 13703,
+          "eye": "right",
+          "frame": 1597,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            34.75052512895358,
+            72.14843893199809
+          ]
+        },
+        {
+          "row": 13704,
+          "eye": "left",
+          "frame": 1613,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            71.59787934246783,
+            96.3403380488515
+          ]
+        },
+        {
+          "row": 13705,
+          "eye": "right",
+          "frame": 1613,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            71.59787934246783,
+            96.3403380488515
+          ]
+        },
+        {
+          "row": 13706,
+          "eye": "left",
+          "frame": 1629,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            41.68973807691462,
+            97.81974704907218
+          ]
+        },
+        {
+          "row": 13707,
+          "eye": "right",
+          "frame": 1629,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            41.68973807691462,
+            97.81974704907218
+          ]
+        },
+        {
+          "row": 13708,
+          "eye": "left",
+          "frame": 1645,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.09729431543067,
+            95.15906534360008
+          ]
+        },
+        {
+          "row": 13709,
+          "eye": "right",
+          "frame": 1645,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.09729431543067,
+            95.15906534360008
+          ]
+        },
+        {
+          "row": 13710,
+          "eye": "left",
+          "frame": 1661,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.32169381430316,
+            54.855929267647156
+          ]
+        },
+        {
+          "row": 13711,
+          "eye": "right",
+          "frame": 1661,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            72.32169381430316,
+            54.855929267647156
+          ]
+        },
+        {
+          "row": 13712,
+          "eye": "left",
+          "frame": 1677,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            43.959414058973294,
+            94.41406166565093
+          ]
+        },
+        {
+          "row": 13713,
+          "eye": "right",
+          "frame": 1677,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            43.959414058973294,
+            94.41406166565093
+          ]
+        },
+        {
+          "row": 13714,
+          "eye": "left",
+          "frame": 1693,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            74.86809843904643,
+            102.85657908002695
+          ]
+        },
+        {
+          "row": 13715,
+          "eye": "right",
+          "frame": 1693,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            74.86809843904643,
+            102.85657908002695
+          ]
+        },
+        {
+          "row": 13716,
+          "eye": "left",
+          "frame": 1709,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.09368015791466,
+            97.21005894441473
+          ]
+        },
+        {
+          "row": 13717,
+          "eye": "right",
+          "frame": 1709,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.09368015791466,
+            97.21005894441473
+          ]
+        },
+        {
+          "row": 13718,
+          "eye": "left",
+          "frame": 1725,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.49873040652494,
+            95.73235241557558
+          ]
+        },
+        {
+          "row": 13719,
+          "eye": "right",
+          "frame": 1725,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.49873040652494,
+            95.73235241557558
+          ]
+        },
+        {
+          "row": 13720,
+          "eye": "left",
+          "frame": 1741,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.27046888309002,
+            96.61712483549029
+          ]
+        },
+        {
+          "row": 13721,
+          "eye": "right",
+          "frame": 1741,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.27046888309002,
+            96.61712483549029
+          ]
+        },
+        {
+          "row": 13722,
+          "eye": "left",
+          "frame": 1757,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.31086019214379,
+            92.9586985102715
+          ]
+        },
+        {
+          "row": 13723,
+          "eye": "right",
+          "frame": 1757,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.31086019214379,
+            92.9586985102715
+          ]
+        },
+        {
+          "row": 13724,
+          "eye": "left",
+          "frame": 1773,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.84030471263941,
+            92.13106958883321
+          ]
+        },
+        {
+          "row": 13725,
+          "eye": "right",
+          "frame": 1773,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.84030471263941,
+            92.13106958883321
+          ]
+        },
+        {
+          "row": 13726,
+          "eye": "left",
+          "frame": 1789,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            70.46478721995226,
+            86.14267165695507
+          ]
+        },
+        {
+          "row": 13727,
+          "eye": "right",
+          "frame": 1789,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            70.46478721995226,
+            86.14267165695507
+          ]
+        },
+        {
+          "row": 13728,
+          "eye": "left",
+          "frame": 1805,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.69614970736997,
+            85.64801882802966
+          ]
+        },
+        {
+          "row": 13729,
+          "eye": "right",
+          "frame": 1805,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            77.69614970736997,
+            85.64801882802966
+          ]
+        },
+        {
+          "row": 13730,
+          "eye": "left",
+          "frame": 1821,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            70.08430299623112,
+            98.10889961686964
+          ]
+        },
+        {
+          "row": 13731,
+          "eye": "right",
+          "frame": 1821,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            70.08430299623112,
+            98.10889961686964
+          ]
+        },
+        {
+          "row": 13732,
+          "eye": "left",
+          "frame": 1837,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            44.02771316285654,
+            94.61301397706939
+          ]
+        },
+        {
+          "row": 13733,
+          "eye": "right",
+          "frame": 1837,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            44.02771316285654,
+            94.61301397706939
+          ]
+        },
+        {
+          "row": 13734,
+          "eye": "left",
+          "frame": 1853,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.40491156044925,
+            93.82659821406446
+          ]
+        },
+        {
+          "row": 13735,
+          "eye": "right",
+          "frame": 1853,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            76.40491156044925,
+            93.82659821406446
+          ]
+        },
+        {
+          "row": 13736,
+          "eye": "left",
+          "frame": 1869,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            65.5097532843835,
+            93.55305155902613
+          ]
+        },
+        {
+          "row": 13737,
+          "eye": "right",
+          "frame": 1869,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            65.5097532843835,
+            93.55305155902613
+          ]
+        },
+        {
+          "row": 13738,
+          "eye": "left",
+          "frame": 1885,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            70.83007710408216,
+            95.03122389109163
+          ]
+        },
+        {
+          "row": 13739,
+          "eye": "right",
+          "frame": 1885,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            70.83007710408216,
+            95.03122389109163
+          ]
+        },
+        {
+          "row": 13740,
+          "eye": "left",
+          "frame": 1901,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.14986388981318,
+            98.29905561060893
+          ]
+        },
+        {
+          "row": 13741,
+          "eye": "right",
+          "frame": 1901,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            75.14986388981318,
+            98.29905561060893
+          ]
+        },
+        {
+          "row": 13742,
+          "eye": "left",
+          "frame": 1917,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.09350551747508,
+            97.2451751803982
+          ]
+        },
+        {
+          "row": 13743,
+          "eye": "right",
+          "frame": 1917,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.09350551747508,
+            97.2451751803982
+          ]
+        },
+        {
+          "row": 13744,
+          "eye": "left",
+          "frame": 1933,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.28278641655055,
+            97.20159705581135
+          ]
+        },
+        {
+          "row": 13745,
+          "eye": "right",
+          "frame": 1933,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.28278641655055,
+            97.20159705581135
+          ]
+        },
+        {
+          "row": 13746,
+          "eye": "left",
+          "frame": 1949,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.47385410611922,
+            97.11959849525985
+          ]
+        },
+        {
+          "row": 13747,
+          "eye": "right",
+          "frame": 1949,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.47385410611922,
+            97.11959849525985
+          ]
+        },
+        {
+          "row": 13748,
+          "eye": "left",
+          "frame": 1965,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.60594068337697,
+            96.55790370598547
+          ]
+        },
+        {
+          "row": 13749,
+          "eye": "right",
+          "frame": 1965,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.60594068337697,
+            96.55790370598547
+          ]
+        },
+        {
+          "row": 13750,
+          "eye": "left",
+          "frame": 1981,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.08323289079013,
+            96.49308506996286
+          ]
+        },
+        {
+          "row": 13751,
+          "eye": "right",
+          "frame": 1981,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.08323289079013,
+            96.49308506996286
+          ]
+        },
+        {
+          "row": 13752,
+          "eye": "left",
+          "frame": 1997,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.06787035950445,
+            97.60122558999458
+          ]
+        },
+        {
+          "row": 13753,
+          "eye": "right",
+          "frame": 1997,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            80.06787035950445,
+            97.60122558999458
+          ]
+        },
+        {
+          "row": 13754,
+          "eye": "left",
+          "frame": 2013,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.52671451509762,
+            97.6509546346923
+          ]
+        },
+        {
+          "row": 13755,
+          "eye": "right",
+          "frame": 2013,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.52671451509762,
+            97.6509546346923
+          ]
+        },
+        {
+          "row": 13756,
+          "eye": "left",
+          "frame": 2029,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.85314695133636,
+            97.77024993706397
+          ]
+        },
+        {
+          "row": 13757,
+          "eye": "right",
+          "frame": 2029,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.85314695133636,
+            97.77024993706397
+          ]
+        },
+        {
+          "row": 13758,
+          "eye": "left",
+          "frame": 2045,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.45471683772395,
+            97.95747871626162
+          ]
+        },
+        {
+          "row": 13759,
+          "eye": "right",
+          "frame": 2045,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            78.45471683772395,
+            97.95747871626162
+          ]
+        },
+        {
+          "row": 13760,
+          "eye": "left",
+          "frame": 2061,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.05042668803131,
+            97.92891164204593
+          ]
+        },
+        {
+          "row": 13761,
+          "eye": "right",
+          "frame": 2061,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            79.05042668803131,
+            97.92891164204593
+          ]
+        }
+      ],
+      "maximum_body_sync_ms": 1.9200054204588923,
+      "markers_sha256": "d72680845469e933d995dee352608a588a45d48abcb89bd0e7a2db62e5faf107",
+      "motion_sha256": "757275a3ad347dcead097eab1219c2f089a67bf39fd6fb4a62a1d93b20c9071e",
+      "model_sha256": "b2a3686c9d6d218ff6822fba411c607a3c8125a70af340f384ce68bebecabe0e"
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D03/session_013",
+      "split": {
+        "train": 250
+      },
+      "counts": {
+        "all": {
+          "images": 250,
+          "valid_label_counts": [
+            250,
+            250
+          ],
+          "over_deg": {
+            "10": {
+              "joint_labels": 260,
+              "images": 250
+            },
+            "20": {
+              "joint_labels": 0,
+              "images": 0
+            },
+            "30": {
+              "joint_labels": 0,
+              "images": 0
+            },
+            "45": {
+              "joint_labels": 0,
+              "images": 0
+            }
+          }
+        },
+        "previously_verified_window": {
+          "images": 26,
+          "valid_label_counts": [
+            26,
+            26
+          ],
+          "over_deg": {
+            "10": {
+              "joint_labels": 34,
+              "images": 26
+            },
+            "20": {
+              "joint_labels": 0,
+              "images": 0
+            },
+            "30": {
+              "joint_labels": 0,
+              "images": 0
+            },
+            "45": {
+              "joint_labels": 0,
+              "images": 0
+            }
+          }
+        },
+        "outside_window": {
+          "images": 224,
+          "valid_label_counts": [
+            224,
+            224
+          ],
+          "over_deg": {
+            "10": {
+              "joint_labels": 226,
+              "images": 224
+            },
+            "20": {
+              "joint_labels": 0,
+              "images": 0
+            },
+            "30": {
+              "joint_labels": 0,
+              "images": 0
+            },
+            "45": {
+              "joint_labels": 0,
+              "images": 0
+            }
+          }
+        }
+      },
+      "rows": [
+        {
+          "row": 2500,
+          "eye": "left",
+          "frame": 4,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.30518718527765,
+            15.778527001899308
+          ]
+        },
+        {
+          "row": 2501,
+          "eye": "right",
+          "frame": 4,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.30518718527765,
+            15.778527001899308
+          ]
+        },
+        {
+          "row": 2502,
+          "eye": "left",
+          "frame": 11,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.363180461569224,
+            15.730650640006555
+          ]
+        },
+        {
+          "row": 2503,
+          "eye": "right",
+          "frame": 11,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.363180461569224,
+            15.730650640006555
+          ]
+        },
+        {
+          "row": 2504,
+          "eye": "left",
+          "frame": 18,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.372570592707506,
+            15.80169539379666
+          ]
+        },
+        {
+          "row": 2505,
+          "eye": "right",
+          "frame": 18,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.372570592707506,
+            15.80169539379666
+          ]
+        },
+        {
+          "row": 2506,
+          "eye": "left",
+          "frame": 25,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.376619419605966,
+            15.790733388691802
+          ]
+        },
+        {
+          "row": 2507,
+          "eye": "right",
+          "frame": 25,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.376619419605966,
+            15.790733388691802
+          ]
+        },
+        {
+          "row": 2508,
+          "eye": "left",
+          "frame": 32,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.360712126161438,
+            15.760615916187389
+          ]
+        },
+        {
+          "row": 2509,
+          "eye": "right",
+          "frame": 32,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.360712126161438,
+            15.760615916187389
+          ]
+        },
+        {
+          "row": 2510,
+          "eye": "left",
+          "frame": 39,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.360484326998236,
+            15.829897071343076
+          ]
+        },
+        {
+          "row": 2511,
+          "eye": "right",
+          "frame": 39,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.360484326998236,
+            15.829897071343076
+          ]
+        },
+        {
+          "row": 2512,
+          "eye": "left",
+          "frame": 46,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.203510830284916,
+            15.83784102200815
+          ]
+        },
+        {
+          "row": 2513,
+          "eye": "right",
+          "frame": 46,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.203510830284916,
+            15.83784102200815
+          ]
+        },
+        {
+          "row": 2514,
+          "eye": "left",
+          "frame": 53,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.361301536079406,
+            15.79829917470099
+          ]
+        },
+        {
+          "row": 2515,
+          "eye": "right",
+          "frame": 53,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.361301536079406,
+            15.79829917470099
+          ]
+        },
+        {
+          "row": 2516,
+          "eye": "left",
+          "frame": 60,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.338047324958621,
+            15.754530957265146
+          ]
+        },
+        {
+          "row": 2517,
+          "eye": "right",
+          "frame": 60,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.338047324958621,
+            15.754530957265146
+          ]
+        },
+        {
+          "row": 2518,
+          "eye": "left",
+          "frame": 67,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.355075846973861,
+            15.72328480715566
+          ]
+        },
+        {
+          "row": 2519,
+          "eye": "right",
+          "frame": 67,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.355075846973861,
+            15.72328480715566
+          ]
+        },
+        {
+          "row": 2520,
+          "eye": "left",
+          "frame": 74,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.341852011018343,
+            15.673797908330997
+          ]
+        },
+        {
+          "row": 2521,
+          "eye": "right",
+          "frame": 74,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.341852011018343,
+            15.673797908330997
+          ]
+        },
+        {
+          "row": 2522,
+          "eye": "left",
+          "frame": 81,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.305145801894664,
+            15.623007556913478
+          ]
+        },
+        {
+          "row": 2523,
+          "eye": "right",
+          "frame": 81,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.305145801894664,
+            15.623007556913478
+          ]
+        },
+        {
+          "row": 2524,
+          "eye": "left",
+          "frame": 88,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.371315831227964,
+            15.339327783519312
+          ]
+        },
+        {
+          "row": 2525,
+          "eye": "right",
+          "frame": 88,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.371315831227964,
+            15.339327783519312
+          ]
+        },
+        {
+          "row": 2526,
+          "eye": "left",
+          "frame": 95,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.239095316097437,
+            15.048399078171897
+          ]
+        },
+        {
+          "row": 2527,
+          "eye": "right",
+          "frame": 95,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.239095316097437,
+            15.048399078171897
+          ]
+        },
+        {
+          "row": 2528,
+          "eye": "left",
+          "frame": 102,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            8.981118542199352,
+            16.255284934433114
+          ]
+        },
+        {
+          "row": 2529,
+          "eye": "right",
+          "frame": 102,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            8.981118542199352,
+            16.255284934433114
+          ]
+        },
+        {
+          "row": 2530,
+          "eye": "left",
+          "frame": 109,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.466923350067022,
+            16.16767574523893
+          ]
+        },
+        {
+          "row": 2531,
+          "eye": "right",
+          "frame": 109,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.466923350067022,
+            16.16767574523893
+          ]
+        },
+        {
+          "row": 2532,
+          "eye": "left",
+          "frame": 445,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.799922469659519,
+            16.12289263782813
+          ]
+        },
+        {
+          "row": 2533,
+          "eye": "right",
+          "frame": 448,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.799922469659519,
+            16.12289263782813
+          ]
+        },
+        {
+          "row": 2534,
+          "eye": "left",
+          "frame": 451,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.887835285582241,
+            16.528230950805533
+          ]
+        },
+        {
+          "row": 2535,
+          "eye": "right",
+          "frame": 454,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.887835285582241,
+            16.528230950805533
+          ]
+        },
+        {
+          "row": 2536,
+          "eye": "left",
+          "frame": 458,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.812042046966152,
+            17.08437254330802
+          ]
+        },
+        {
+          "row": 2537,
+          "eye": "right",
+          "frame": 461,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.812042046966152,
+            17.08437254330802
+          ]
+        },
+        {
+          "row": 2538,
+          "eye": "left",
+          "frame": 469,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.911657654831904,
+            18.638491961371294
+          ]
+        },
+        {
+          "row": 2539,
+          "eye": "right",
+          "frame": 472,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.911657654831904,
+            18.638491961371294
+          ]
+        },
+        {
+          "row": 2540,
+          "eye": "left",
+          "frame": 473,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.931070548735466,
+            17.977974613555187
+          ]
+        },
+        {
+          "row": 2541,
+          "eye": "right",
+          "frame": 476,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.931070548735466,
+            17.977974613555187
+          ]
+        },
+        {
+          "row": 2542,
+          "eye": "left",
+          "frame": 480,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            10.02193053614772,
+            16.743072146536697
+          ]
+        },
+        {
+          "row": 2543,
+          "eye": "right",
+          "frame": 483,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            10.02193053614772,
+            16.743072146536697
+          ]
+        },
+        {
+          "row": 2544,
+          "eye": "left",
+          "frame": 487,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.809576978778486,
+            16.19404711989936
+          ]
+        },
+        {
+          "row": 2545,
+          "eye": "right",
+          "frame": 490,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.809576978778486,
+            16.19404711989936
+          ]
+        },
+        {
+          "row": 2546,
+          "eye": "left",
+          "frame": 494,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.599258983917188,
+            16.389727374464485
+          ]
+        },
+        {
+          "row": 2547,
+          "eye": "right",
+          "frame": 497,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.599258983917188,
+            16.389727374464485
+          ]
+        },
+        {
+          "row": 2548,
+          "eye": "left",
+          "frame": 501,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.90921388644105,
+            16.156341471348004
+          ]
+        },
+        {
+          "row": 2549,
+          "eye": "right",
+          "frame": 504,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.90921388644105,
+            16.156341471348004
+          ]
+        },
+        {
+          "row": 2550,
+          "eye": "left",
+          "frame": 508,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.714444321287198,
+            16.011095822278968
+          ]
+        },
+        {
+          "row": 2551,
+          "eye": "right",
+          "frame": 511,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.714444321287198,
+            16.011095822278968
+          ]
+        },
+        {
+          "row": 2552,
+          "eye": "left",
+          "frame": 515,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.606830731571268,
+            15.890579408355578
+          ]
+        },
+        {
+          "row": 2553,
+          "eye": "right",
+          "frame": 518,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.606830731571268,
+            15.890579408355578
+          ]
+        },
+        {
+          "row": 2554,
+          "eye": "left",
+          "frame": 522,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.55688580300506,
+            15.682627522321713
+          ]
+        },
+        {
+          "row": 2555,
+          "eye": "right",
+          "frame": 525,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.55688580300506,
+            15.682627522321713
+          ]
+        },
+        {
+          "row": 2556,
+          "eye": "left",
+          "frame": 529,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.566194472780802,
+            15.642928600617186
+          ]
+        },
+        {
+          "row": 2557,
+          "eye": "right",
+          "frame": 532,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.566194472780802,
+            15.642928600617186
+          ]
+        },
+        {
+          "row": 2558,
+          "eye": "left",
+          "frame": 536,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.5759150454096,
+            15.491886090060882
+          ]
+        },
+        {
+          "row": 2559,
+          "eye": "right",
+          "frame": 539,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.5759150454096,
+            15.491886090060882
+          ]
+        },
+        {
+          "row": 2560,
+          "eye": "left",
+          "frame": 543,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.5982224353537,
+            15.902676042613116
+          ]
+        },
+        {
+          "row": 2561,
+          "eye": "right",
+          "frame": 546,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.5982224353537,
+            15.902676042613116
+          ]
+        },
+        {
+          "row": 2562,
+          "eye": "left",
+          "frame": 550,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.600492359332627,
+            15.48409352833046
+          ]
+        },
+        {
+          "row": 2563,
+          "eye": "right",
+          "frame": 553,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.600492359332627,
+            15.48409352833046
+          ]
+        },
+        {
+          "row": 2564,
+          "eye": "left",
+          "frame": 557,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.614873813340813,
+            15.4641676986972
+          ]
+        },
+        {
+          "row": 2565,
+          "eye": "right",
+          "frame": 560,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.614873813340813,
+            15.4641676986972
+          ]
+        },
+        {
+          "row": 2566,
+          "eye": "left",
+          "frame": 564,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.564293233906662,
+            15.548013028868208
+          ]
+        },
+        {
+          "row": 2567,
+          "eye": "right",
+          "frame": 567,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.564293233906662,
+            15.548013028868208
+          ]
+        },
+        {
+          "row": 2568,
+          "eye": "left",
+          "frame": 571,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.607980439703788,
+            15.741913116825305
+          ]
+        },
+        {
+          "row": 2569,
+          "eye": "right",
+          "frame": 574,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.607980439703788,
+            15.741913116825305
+          ]
+        },
+        {
+          "row": 2570,
+          "eye": "left",
+          "frame": 578,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.65563478454853,
+            15.814697796449446
+          ]
+        },
+        {
+          "row": 2571,
+          "eye": "right",
+          "frame": 581,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.65563478454853,
+            15.814697796449446
+          ]
+        },
+        {
+          "row": 2572,
+          "eye": "left",
+          "frame": 585,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.813774199194732,
+            15.883444196893695
+          ]
+        },
+        {
+          "row": 2573,
+          "eye": "right",
+          "frame": 588,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.813774199194732,
+            15.883444196893695
+          ]
+        },
+        {
+          "row": 2574,
+          "eye": "left",
+          "frame": 592,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.546881498361792,
+            15.842866821017434
+          ]
+        },
+        {
+          "row": 2575,
+          "eye": "right",
+          "frame": 595,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.546881498361792,
+            15.842866821017434
+          ]
+        },
+        {
+          "row": 2576,
+          "eye": "left",
+          "frame": 599,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.16775133182385,
+            16.011026220877202
+          ]
+        },
+        {
+          "row": 2577,
+          "eye": "right",
+          "frame": 602,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.16775133182385,
+            16.011026220877202
+          ]
+        },
+        {
+          "row": 2578,
+          "eye": "left",
+          "frame": 606,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.220348643543202,
+            15.976140023989192
+          ]
+        },
+        {
+          "row": 2579,
+          "eye": "right",
+          "frame": 609,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.220348643543202,
+            15.976140023989192
+          ]
+        },
+        {
+          "row": 2580,
+          "eye": "left",
+          "frame": 613,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.579416922213737,
+            16.258693629080295
+          ]
+        },
+        {
+          "row": 2581,
+          "eye": "right",
+          "frame": 616,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.579416922213737,
+            16.258693629080295
+          ]
+        },
+        {
+          "row": 2582,
+          "eye": "left",
+          "frame": 620,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.847447599779086,
+            16.74731512181596
+          ]
+        },
+        {
+          "row": 2583,
+          "eye": "right",
+          "frame": 623,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.847447599779086,
+            16.74731512181596
+          ]
+        },
+        {
+          "row": 2584,
+          "eye": "left",
+          "frame": 630,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            10.243615090467577,
+            18.12535966719902
+          ]
+        },
+        {
+          "row": 2585,
+          "eye": "right",
+          "frame": 633,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            10.243615090467577,
+            18.12535966719902
+          ]
+        },
+        {
+          "row": 2586,
+          "eye": "left",
+          "frame": 634,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            10.272668883891484,
+            17.896463176453544
+          ]
+        },
+        {
+          "row": 2587,
+          "eye": "right",
+          "frame": 637,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            10.272668883891484,
+            17.896463176453544
+          ]
+        },
+        {
+          "row": 2588,
+          "eye": "left",
+          "frame": 641,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            10.134577198801288,
+            17.20143767544144
+          ]
+        },
+        {
+          "row": 2589,
+          "eye": "right",
+          "frame": 644,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            10.134577198801288,
+            17.20143767544144
+          ]
+        },
+        {
+          "row": 2590,
+          "eye": "left",
+          "frame": 648,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            10.10210780343321,
+            16.70131219575819
+          ]
+        },
+        {
+          "row": 2591,
+          "eye": "right",
+          "frame": 651,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            10.10210780343321,
+            16.70131219575819
+          ]
+        },
+        {
+          "row": 2592,
+          "eye": "left",
+          "frame": 655,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.812422155107374,
+            16.53235536234938
+          ]
+        },
+        {
+          "row": 2593,
+          "eye": "right",
+          "frame": 658,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.812422155107374,
+            16.53235536234938
+          ]
+        },
+        {
+          "row": 2594,
+          "eye": "left",
+          "frame": 662,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.545853812524639,
+            16.31500747631476
+          ]
+        },
+        {
+          "row": 2595,
+          "eye": "right",
+          "frame": 665,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.545853812524639,
+            16.31500747631476
+          ]
+        },
+        {
+          "row": 2596,
+          "eye": "left",
+          "frame": 669,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.841076615639853,
+            16.292251401289967
+          ]
+        },
+        {
+          "row": 2597,
+          "eye": "right",
+          "frame": 672,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.841076615639853,
+            16.292251401289967
+          ]
+        },
+        {
+          "row": 2598,
+          "eye": "left",
+          "frame": 676,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.739218981591582,
+            15.863184845190895
+          ]
+        },
+        {
+          "row": 2599,
+          "eye": "right",
+          "frame": 679,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.739218981591582,
+            15.863184845190895
+          ]
+        },
+        {
+          "row": 2600,
+          "eye": "left",
+          "frame": 683,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.686928892270181,
+            15.761822443089727
+          ]
+        },
+        {
+          "row": 2601,
+          "eye": "right",
+          "frame": 686,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.686928892270181,
+            15.761822443089727
+          ]
+        },
+        {
+          "row": 2602,
+          "eye": "left",
+          "frame": 690,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.663708937975816,
+            15.698748097217026
+          ]
+        },
+        {
+          "row": 2603,
+          "eye": "right",
+          "frame": 693,
+          "verified_window": true,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.663708937975816,
+            15.698748097217026
+          ]
+        },
+        {
+          "row": 2604,
+          "eye": "left",
+          "frame": 697,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.719030074233984,
+            15.651735142520055
+          ]
+        },
+        {
+          "row": 2605,
+          "eye": "right",
+          "frame": 700,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.719030074233984,
+            15.651735142520055
+          ]
+        },
+        {
+          "row": 2606,
+          "eye": "left",
+          "frame": 704,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.68723147595134,
+            15.614877744911782
+          ]
+        },
+        {
+          "row": 2607,
+          "eye": "right",
+          "frame": 707,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.68723147595134,
+            15.614877744911782
+          ]
+        },
+        {
+          "row": 2608,
+          "eye": "left",
+          "frame": 710,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.6756022643208,
+            15.493556037454733
+          ]
+        },
+        {
+          "row": 2609,
+          "eye": "right",
+          "frame": 713,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.6756022643208,
+            15.493556037454733
+          ]
+        },
+        {
+          "row": 2610,
+          "eye": "left",
+          "frame": 716,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.650507901078324,
+            15.381340211782588
+          ]
+        },
+        {
+          "row": 2611,
+          "eye": "right",
+          "frame": 719,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.650507901078324,
+            15.381340211782588
+          ]
+        },
+        {
+          "row": 2612,
+          "eye": "left",
+          "frame": 722,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.63390192683412,
+            15.4557446194956
+          ]
+        },
+        {
+          "row": 2613,
+          "eye": "right",
+          "frame": 725,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.63390192683412,
+            15.4557446194956
+          ]
+        },
+        {
+          "row": 2614,
+          "eye": "left",
+          "frame": 728,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.588807150732917,
+            15.502152684570174
+          ]
+        },
+        {
+          "row": 2615,
+          "eye": "right",
+          "frame": 731,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.588807150732917,
+            15.502152684570174
+          ]
+        },
+        {
+          "row": 2616,
+          "eye": "left",
+          "frame": 734,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.727814920491022,
+            15.598963106007517
+          ]
+        },
+        {
+          "row": 2617,
+          "eye": "right",
+          "frame": 737,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.727814920491022,
+            15.598963106007517
+          ]
+        },
+        {
+          "row": 2618,
+          "eye": "left",
+          "frame": 740,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.576520241842225,
+            15.398011411858601
+          ]
+        },
+        {
+          "row": 2619,
+          "eye": "right",
+          "frame": 743,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.576520241842225,
+            15.398011411858601
+          ]
+        },
+        {
+          "row": 2620,
+          "eye": "left",
+          "frame": 746,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.745200745658588,
+            15.35335234207061
+          ]
+        },
+        {
+          "row": 2621,
+          "eye": "right",
+          "frame": 749,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.745200745658588,
+            15.35335234207061
+          ]
+        },
+        {
+          "row": 2622,
+          "eye": "left",
+          "frame": 752,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.572968194683483,
+            15.62555333710159
+          ]
+        },
+        {
+          "row": 2623,
+          "eye": "right",
+          "frame": 755,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.572968194683483,
+            15.62555333710159
+          ]
+        },
+        {
+          "row": 2624,
+          "eye": "left",
+          "frame": 758,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.330439042310331,
+            16.119255612198092
+          ]
+        },
+        {
+          "row": 2625,
+          "eye": "right",
+          "frame": 761,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.330439042310331,
+            16.119255612198092
+          ]
+        },
+        {
+          "row": 2626,
+          "eye": "left",
+          "frame": 764,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.2608321122504,
+            16.177402734496923
+          ]
+        },
+        {
+          "row": 2627,
+          "eye": "right",
+          "frame": 767,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.2608321122504,
+            16.177402734496923
+          ]
+        },
+        {
+          "row": 2628,
+          "eye": "left",
+          "frame": 770,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.157750843779066,
+            16.19357714770423
+          ]
+        },
+        {
+          "row": 2629,
+          "eye": "right",
+          "frame": 773,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.157750843779066,
+            16.19357714770423
+          ]
+        },
+        {
+          "row": 2630,
+          "eye": "left",
+          "frame": 776,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.155658280915652,
+            16.00021113029596
+          ]
+        },
+        {
+          "row": 2631,
+          "eye": "right",
+          "frame": 779,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.155658280915652,
+            16.00021113029596
+          ]
+        },
+        {
+          "row": 2632,
+          "eye": "left",
+          "frame": 780,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.107364933018536,
+            15.953309695619012
+          ]
+        },
+        {
+          "row": 2633,
+          "eye": "right",
+          "frame": 783,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.107364933018536,
+            15.953309695619012
+          ]
+        },
+        {
+          "row": 2634,
+          "eye": "left",
+          "frame": 786,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.148147875724609,
+            15.946096933116284
+          ]
+        },
+        {
+          "row": 2635,
+          "eye": "right",
+          "frame": 789,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.148147875724609,
+            15.946096933116284
+          ]
+        },
+        {
+          "row": 2636,
+          "eye": "left",
+          "frame": 794,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.423919323285467,
+            16.192904240090876
+          ]
+        },
+        {
+          "row": 2637,
+          "eye": "right",
+          "frame": 797,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.423919323285467,
+            16.192904240090876
+          ]
+        },
+        {
+          "row": 2638,
+          "eye": "left",
+          "frame": 803,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.621246470732572,
+            16.620680275405068
+          ]
+        },
+        {
+          "row": 2639,
+          "eye": "right",
+          "frame": 806,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.621246470732572,
+            16.620680275405068
+          ]
+        },
+        {
+          "row": 2640,
+          "eye": "left",
+          "frame": 807,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.678755782583078,
+            16.781535047113362
+          ]
+        },
+        {
+          "row": 2641,
+          "eye": "right",
+          "frame": 810,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.678755782583078,
+            16.781535047113362
+          ]
+        },
+        {
+          "row": 2642,
+          "eye": "left",
+          "frame": 812,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.680439923090542,
+            16.711874242524893
+          ]
+        },
+        {
+          "row": 2643,
+          "eye": "right",
+          "frame": 815,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.680439923090542,
+            16.711874242524893
+          ]
+        },
+        {
+          "row": 2644,
+          "eye": "left",
+          "frame": 818,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.601298341547322,
+            16.18884724266056
+          ]
+        },
+        {
+          "row": 2645,
+          "eye": "right",
+          "frame": 821,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.601298341547322,
+            16.18884724266056
+          ]
+        },
+        {
+          "row": 2646,
+          "eye": "left",
+          "frame": 824,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.586587189708192,
+            16.428060076495314
+          ]
+        },
+        {
+          "row": 2647,
+          "eye": "right",
+          "frame": 827,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.586587189708192,
+            16.428060076495314
+          ]
+        },
+        {
+          "row": 2648,
+          "eye": "left",
+          "frame": 830,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.356733523582474,
+            16.046534651575882
+          ]
+        },
+        {
+          "row": 2649,
+          "eye": "right",
+          "frame": 833,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.356733523582474,
+            16.046534651575882
+          ]
+        },
+        {
+          "row": 2650,
+          "eye": "left",
+          "frame": 836,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.622622429517255,
+            15.76837123468834
+          ]
+        },
+        {
+          "row": 2651,
+          "eye": "right",
+          "frame": 839,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.622622429517255,
+            15.76837123468834
+          ]
+        },
+        {
+          "row": 2652,
+          "eye": "left",
+          "frame": 842,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.878136034497722,
+            15.786577326008679
+          ]
+        },
+        {
+          "row": 2653,
+          "eye": "right",
+          "frame": 845,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.878136034497722,
+            15.786577326008679
+          ]
+        },
+        {
+          "row": 2654,
+          "eye": "left",
+          "frame": 848,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.809026579477209,
+            15.806113057766492
+          ]
+        },
+        {
+          "row": 2655,
+          "eye": "right",
+          "frame": 851,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.809026579477209,
+            15.806113057766492
+          ]
+        },
+        {
+          "row": 2656,
+          "eye": "left",
+          "frame": 854,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.743502629718252,
+            15.790029913290443
+          ]
+        },
+        {
+          "row": 2657,
+          "eye": "right",
+          "frame": 857,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.743502629718252,
+            15.790029913290443
+          ]
+        },
+        {
+          "row": 2658,
+          "eye": "left",
+          "frame": 860,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.615310455258527,
+            15.452334555088719
+          ]
+        },
+        {
+          "row": 2659,
+          "eye": "right",
+          "frame": 863,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.615310455258527,
+            15.452334555088719
+          ]
+        },
+        {
+          "row": 2660,
+          "eye": "left",
+          "frame": 866,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.631599308987532,
+            15.38567567094912
+          ]
+        },
+        {
+          "row": 2661,
+          "eye": "right",
+          "frame": 869,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.631599308987532,
+            15.38567567094912
+          ]
+        },
+        {
+          "row": 2662,
+          "eye": "left",
+          "frame": 872,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.621488584849045,
+            15.549142737369493
+          ]
+        },
+        {
+          "row": 2663,
+          "eye": "right",
+          "frame": 875,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.621488584849045,
+            15.549142737369493
+          ]
+        },
+        {
+          "row": 2664,
+          "eye": "left",
+          "frame": 878,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.590554794894228,
+            15.741679046531655
+          ]
+        },
+        {
+          "row": 2665,
+          "eye": "right",
+          "frame": 881,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.590554794894228,
+            15.741679046531655
+          ]
+        },
+        {
+          "row": 2666,
+          "eye": "left",
+          "frame": 884,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.555020800221275,
+            15.67774181983088
+          ]
+        },
+        {
+          "row": 2667,
+          "eye": "right",
+          "frame": 887,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.555020800221275,
+            15.67774181983088
+          ]
+        },
+        {
+          "row": 2668,
+          "eye": "left",
+          "frame": 890,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.54574245501448,
+            15.573238085235477
+          ]
+        },
+        {
+          "row": 2669,
+          "eye": "right",
+          "frame": 893,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.54574245501448,
+            15.573238085235477
+          ]
+        },
+        {
+          "row": 2670,
+          "eye": "left",
+          "frame": 896,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.56452030743725,
+            15.554412555380098
+          ]
+        },
+        {
+          "row": 2671,
+          "eye": "right",
+          "frame": 899,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.56452030743725,
+            15.554412555380098
+          ]
+        },
+        {
+          "row": 2672,
+          "eye": "left",
+          "frame": 902,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.551221793779533,
+            15.51239827807104
+          ]
+        },
+        {
+          "row": 2673,
+          "eye": "right",
+          "frame": 905,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.551221793779533,
+            15.51239827807104
+          ]
+        },
+        {
+          "row": 2674,
+          "eye": "left",
+          "frame": 908,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.552277136332542,
+            15.336685715394868
+          ]
+        },
+        {
+          "row": 2675,
+          "eye": "right",
+          "frame": 911,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.552277136332542,
+            15.336685715394868
+          ]
+        },
+        {
+          "row": 2676,
+          "eye": "left",
+          "frame": 914,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.553349087375752,
+            15.31504263697012
+          ]
+        },
+        {
+          "row": 2677,
+          "eye": "right",
+          "frame": 917,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.553349087375752,
+            15.31504263697012
+          ]
+        },
+        {
+          "row": 2678,
+          "eye": "left",
+          "frame": 920,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.557315597137801,
+            15.676283141329034
+          ]
+        },
+        {
+          "row": 2679,
+          "eye": "right",
+          "frame": 923,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.557315597137801,
+            15.676283141329034
+          ]
+        },
+        {
+          "row": 2680,
+          "eye": "left",
+          "frame": 926,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.54396762822683,
+            15.498310652925875
+          ]
+        },
+        {
+          "row": 2681,
+          "eye": "right",
+          "frame": 929,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.54396762822683,
+            15.498310652925875
+          ]
+        },
+        {
+          "row": 2682,
+          "eye": "left",
+          "frame": 932,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.565564644966248,
+            15.43735818985594
+          ]
+        },
+        {
+          "row": 2683,
+          "eye": "right",
+          "frame": 935,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.565564644966248,
+            15.43735818985594
+          ]
+        },
+        {
+          "row": 2684,
+          "eye": "left",
+          "frame": 938,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.535847216496274,
+            15.580268670555725
+          ]
+        },
+        {
+          "row": 2685,
+          "eye": "right",
+          "frame": 941,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.535847216496274,
+            15.580268670555725
+          ]
+        },
+        {
+          "row": 2686,
+          "eye": "left",
+          "frame": 944,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.578957567149246,
+            15.816323144285043
+          ]
+        },
+        {
+          "row": 2687,
+          "eye": "right",
+          "frame": 947,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.578957567149246,
+            15.816323144285043
+          ]
+        },
+        {
+          "row": 2688,
+          "eye": "left",
+          "frame": 950,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.644107012407332,
+            15.836763509592767
+          ]
+        },
+        {
+          "row": 2689,
+          "eye": "right",
+          "frame": 953,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.644107012407332,
+            15.836763509592767
+          ]
+        },
+        {
+          "row": 2690,
+          "eye": "left",
+          "frame": 956,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.750494209190999,
+            15.765489508107068
+          ]
+        },
+        {
+          "row": 2691,
+          "eye": "right",
+          "frame": 959,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.750494209190999,
+            15.765489508107068
+          ]
+        },
+        {
+          "row": 2692,
+          "eye": "left",
+          "frame": 962,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.70134254461884,
+            15.464805366348797
+          ]
+        },
+        {
+          "row": 2693,
+          "eye": "right",
+          "frame": 965,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.70134254461884,
+            15.464805366348797
+          ]
+        },
+        {
+          "row": 2694,
+          "eye": "left",
+          "frame": 966,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.446755090672044,
+            15.56689963783705
+          ]
+        },
+        {
+          "row": 2695,
+          "eye": "right",
+          "frame": 969,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.446755090672044,
+            15.56689963783705
+          ]
+        },
+        {
+          "row": 2696,
+          "eye": "left",
+          "frame": 974,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.040543070279085,
+            15.423095907616815
+          ]
+        },
+        {
+          "row": 2697,
+          "eye": "right",
+          "frame": 977,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.040543070279085,
+            15.423095907616815
+          ]
+        },
+        {
+          "row": 2698,
+          "eye": "left",
+          "frame": 980,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.192113012440226,
+            15.929935057285856
+          ]
+        },
+        {
+          "row": 2699,
+          "eye": "right",
+          "frame": 983,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.192113012440226,
+            15.929935057285856
+          ]
+        },
+        {
+          "row": 2700,
+          "eye": "left",
+          "frame": 985,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.366273030348292,
+            16.126483219100553
+          ]
+        },
+        {
+          "row": 2701,
+          "eye": "right",
+          "frame": 988,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.366273030348292,
+            16.126483219100553
+          ]
+        },
+        {
+          "row": 2702,
+          "eye": "left",
+          "frame": 992,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.669263289117596,
+            16.391599629016113
+          ]
+        },
+        {
+          "row": 2703,
+          "eye": "right",
+          "frame": 995,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.669263289117596,
+            16.391599629016113
+          ]
+        },
+        {
+          "row": 2704,
+          "eye": "left",
+          "frame": 1000,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.733954018064967,
+            16.928565081461954
+          ]
+        },
+        {
+          "row": 2705,
+          "eye": "right",
+          "frame": 1003,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.733954018064967,
+            16.928565081461954
+          ]
+        },
+        {
+          "row": 2706,
+          "eye": "left",
+          "frame": 1004,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.735760867856275,
+            16.895780009125765
+          ]
+        },
+        {
+          "row": 2707,
+          "eye": "right",
+          "frame": 1007,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.735760867856275,
+            16.895780009125765
+          ]
+        },
+        {
+          "row": 2708,
+          "eye": "left",
+          "frame": 1010,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.57741250513479,
+            16.460024510143196
+          ]
+        },
+        {
+          "row": 2709,
+          "eye": "right",
+          "frame": 1013,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.57741250513479,
+            16.460024510143196
+          ]
+        },
+        {
+          "row": 2710,
+          "eye": "left",
+          "frame": 1016,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.331263697192322,
+            16.24729510918519
+          ]
+        },
+        {
+          "row": 2711,
+          "eye": "right",
+          "frame": 1019,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.331263697192322,
+            16.24729510918519
+          ]
+        },
+        {
+          "row": 2712,
+          "eye": "left",
+          "frame": 1022,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.318087332055274,
+            15.927546155177524
+          ]
+        },
+        {
+          "row": 2713,
+          "eye": "right",
+          "frame": 1025,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.318087332055274,
+            15.927546155177524
+          ]
+        },
+        {
+          "row": 2714,
+          "eye": "left",
+          "frame": 1028,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.308984331971667,
+            15.644528765674062
+          ]
+        },
+        {
+          "row": 2715,
+          "eye": "right",
+          "frame": 1031,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.308984331971667,
+            15.644528765674062
+          ]
+        },
+        {
+          "row": 2716,
+          "eye": "left",
+          "frame": 1034,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.422878156107025,
+            15.804989953202856
+          ]
+        },
+        {
+          "row": 2717,
+          "eye": "right",
+          "frame": 1037,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.422878156107025,
+            15.804989953202856
+          ]
+        },
+        {
+          "row": 2718,
+          "eye": "left",
+          "frame": 1040,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.778481574936976,
+            15.504693336139539
+          ]
+        },
+        {
+          "row": 2719,
+          "eye": "right",
+          "frame": 1043,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.778481574936976,
+            15.504693336139539
+          ]
+        },
+        {
+          "row": 2720,
+          "eye": "left",
+          "frame": 1046,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.73074442459572,
+            15.570570791348073
+          ]
+        },
+        {
+          "row": 2721,
+          "eye": "right",
+          "frame": 1049,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.73074442459572,
+            15.570570791348073
+          ]
+        },
+        {
+          "row": 2722,
+          "eye": "left",
+          "frame": 1052,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.744712942554427,
+            15.210979476241146
+          ]
+        },
+        {
+          "row": 2723,
+          "eye": "right",
+          "frame": 1055,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.744712942554427,
+            15.210979476241146
+          ]
+        },
+        {
+          "row": 2724,
+          "eye": "left",
+          "frame": 1058,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.704306694392233,
+            15.595254205746972
+          ]
+        },
+        {
+          "row": 2725,
+          "eye": "right",
+          "frame": 1061,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.704306694392233,
+            15.595254205746972
+          ]
+        },
+        {
+          "row": 2726,
+          "eye": "left",
+          "frame": 1064,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.676544343723329,
+            15.59412407279947
+          ]
+        },
+        {
+          "row": 2727,
+          "eye": "right",
+          "frame": 1067,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.676544343723329,
+            15.59412407279947
+          ]
+        },
+        {
+          "row": 2728,
+          "eye": "left",
+          "frame": 1070,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.692170631499842,
+            15.686406180750081
+          ]
+        },
+        {
+          "row": 2729,
+          "eye": "right",
+          "frame": 1073,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.692170631499842,
+            15.686406180750081
+          ]
+        },
+        {
+          "row": 2730,
+          "eye": "left",
+          "frame": 1076,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.66823336143673,
+            15.356942230071414
+          ]
+        },
+        {
+          "row": 2731,
+          "eye": "right",
+          "frame": 1079,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.66823336143673,
+            15.356942230071414
+          ]
+        },
+        {
+          "row": 2732,
+          "eye": "left",
+          "frame": 1082,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.668387470218091,
+            15.445646451637396
+          ]
+        },
+        {
+          "row": 2733,
+          "eye": "right",
+          "frame": 1085,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.668387470218091,
+            15.445646451637396
+          ]
+        },
+        {
+          "row": 2734,
+          "eye": "left",
+          "frame": 1088,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.655620129384086,
+            15.41296605831926
+          ]
+        },
+        {
+          "row": 2735,
+          "eye": "right",
+          "frame": 1091,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.655620129384086,
+            15.41296605831926
+          ]
+        },
+        {
+          "row": 2736,
+          "eye": "left",
+          "frame": 1094,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.661429381814072,
+            15.213503758758403
+          ]
+        },
+        {
+          "row": 2737,
+          "eye": "right",
+          "frame": 1097,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.661429381814072,
+            15.213503758758403
+          ]
+        },
+        {
+          "row": 2738,
+          "eye": "left",
+          "frame": 1100,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.632645581832424,
+            15.31675844685143
+          ]
+        },
+        {
+          "row": 2739,
+          "eye": "right",
+          "frame": 1103,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.632645581832424,
+            15.31675844685143
+          ]
+        },
+        {
+          "row": 2740,
+          "eye": "left",
+          "frame": 1106,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.646366167248086,
+            15.384881230330716
+          ]
+        },
+        {
+          "row": 2741,
+          "eye": "right",
+          "frame": 1109,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.646366167248086,
+            15.384881230330716
+          ]
+        },
+        {
+          "row": 2742,
+          "eye": "left",
+          "frame": 1112,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.640269034014072,
+            15.55018038444819
+          ]
+        },
+        {
+          "row": 2743,
+          "eye": "right",
+          "frame": 1115,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.640269034014072,
+            15.55018038444819
+          ]
+        },
+        {
+          "row": 2744,
+          "eye": "left",
+          "frame": 1118,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.650976459238944,
+            15.305621041893058
+          ]
+        },
+        {
+          "row": 2745,
+          "eye": "right",
+          "frame": 1121,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.650976459238944,
+            15.305621041893058
+          ]
+        },
+        {
+          "row": 2746,
+          "eye": "left",
+          "frame": 1124,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.64182105087373,
+            15.278623174103398
+          ]
+        },
+        {
+          "row": 2747,
+          "eye": "right",
+          "frame": 1127,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.64182105087373,
+            15.278623174103398
+          ]
+        },
+        {
+          "row": 2748,
+          "eye": "left",
+          "frame": 1130,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.309623076184861,
+            15.37626005003224
+          ]
+        },
+        {
+          "row": 2749,
+          "eye": "right",
+          "frame": 1133,
+          "verified_window": false,
+          "valid": [
+            true,
+            true
+          ],
+          "forefoot_roll_difference_deg": [
+            9.309623076184861,
+            15.37626005003224
+          ]
+        }
+      ],
+      "maximum_body_sync_ms": 1.6538292972914093,
+      "markers_sha256": "fc9edf04c99e77511ad4ccee069bba90426c66547237b6283f5dbc210f7b196f",
+      "motion_sha256": "42ad576688050eec8561aaaa6dae3ae75093d75950312cdfd2f259fb70a25b3c",
+      "model_sha256": "b2a3686c9d6d218ff6822fba411c607a3c8125a70af340f384ce68bebecabe0e"
+    }
+  ],
+  "command": "<BODY_PYTHON> -Bu runs/2026-12-11_robomocap_training_foot_audit/audit.py <NEW_OUTPUT_DIR>",
+  "execution_worktree_dirty": true,
+  "script_sha256": "65c86d6d28e95b62c6708ba7071d4e00b70cedc664cf121da6640ebfe7677aff",
+  "status_after_audit": {
+    "phase": "validation",
+    "epoch": 5
+  }
+}
