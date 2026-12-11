@@ -1,0 +1,83 @@
+{
+  "exit_status": 0,
+  "execution_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "worktree_dirty": true,
+  "command": "python -Bu runs/2026-12-11_robomocap_sapiens2_22_20k/plan.py outputs/robomocap_sapiens2_22_20k_diverse_20261211",
+  "environment": "egosmplx",
+  "base": "6582797c1085f82f34077b683c237e058b8d84c0",
+  "source_catalog_sha256": "ed0fd8c2204d46f2e2b90b901e6973410af83b4cd6d8c63a763d2ff1a442434d",
+  "plan_sha256": "7bcfbd0b1ceb8bcf9533fffbda970ee96524fa1605d5891a2b63aa8727bda9ca",
+  "planner_sha256": "9022afce0ab9994b773510512d16dd7ea2b5e5fd6c301ab3808ff3aa6cd55c05",
+  "prior_target_dataset_sha256": "0350209c26f549fec2d0fd888e38a5328ce0a83000cbf60d99af514bddc14635",
+  "previous_image_counts": {
+    "train": 6000,
+    "val": 1500,
+    "test": 1500
+  },
+  "official_participant_counts": {
+    "train": 10,
+    "val": 2,
+    "test": 2
+  },
+  "before": {
+    "sessions": 24,
+    "participants": 8,
+    "primitives": 24,
+    "families": {
+      "locomanipulation": 8,
+      "locomotion_posture_dynamics": 8,
+      "locomotion_primitives": 8
+    },
+    "images": 6000
+  },
+  "planned": {
+    "sessions": 80,
+    "participants": 10,
+    "primitives": 80,
+    "families": {
+      "dynamic_recovery": 11,
+      "environment_coupled_wholebody": 11,
+      "human_human_locomanipulation": 3,
+      "locomanipulation": 11,
+      "locomotion_posture_dynamics": 11,
+      "locomotion_primitives": 12,
+      "long_horizon_composite": 10,
+      "static_manipulation": 11
+    },
+    "images": 20000
+  },
+  "added": {
+    "sessions": 56,
+    "participants": 10,
+    "primitives": 56,
+    "families": {
+      "dynamic_recovery": 11,
+      "environment_coupled_wholebody": 11,
+      "human_human_locomanipulation": 3,
+      "locomanipulation": 3,
+      "locomotion_posture_dynamics": 3,
+      "locomotion_primitives": 4,
+      "long_horizon_composite": 10,
+      "static_manipulation": 11
+    },
+    "images": 14000
+  },
+  "metadata_quality_filters": {
+    "single_person_mocap": true,
+    "min_skeleton_valid": 0.98,
+    "min_sync_peak_corr": 0.65,
+    "duration_s_min": 35,
+    "duration_s_max": 165,
+    "stereo_head_videos": true
+  },
+  "planned_pairs_per_session": 125,
+  "planned_sessions_per_person": 8,
+  "download_files": 336,
+  "download_bytes": 6453311645,
+  "original_val_test_reused": true,
+  "held_out_participants_disjoint": true,
+  "earlier_same_session_expansion_exit_status": 143,
+  "earlier_same_session_training_started": false,
+  "payload_download_started": false,
+  "diversified_training_started": false
+}

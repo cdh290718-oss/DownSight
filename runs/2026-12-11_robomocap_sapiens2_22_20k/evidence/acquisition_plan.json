@@ -1,0 +1,2745 @@
+{
+  "revision": "9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d",
+  "metadata_sha256": "ed0fd8c2204d46f2e2b90b901e6973410af83b4cd6d8c63a763d2ff1a442434d",
+  "before": {
+    "sessions": 24,
+    "participants": 8,
+    "primitives": 24,
+    "families": {
+      "locomanipulation": 8,
+      "locomotion_posture_dynamics": 8,
+      "locomotion_primitives": 8
+    },
+    "images": 6000
+  },
+  "planned": {
+    "sessions": 80,
+    "participants": 10,
+    "primitives": 80,
+    "families": {
+      "dynamic_recovery": 11,
+      "environment_coupled_wholebody": 11,
+      "human_human_locomanipulation": 3,
+      "locomanipulation": 11,
+      "locomotion_posture_dynamics": 11,
+      "locomotion_primitives": 12,
+      "long_horizon_composite": 10,
+      "static_manipulation": 11
+    },
+    "images": 20000
+  },
+  "added": {
+    "sessions": 56,
+    "participants": 10,
+    "primitives": 56,
+    "families": {
+      "dynamic_recovery": 11,
+      "environment_coupled_wholebody": 11,
+      "human_human_locomanipulation": 3,
+      "locomanipulation": 3,
+      "locomotion_posture_dynamics": 3,
+      "locomotion_primitives": 4,
+      "long_horizon_composite": 10,
+      "static_manipulation": 11
+    },
+    "images": 14000
+  },
+  "sessions": [
+    {
+      "path": "actions/environment_coupled_wholebody/EC11/session_014",
+      "split": "train",
+      "participant": "P11",
+      "family": "environment_coupled_wholebody",
+      "primitive": "EC11",
+      "pairs": 125,
+      "device": "e3296774a321bb51",
+      "duration_s": 84.59166666666667,
+      "assets": [
+        {
+          "path": "actions/environment_coupled_wholebody/EC11/session_014/videos/head_left_eye.mp4",
+          "size": 42349189,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC11/session_014/videos/head_left_eye.mp4",
+          "sha256": "14a61e27e613621483941ec7257da06e9aed5a10e8b8b754f221a9f6a2d5b475"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC11/session_014/videos/head_right_eye.mp4",
+          "size": 42362511,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC11/session_014/videos/head_right_eye.mp4",
+          "sha256": "1bab2dd6cafc9f3d5ffa96d080e348a42a56e9cd241d1bc07c420d98d819685b"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC11/session_014/videos/frame_timestamps.npz",
+          "size": 177679,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC11/session_014/videos/frame_timestamps.npz",
+          "sha256": "6798be396ce96a35f5d82fa5a3cfdbee454be451413c2b95d5cd255c67faaba1"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC11/session_014/cameras/poses.npz",
+          "size": 730771,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC11/session_014/cameras/poses.npz",
+          "sha256": "cffc3243171e70fa49c50642f384b0a2ff87442b9b7c0a976794e423985ec17f"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC11/session_014/motions/smplx.npz",
+          "size": 3811888,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC11/session_014/motions/smplx.npz",
+          "sha256": "cf71ce033fec679682db9b1b93fa59bb361f9a1d74ba96cac1d957de1aaebeac"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC11/session_014/meta.json",
+          "size": 12686,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC11/session_014/meta.json",
+          "git_blob_sha1": "4f3660284213360bea85c373f889ba690dfda721"
+        }
+      ]
+    },
+    {
+      "path": "actions/dynamic_recovery/DR04/session_014",
+      "split": "train",
+      "participant": "P12",
+      "family": "dynamic_recovery",
+      "primitive": "DR04",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 120.025,
+      "assets": [
+        {
+          "path": "actions/dynamic_recovery/DR04/session_014/videos/head_left_eye.mp4",
+          "size": 56791578,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR04/session_014/videos/head_left_eye.mp4",
+          "sha256": "2ef6516d6731b636be1303a424eced48fdcc89a089cb07eb4d864c3300314a23"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR04/session_014/videos/head_right_eye.mp4",
+          "size": 59981396,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR04/session_014/videos/head_right_eye.mp4",
+          "sha256": "be05734d0634857360b8da91c6e70a77d67eaecf01e52aae7968cbd70a9b40ff"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR04/session_014/videos/frame_timestamps.npz",
+          "size": 231590,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR04/session_014/videos/frame_timestamps.npz",
+          "sha256": "e1511941324f72c3ac5772f9b0190f9858a975511062f685220ca5b540210752"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR04/session_014/cameras/poses.npz",
+          "size": 1030460,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR04/session_014/cameras/poses.npz",
+          "sha256": "92121f71cfffe9ad2d217d75c4500757a30cd0f7eec7057114d832d02dfc41d8"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR04/session_014/motions/smplx.npz",
+          "size": 5515873,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR04/session_014/motions/smplx.npz",
+          "sha256": "50b40642a03a7d4d971424e859527cbdd3b736c8c9b89ce76a8a8cbdef7d8082"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR04/session_014/meta.json",
+          "size": 12715,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR04/session_014/meta.json",
+          "git_blob_sha1": "a8ad923b3e653ea0df621dfff349af709f141b1f"
+        }
+      ]
+    },
+    {
+      "path": "actions/long_horizon_composite/LH07/session_001",
+      "split": "train",
+      "participant": "P11",
+      "family": "long_horizon_composite",
+      "primitive": "LH07",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 99.025,
+      "assets": [
+        {
+          "path": "actions/long_horizon_composite/LH07/session_001/videos/head_left_eye.mp4",
+          "size": 49573859,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH07/session_001/videos/head_left_eye.mp4",
+          "sha256": "4cf6d8760b0c3355534231c3a1d996a2908c12e89de292bae5a21e86302eb4bd"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH07/session_001/videos/head_right_eye.mp4",
+          "size": 49607667,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH07/session_001/videos/head_right_eye.mp4",
+          "sha256": "8c33ac722354276c0bab61e0293e51252e39266a53192b6b19211ce1896b24ca"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH07/session_001/videos/frame_timestamps.npz",
+          "size": 193169,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH07/session_001/videos/frame_timestamps.npz",
+          "sha256": "f76dfa4029475582005793db3e72932c375a90ae8c5aadc954c661e187755435"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH07/session_001/cameras/poses.npz",
+          "size": 865587,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH07/session_001/cameras/poses.npz",
+          "sha256": "5f67d70625d0820bcc99f2469bbd83c02ec0d9fc1f6458c234a33d07d689e799"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH07/session_001/motions/smplx.npz",
+          "size": 8236536,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH07/session_001/motions/smplx.npz",
+          "sha256": "388bef4e725e2319b4bdc2da940a5b642e712905423ecb2857f496ad76a83642"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH07/session_001/meta.json",
+          "size": 15580,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH07/session_001/meta.json",
+          "git_blob_sha1": "ef1d1e56d26fcc29dd35dcc507a786e63e755dbc"
+        }
+      ]
+    },
+    {
+      "path": "actions/static_manipulation/SM36/session_013",
+      "split": "train",
+      "participant": "P12",
+      "family": "static_manipulation",
+      "primitive": "SM36",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 127.025,
+      "assets": [
+        {
+          "path": "actions/static_manipulation/SM36/session_013/videos/head_left_eye.mp4",
+          "size": 63556130,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM36/session_013/videos/head_left_eye.mp4",
+          "sha256": "ca1e56cdb5aa9f5708b19d0b29bcd8808593750eafe4cc456286a2e0eef9cb13"
+        },
+        {
+          "path": "actions/static_manipulation/SM36/session_013/videos/head_right_eye.mp4",
+          "size": 63568607,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM36/session_013/videos/head_right_eye.mp4",
+          "sha256": "e2d29ee69fd186cf3ec62d4260ef9beadbfe31e0bf252a5503deea3ecdf854a0"
+        },
+        {
+          "path": "actions/static_manipulation/SM36/session_013/videos/frame_timestamps.npz",
+          "size": 257522,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM36/session_013/videos/frame_timestamps.npz",
+          "sha256": "68408a71462713378bff9bdc7b94c93e683658b697d8259a45c82c4ae3a787ba"
+        },
+        {
+          "path": "actions/static_manipulation/SM36/session_013/cameras/poses.npz",
+          "size": 1108568,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM36/session_013/cameras/poses.npz",
+          "sha256": "5876da7c9605dadbda92aa77e89d90bb6b829b5615b78e2104bf6c3382a369d1"
+        },
+        {
+          "path": "actions/static_manipulation/SM36/session_013/motions/smplx.npz",
+          "size": 5805047,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM36/session_013/motions/smplx.npz",
+          "sha256": "366ccecfcafc9d77a2c00d6fc60bca14e015e8e84ee33f70c24b37069f59441c"
+        },
+        {
+          "path": "actions/static_manipulation/SM36/session_013/meta.json",
+          "size": 12771,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM36/session_013/meta.json",
+          "git_blob_sha1": "f16ffe864785f6e0a2ead3194cd7cf34605a375e"
+        }
+      ]
+    },
+    {
+      "path": "actions/dynamic_recovery/DR08/session_009",
+      "split": "train",
+      "participant": "P11",
+      "family": "dynamic_recovery",
+      "primitive": "DR08",
+      "pairs": 125,
+      "device": "e3296774a321bb51",
+      "duration_s": 116.825,
+      "assets": [
+        {
+          "path": "actions/dynamic_recovery/DR08/session_009/videos/head_left_eye.mp4",
+          "size": 58392192,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR08/session_009/videos/head_left_eye.mp4",
+          "sha256": "dad8cc40d9ea55643cc4aaffb1f058d590c05546ac5b7de285d75eb1a7b69580"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR08/session_009/videos/head_right_eye.mp4",
+          "size": 58531144,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR08/session_009/videos/head_right_eye.mp4",
+          "sha256": "28ca4646a9fd0ac2948f1e40d76fbdfcb9ead3a6d2036969c7e9950b98313133"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR08/session_009/videos/frame_timestamps.npz",
+          "size": 228879,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR08/session_009/videos/frame_timestamps.npz",
+          "sha256": "1bec69e197a437b03210f21abb4bb66f698bca8784aadc7fae82adde94d4ffd8"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR08/session_009/cameras/poses.npz",
+          "size": 1009500,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR08/session_009/cameras/poses.npz",
+          "sha256": "f6f02eec4a5640fca1d0df05c39334fcd1f3bae7838c4537622053067d59d8fa"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR08/session_009/motions/smplx.npz",
+          "size": 9869539,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR08/session_009/motions/smplx.npz",
+          "sha256": "de8f35df4723e7010d48631f44b72f9d566db80487cb97121d56985c03cd4870"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR08/session_009/meta.json",
+          "size": 15160,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR08/session_009/meta.json",
+          "git_blob_sha1": "2a6fadf070ebf2afdf6e26e30f6170f73cef8b58"
+        }
+      ]
+    },
+    {
+      "path": "actions/long_horizon_composite/LH02/session_020",
+      "split": "train",
+      "participant": "P12",
+      "family": "long_horizon_composite",
+      "primitive": "LH02",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 125.925,
+      "assets": [
+        {
+          "path": "actions/long_horizon_composite/LH02/session_020/videos/head_left_eye.mp4",
+          "size": 61330861,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH02/session_020/videos/head_left_eye.mp4",
+          "sha256": "f7b24217aa308e6e9623a14cb3215532274b4f9082cce78c6a470b3d180af392"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH02/session_020/videos/head_right_eye.mp4",
+          "size": 63016732,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH02/session_020/videos/head_right_eye.mp4",
+          "sha256": "1aad673d0a032870fa866f95953a1ced3b4184bf932b91bb5b4474d1289bc19f"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH02/session_020/videos/frame_timestamps.npz",
+          "size": 256568,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH02/session_020/videos/frame_timestamps.npz",
+          "sha256": "e9893587ac9da2fde37a94ff3313f89c13abeda188538bb8951306337b62ef3f"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH02/session_020/cameras/poses.npz",
+          "size": 1093589,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH02/session_020/cameras/poses.npz",
+          "sha256": "ccb3ff18804e3435fbaf255989b9c0528e07a976e1d8c8c84310fd4e2c035866"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH02/session_020/motions/smplx.npz",
+          "size": 5802856,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH02/session_020/motions/smplx.npz",
+          "sha256": "36b2e246c6795a0429eb5d3fc878a5047c600c994d185700047b19767320261b"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH02/session_020/meta.json",
+          "size": 13574,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH02/session_020/meta.json",
+          "git_blob_sha1": "cb5b98b2d95a41df743b7fe4b07447ae2903dd28"
+        }
+      ]
+    },
+    {
+      "path": "actions/static_manipulation/SM15/session_005",
+      "split": "train",
+      "participant": "P01",
+      "family": "static_manipulation",
+      "primitive": "SM15",
+      "pairs": 125,
+      "device": "e3296774a321bb51",
+      "duration_s": 88.59166666666667,
+      "assets": [
+        {
+          "path": "actions/static_manipulation/SM15/session_005/videos/head_left_eye.mp4",
+          "size": 44156540,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM15/session_005/videos/head_left_eye.mp4",
+          "sha256": "0d1ec29051ddf38bd0b884f7ab1390b842a264131bf73dccd275b23d2d02ea89"
+        },
+        {
+          "path": "actions/static_manipulation/SM15/session_005/videos/head_right_eye.mp4",
+          "size": 44359090,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM15/session_005/videos/head_right_eye.mp4",
+          "sha256": "83466c0858f3e2dd60f26bffe22493b3ee604595895bdad0b98266d13ba3c66c"
+        },
+        {
+          "path": "actions/static_manipulation/SM15/session_005/videos/frame_timestamps.npz",
+          "size": 176598,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM15/session_005/videos/frame_timestamps.npz",
+          "sha256": "8c5f7e16ec49eab1c6aa274cf620ed16794f41a0a816d6e31078ceafc0d789a0"
+        },
+        {
+          "path": "actions/static_manipulation/SM15/session_005/cameras/poses.npz",
+          "size": 764762,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM15/session_005/cameras/poses.npz",
+          "sha256": "699e899edf48fe923cee75e155217a85154e322a360c926f8d809c6b80dceba9"
+        },
+        {
+          "path": "actions/static_manipulation/SM15/session_005/motions/smplx.npz",
+          "size": 7492696,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM15/session_005/motions/smplx.npz",
+          "sha256": "5442f5debf6105869c2746e6798c7f0e0d932c00acb123c72801d6fcb4149891"
+        },
+        {
+          "path": "actions/static_manipulation/SM15/session_005/meta.json",
+          "size": 15273,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM15/session_005/meta.json",
+          "git_blob_sha1": "0b69a024d0a7441036d7d4abece8dae6ebc940bb"
+        }
+      ]
+    },
+    {
+      "path": "actions/environment_coupled_wholebody/EC10/session_006",
+      "split": "train",
+      "participant": "P03",
+      "family": "environment_coupled_wholebody",
+      "primitive": "EC10",
+      "pairs": 125,
+      "device": "e3296774a321bb51",
+      "duration_s": 92.59166666666667,
+      "assets": [
+        {
+          "path": "actions/environment_coupled_wholebody/EC10/session_006/videos/head_left_eye.mp4",
+          "size": 46312880,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC10/session_006/videos/head_left_eye.mp4",
+          "sha256": "2b61603fc2bbf6c7f19aa3be0837c0dc82b86288fe596a017ab2874e41d52b0a"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC10/session_006/videos/head_right_eye.mp4",
+          "size": 46367723,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC10/session_006/videos/head_right_eye.mp4",
+          "sha256": "ff00b24756f19b4397e4f7c4df8c83f5f8f05d20a2e4ddb06e25f7b986ce9a43"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC10/session_006/videos/frame_timestamps.npz",
+          "size": 183517,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC10/session_006/videos/frame_timestamps.npz",
+          "sha256": "65adb2ada0f92f33564c7d6705cc8126b34f8dc216f63534174c36c65a254097"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC10/session_006/cameras/poses.npz",
+          "size": 805829,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC10/session_006/cameras/poses.npz",
+          "sha256": "8aee12ff668b9394a8d703e381b7e64461a80646598c71835d76bd5d0db3c508"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC10/session_006/motions/smplx.npz",
+          "size": 7722851,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC10/session_006/motions/smplx.npz",
+          "sha256": "bd25413a27d104884723a9c6e69a71fdd4aaaf8a923b13fcd7a3f4c2769f83ee"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC10/session_006/meta.json",
+          "size": 15775,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC10/session_006/meta.json",
+          "git_blob_sha1": "4f536efcfe9f3d5e5ee607e5e254941b4547450f"
+        }
+      ]
+    },
+    {
+      "path": "actions/environment_coupled_wholebody/EC12/session_001",
+      "split": "train",
+      "participant": "P05",
+      "family": "environment_coupled_wholebody",
+      "primitive": "EC12",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 89.025,
+      "assets": [
+        {
+          "path": "actions/environment_coupled_wholebody/EC12/session_001/videos/head_left_eye.mp4",
+          "size": 44596840,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC12/session_001/videos/head_left_eye.mp4",
+          "sha256": "49324108d2243b5c505ad84c76f90aad86fbdbe4a40002e0505a7a5b05533c08"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC12/session_001/videos/head_right_eye.mp4",
+          "size": 44591140,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC12/session_001/videos/head_right_eye.mp4",
+          "sha256": "1879a8feb66923ca94c6fc9e8659e63e821fba7c5b968903bc3e1f33597b32a4"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC12/session_001/videos/frame_timestamps.npz",
+          "size": 188254,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC12/session_001/videos/frame_timestamps.npz",
+          "sha256": "9b802186400af8de0cefb1e8b8415272d79d6a94b161155396f892fabec4edfb"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC12/session_001/cameras/poses.npz",
+          "size": 781937,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC12/session_001/cameras/poses.npz",
+          "sha256": "225edd8777f6561fdb7587be0934a135acca5ea3d649e22a0ac8bc3c7dd4c525"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC12/session_001/motions/smplx.npz",
+          "size": 7117376,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC12/session_001/motions/smplx.npz",
+          "sha256": "eb594e67ff59ee3459ff6605e08cc30119523925a758d36dcfe9046f4a6db245"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC12/session_001/meta.json",
+          "size": 14845,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC12/session_001/meta.json",
+          "git_blob_sha1": "99de344321ed855363b1855870a67062c5b69cac"
+        }
+      ]
+    },
+    {
+      "path": "actions/human_human_locomanipulation/HH13/session_001",
+      "split": "train",
+      "participant": "P07",
+      "family": "human_human_locomanipulation",
+      "primitive": "HH13",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 84.025,
+      "assets": [
+        {
+          "path": "actions/human_human_locomanipulation/HH13/session_001/videos/head_left_eye.mp4",
+          "size": 42063502,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH13/session_001/videos/head_left_eye.mp4",
+          "sha256": "48c853d6cb2e933467de6c88868fc137686a11e0219c810045c556e49e5582b5"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH13/session_001/videos/head_right_eye.mp4",
+          "size": 42043618,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH13/session_001/videos/head_right_eye.mp4",
+          "sha256": "9b37e2fe5a1c8abdb72d5c18174308fa7e6c660cf27371e8d85b7bbe99822ea8"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH13/session_001/videos/frame_timestamps.npz",
+          "size": 169630,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH13/session_001/videos/frame_timestamps.npz",
+          "sha256": "e2fdedf3702b826e0ee4bb92d1252deff1d4d7a772aa16562f1583aa75975117"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH13/session_001/cameras/poses.npz",
+          "size": 728706,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH13/session_001/cameras/poses.npz",
+          "sha256": "11c55a2aedea3b0b56e8c111bcff6760841f8f937a7393eee1b127b1e8798c31"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH13/session_001/motions/smplx.npz",
+          "size": 7163476,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH13/session_001/motions/smplx.npz",
+          "sha256": "ac1b289d0bd180adbcb07902a2eaaf7a8c976fe17417276f5c2303ec30265c75"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH13/session_001/meta.json",
+          "size": 15044,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH13/session_001/meta.json",
+          "git_blob_sha1": "73f8e1f435e19f7f2ea16c43a59e385cf4842835"
+        }
+      ]
+    },
+    {
+      "path": "actions/human_human_locomanipulation/HH02/session_001",
+      "split": "train",
+      "participant": "P08",
+      "family": "human_human_locomanipulation",
+      "primitive": "HH02",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 150.15833333333333,
+      "assets": [
+        {
+          "path": "actions/human_human_locomanipulation/HH02/session_001/videos/head_left_eye.mp4",
+          "size": 73574063,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH02/session_001/videos/head_left_eye.mp4",
+          "sha256": "dc2458da457c0eb17e9020bf1665d1d47a56043e63a946be61627ce64b5ec043"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH02/session_001/videos/head_right_eye.mp4",
+          "size": 75156901,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH02/session_001/videos/head_right_eye.mp4",
+          "sha256": "6d2f1d2c2aa4ca4ff367ad379950af063aaf0a7ae94b22cc3856bded569f7a7a"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH02/session_001/videos/frame_timestamps.npz",
+          "size": 299678,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH02/session_001/videos/frame_timestamps.npz",
+          "sha256": "4efd4e8d49cd71bb839f26764a20cc05e23f199081c05ad0864dcb92de39a541"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH02/session_001/cameras/poses.npz",
+          "size": 1301007,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH02/session_001/cameras/poses.npz",
+          "sha256": "6bed4c4bd73ce1d59425129247195bc57fb6cb685a88fee4a7852e265527a78d"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH02/session_001/motions/smplx.npz",
+          "size": 12733765,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH02/session_001/motions/smplx.npz",
+          "sha256": "d7b073dc78fb05db73632788726c654a3caee8013762233855e91e86dd8bf01d"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH02/session_001/meta.json",
+          "size": 16600,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH02/session_001/meta.json",
+          "git_blob_sha1": "5ec5510c896fd19c297fdaacf9cce8eaa77a40d5"
+        }
+      ]
+    },
+    {
+      "path": "actions/long_horizon_composite/LH03/session_009",
+      "split": "train",
+      "participant": "P10",
+      "family": "long_horizon_composite",
+      "primitive": "LH03",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 108.725,
+      "assets": [
+        {
+          "path": "actions/long_horizon_composite/LH03/session_009/videos/head_left_eye.mp4",
+          "size": 54458660,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH03/session_009/videos/head_left_eye.mp4",
+          "sha256": "02e9a40681d2490ca512469bf825e3fa34629a53d0f29c5ada7822fbb81d0cfd"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH03/session_009/videos/head_right_eye.mp4",
+          "size": 54470537,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH03/session_009/videos/head_right_eye.mp4",
+          "sha256": "dfa61b9bee4931c60e4c9b73cc84d5978bc715f51d27119944840f56dda9bccc"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH03/session_009/videos/frame_timestamps.npz",
+          "size": 226335,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH03/session_009/videos/frame_timestamps.npz",
+          "sha256": "bdabcbea0ad465c7959d383b98ae5aec1843195d09862200e1394d4a0860e86c"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH03/session_009/cameras/poses.npz",
+          "size": 957321,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH03/session_009/cameras/poses.npz",
+          "sha256": "4bc3a84b7664b56748b2a25a91c867230bb55a02d791833c7029f428426f2d52"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH03/session_009/motions/smplx.npz",
+          "size": 5002360,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH03/session_009/motions/smplx.npz",
+          "sha256": "fca85f47fa08e5d9c8362b818538c7624c8c4baaba5a9452815a0b7fffb27f47"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH03/session_009/meta.json",
+          "size": 13498,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH03/session_009/meta.json",
+          "git_blob_sha1": "7bd850de8c21dd420fdc7ac1123ad6611a460acb"
+        }
+      ]
+    },
+    {
+      "path": "actions/static_manipulation/SM10/session_001",
+      "split": "train",
+      "participant": "P11",
+      "family": "static_manipulation",
+      "primitive": "SM10",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 129.025,
+      "assets": [
+        {
+          "path": "actions/static_manipulation/SM10/session_001/videos/head_left_eye.mp4",
+          "size": 64539978,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM10/session_001/videos/head_left_eye.mp4",
+          "sha256": "a3dff6fd2bcb89862a567fd0cad8a4def389937f30e5c0cb7a750192f91c3ede"
+        },
+        {
+          "path": "actions/static_manipulation/SM10/session_001/videos/head_right_eye.mp4",
+          "size": 64565091,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM10/session_001/videos/head_right_eye.mp4",
+          "sha256": "2a7a8712bf4fcd2d4f361f9861e56f0d51df72869ef99f58a339b3a30c00cf6d"
+        },
+        {
+          "path": "actions/static_manipulation/SM10/session_001/videos/frame_timestamps.npz",
+          "size": 268514,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM10/session_001/videos/frame_timestamps.npz",
+          "sha256": "b150b358bfc012d4d7df12c5fa6afa745452dc6d478d48f770f9e9009d096eea"
+        },
+        {
+          "path": "actions/static_manipulation/SM10/session_001/cameras/poses.npz",
+          "size": 1137130,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM10/session_001/cameras/poses.npz",
+          "sha256": "98217f2f686c8cdb88041832c62999756e26d16a69b3031a398d926e665aa6c2"
+        },
+        {
+          "path": "actions/static_manipulation/SM10/session_001/motions/smplx.npz",
+          "size": 10927753,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM10/session_001/motions/smplx.npz",
+          "sha256": "41215a8e76d40fa094578f02b3c22fe33ad5b8f028450ee1585d95854f81feb3"
+        },
+        {
+          "path": "actions/static_manipulation/SM10/session_001/meta.json",
+          "size": 15954,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM10/session_001/meta.json",
+          "git_blob_sha1": "f9d69193c9997c60f22fed7d38fa27ea079eafe9"
+        }
+      ]
+    },
+    {
+      "path": "actions/locomotion_posture_dynamics/D52/session_014",
+      "split": "train",
+      "participant": "P12",
+      "family": "locomotion_posture_dynamics",
+      "primitive": "D52",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 89.79166666666667,
+      "assets": [
+        {
+          "path": "actions/locomotion_posture_dynamics/D52/session_014/videos/head_left_eye.mp4",
+          "size": 44875614,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D52/session_014/videos/head_left_eye.mp4",
+          "sha256": "8bed5e30fd2ee27e190015e6d747afef6ab35792081f4dcf31a3239cc79a4abb"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D52/session_014/videos/head_right_eye.mp4",
+          "size": 44901288,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D52/session_014/videos/head_right_eye.mp4",
+          "sha256": "7c8167960d0d170bce1e728dcd8eefac306a2313a64b6cbe64cce4e0883a5920"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D52/session_014/videos/frame_timestamps.npz",
+          "size": 182136,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D52/session_014/videos/frame_timestamps.npz",
+          "sha256": "42116d952dd6207d58e0269ac185b46eaeb6c63a6f7e4283e9a8c310c9ac309a"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D52/session_014/cameras/poses.npz",
+          "size": 786433,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D52/session_014/cameras/poses.npz",
+          "sha256": "ce80aeecbf538467208ae70f20234b37f701cdd4aec43816011dbb1b1a12bf48"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D52/session_014/motions/smplx.npz",
+          "size": 4119676,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D52/session_014/motions/smplx.npz",
+          "sha256": "c52eb2639d8d20591092c6ee154166db97704ce059b00d16b47997008712db06"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D52/session_014/meta.json",
+          "size": 13408,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D52/session_014/meta.json",
+          "git_blob_sha1": "303135908ae17f016a72413d4b181e5845857827"
+        }
+      ]
+    },
+    {
+      "path": "actions/dynamic_recovery/DR09/session_010",
+      "split": "train",
+      "participant": "P13",
+      "family": "dynamic_recovery",
+      "primitive": "DR09",
+      "pairs": 125,
+      "device": "e3296774a321bb51",
+      "duration_s": 124.825,
+      "assets": [
+        {
+          "path": "actions/dynamic_recovery/DR09/session_010/videos/head_left_eye.mp4",
+          "size": 62498258,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR09/session_010/videos/head_left_eye.mp4",
+          "sha256": "36f78708982bdc4c553eddf8fbe8f6137ec91972f1641e04c21a4833bf09fd38"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR09/session_010/videos/head_right_eye.mp4",
+          "size": 62484619,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR09/session_010/videos/head_right_eye.mp4",
+          "sha256": "c7609c24cf8e4f48cf961140a8c8deb8bb75f14a1e18a22fad0ed811451a8ebe"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR09/session_010/videos/frame_timestamps.npz",
+          "size": 197887,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR09/session_010/videos/frame_timestamps.npz",
+          "sha256": "4cda2ce019400bb1369d2ccba76a86566618b256ff69db4d0ffa0cf2d1e132ec"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR09/session_010/cameras/poses.npz",
+          "size": 1090304,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR09/session_010/cameras/poses.npz",
+          "sha256": "b91ba843f0560cfddc5d634201b7c658056a75fdc4f0ff20db07a4cb1d60b7a0"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR09/session_010/motions/smplx.npz",
+          "size": 10005333,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR09/session_010/motions/smplx.npz",
+          "sha256": "5289e478366a66a429cf7cf66267eadea47c91f0b8556c6368677fe50379d5cc"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR09/session_010/meta.json",
+          "size": 14253,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR09/session_010/meta.json",
+          "git_blob_sha1": "625950d3dc463f938567819a15407de00d7bbd20"
+        }
+      ]
+    },
+    {
+      "path": "actions/environment_coupled_wholebody/EC01/session_025",
+      "split": "train",
+      "participant": "P14",
+      "family": "environment_coupled_wholebody",
+      "primitive": "EC01",
+      "pairs": 125,
+      "device": "e3296774a321bb51",
+      "duration_s": 92.59166666666667,
+      "assets": [
+        {
+          "path": "actions/environment_coupled_wholebody/EC01/session_025/videos/head_left_eye.mp4",
+          "size": 45026427,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC01/session_025/videos/head_left_eye.mp4",
+          "sha256": "f2fe653bf1b71b9246821e226e9603b6b7d95b465c4aaefdcae5be04978d171f"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC01/session_025/videos/head_right_eye.mp4",
+          "size": 46282314,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC01/session_025/videos/head_right_eye.mp4",
+          "sha256": "ee3a43d9fa2104ce187b7cc19faaade7f0ffd0c015491da9193de554fcdb9c7b"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC01/session_025/videos/frame_timestamps.npz",
+          "size": 180789,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC01/session_025/videos/frame_timestamps.npz",
+          "sha256": "9c566a97cc2757abaf9e5ad548f15ed4afed9e2d0f192b87ac14f8403d944592"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC01/session_025/cameras/poses.npz",
+          "size": 800777,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC01/session_025/cameras/poses.npz",
+          "sha256": "b3b17d8b714437263877fdf9c1d8c7a77de495c9f475a426ecf7706e565d320f"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC01/session_025/motions/smplx.npz",
+          "size": 4280036,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC01/session_025/motions/smplx.npz",
+          "sha256": "9898a2b4105d1f6c3e1323ec245c6ef36d7f9e215c391fddabd0cd3455a273ba"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC01/session_025/meta.json",
+          "size": 12756,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC01/session_025/meta.json",
+          "git_blob_sha1": "b2064925597bf9bf9531fbac6f24ef2f7c043466"
+        }
+      ]
+    },
+    {
+      "path": "actions/long_horizon_composite/LH04/session_009",
+      "split": "train",
+      "participant": "P01",
+      "family": "long_horizon_composite",
+      "primitive": "LH04",
+      "pairs": 125,
+      "device": "e3296774a321bb51",
+      "duration_s": 98.825,
+      "assets": [
+        {
+          "path": "actions/long_horizon_composite/LH04/session_009/videos/head_left_eye.mp4",
+          "size": 49363152,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH04/session_009/videos/head_left_eye.mp4",
+          "sha256": "543b523077cf1a770ec42850d8fd07fe236c146d56a378fc52f354c0582bd92e"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH04/session_009/videos/head_right_eye.mp4",
+          "size": 49427962,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH04/session_009/videos/head_right_eye.mp4",
+          "sha256": "4c4693d416942854987fa1ff201cc573892a7038305ce5111cb594fd6c4bf381"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH04/session_009/videos/frame_timestamps.npz",
+          "size": 201795,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH04/session_009/videos/frame_timestamps.npz",
+          "sha256": "5a77e999eb3022e72a09e7d88ded434d100dc3c0fa6da17027663d5031a75f71"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH04/session_009/cameras/poses.npz",
+          "size": 867239,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH04/session_009/cameras/poses.npz",
+          "sha256": "dfa6d4bd3157f44c29cf9e64c6b3031f26a61f79b5c4e24fc323c3c1368fe608"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH04/session_009/motions/smplx.npz",
+          "size": 8452161,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH04/session_009/motions/smplx.npz",
+          "sha256": "ad71f29b97ebaa29ba95ab0cce2785d2afd05ce72874471406d4ab6391b31b59"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH04/session_009/meta.json",
+          "size": 16125,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH04/session_009/meta.json",
+          "git_blob_sha1": "6bcd8718546bf6efb57568931a5a9b4b4639716c"
+        }
+      ]
+    },
+    {
+      "path": "actions/static_manipulation/SM42/session_003",
+      "split": "train",
+      "participant": "P03",
+      "family": "static_manipulation",
+      "primitive": "SM42",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 95.99166666666666,
+      "assets": [
+        {
+          "path": "actions/static_manipulation/SM42/session_003/videos/head_left_eye.mp4",
+          "size": 64655879,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM42/session_003/videos/head_left_eye.mp4",
+          "sha256": "d59affc2bf8a9fcd66c6ec9bd13e7290614090f9b5e521ded2f9ebddf78f9420"
+        },
+        {
+          "path": "actions/static_manipulation/SM42/session_003/videos/head_right_eye.mp4",
+          "size": 64618407,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM42/session_003/videos/head_right_eye.mp4",
+          "sha256": "cfded468ba36a083e4e7d338f7d9327eb23b5d9764be3216ff85ee113101bbc6"
+        },
+        {
+          "path": "actions/static_manipulation/SM42/session_003/videos/frame_timestamps.npz",
+          "size": 263961,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM42/session_003/videos/frame_timestamps.npz",
+          "sha256": "beb87ece3cb6516d931c9c97597fe9a651f5aeda3787b25b498834f380b60eab"
+        },
+        {
+          "path": "actions/static_manipulation/SM42/session_003/cameras/poses.npz",
+          "size": 1134532,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM42/session_003/cameras/poses.npz",
+          "sha256": "48f53a6806d24fce2b4716176290f46b294d65f34b9af6a578cea734a1986743"
+        },
+        {
+          "path": "actions/static_manipulation/SM42/session_003/motions/smplx.npz",
+          "size": 7250318,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM42/session_003/motions/smplx.npz",
+          "sha256": "0cc61adcdbb3d4b45b66507261d68a513d8914377c2a88d3a4b5495c0d2a2b1e"
+        },
+        {
+          "path": "actions/static_manipulation/SM42/session_003/meta.json",
+          "size": 15462,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM42/session_003/meta.json",
+          "git_blob_sha1": "418a56b423a8a954101a5b24a443e91fb73b351d"
+        }
+      ]
+    },
+    {
+      "path": "actions/dynamic_recovery/DR03/session_003",
+      "split": "train",
+      "participant": "P05",
+      "family": "dynamic_recovery",
+      "primitive": "DR03",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 69.025,
+      "assets": [
+        {
+          "path": "actions/dynamic_recovery/DR03/session_003/videos/head_left_eye.mp4",
+          "size": 34534031,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR03/session_003/videos/head_left_eye.mp4",
+          "sha256": "c336f637a56be93b8bd3c07fcce989e12a3629e33a3dade51fb6607c9d8d222e"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR03/session_003/videos/head_right_eye.mp4",
+          "size": 34537170,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR03/session_003/videos/head_right_eye.mp4",
+          "sha256": "1fd2d8c2736962e12391cb390c45e0536e7756be5b612dc5c9ad3600156890bd"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR03/session_003/videos/frame_timestamps.npz",
+          "size": 151091,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR03/session_003/videos/frame_timestamps.npz",
+          "sha256": "be28df9c0213558887f990e7b293807a730b96023c69d5c7421265b3af3e5136"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR03/session_003/cameras/poses.npz",
+          "size": 610900,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR03/session_003/cameras/poses.npz",
+          "sha256": "7ddc90a814f5159007b3a7978c0aecf4628b51acacc8746e26ddfa4c8e6e6e05"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR03/session_003/motions/smplx.npz",
+          "size": 5674289,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR03/session_003/motions/smplx.npz",
+          "sha256": "757275a3ad347dcead097eab1219c2f089a67bf39fd6fb4a62a1d93b20c9071e"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR03/session_003/meta.json",
+          "size": 15132,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR03/session_003/meta.json",
+          "git_blob_sha1": "917d9025f725306fcee5211b49ab4acfe67b1d58"
+        }
+      ]
+    },
+    {
+      "path": "actions/environment_coupled_wholebody/EC05/session_003",
+      "split": "train",
+      "participant": "P07",
+      "family": "environment_coupled_wholebody",
+      "primitive": "EC05",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 99.025,
+      "assets": [
+        {
+          "path": "actions/environment_coupled_wholebody/EC05/session_003/videos/head_left_eye.mp4",
+          "size": 49576467,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC05/session_003/videos/head_left_eye.mp4",
+          "sha256": "f8c878e2f4103be349a0994c0d25ec7c8012b9ab2428b89810a04b93417ce0aa"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC05/session_003/videos/head_right_eye.mp4",
+          "size": 49565145,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC05/session_003/videos/head_right_eye.mp4",
+          "sha256": "b9e1785fba9fcfaa7a7e7044c114a4e9166ddc78b22b22368bab1d848681211c"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC05/session_003/videos/frame_timestamps.npz",
+          "size": 215398,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC05/session_003/videos/frame_timestamps.npz",
+          "sha256": "66e53903c6f75d0ddcc7a79aee0ab56c202fec1e540d558cd7b7b47b11e4dc82"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC05/session_003/cameras/poses.npz",
+          "size": 868806,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC05/session_003/cameras/poses.npz",
+          "sha256": "95f5c44ab5827908b90a81f57513e96067c0cb72928df643a9240d6e4dd0887c"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC05/session_003/motions/smplx.npz",
+          "size": 7561459,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC05/session_003/motions/smplx.npz",
+          "sha256": "48571631ee2862f20efb40ae8304a21360948227606646f9901e13011b124ac1"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC05/session_003/meta.json",
+          "size": 15072,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC05/session_003/meta.json",
+          "git_blob_sha1": "8c61a42abae18a36065b8ac16b19ecff36827631"
+        }
+      ]
+    },
+    {
+      "path": "actions/static_manipulation/SM16/session_009",
+      "split": "train",
+      "participant": "P08",
+      "family": "static_manipulation",
+      "primitive": "SM16",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 105.79166666666667,
+      "assets": [
+        {
+          "path": "actions/static_manipulation/SM16/session_009/videos/head_left_eye.mp4",
+          "size": 53020254,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM16/session_009/videos/head_left_eye.mp4",
+          "sha256": "bf7a64aeac33c927701f00d713dc473192d19d14c93b156297ae335cc65a293c"
+        },
+        {
+          "path": "actions/static_manipulation/SM16/session_009/videos/head_right_eye.mp4",
+          "size": 53052265,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM16/session_009/videos/head_right_eye.mp4",
+          "sha256": "06b003408b2edfed29d3f8fae67c6298ae194ada7f048e356d8daf8756b068af"
+        },
+        {
+          "path": "actions/static_manipulation/SM16/session_009/videos/frame_timestamps.npz",
+          "size": 212509,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM16/session_009/videos/frame_timestamps.npz",
+          "sha256": "5a716300fad12a534ec6f37ecb5ac2ccf1812abb93398867fce786c415914f17"
+        },
+        {
+          "path": "actions/static_manipulation/SM16/session_009/cameras/poses.npz",
+          "size": 919618,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM16/session_009/cameras/poses.npz",
+          "sha256": "30bdc9d9ec157897f24d1333ec450f7dc12288d18aaadf48e73033ee1b6064e9"
+        },
+        {
+          "path": "actions/static_manipulation/SM16/session_009/motions/smplx.npz",
+          "size": 4812040,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM16/session_009/motions/smplx.npz",
+          "sha256": "0b817b6798b7239a3bb480d2448ebe37f3ea264e55c2c9c94f19505996f71c11"
+        },
+        {
+          "path": "actions/static_manipulation/SM16/session_009/meta.json",
+          "size": 12887,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM16/session_009/meta.json",
+          "git_blob_sha1": "a1cf5852424edf3576be24e25770104ca6302d07"
+        }
+      ]
+    },
+    {
+      "path": "actions/dynamic_recovery/DR02/session_009",
+      "split": "train",
+      "participant": "P10",
+      "family": "dynamic_recovery",
+      "primitive": "DR02",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 129.025,
+      "assets": [
+        {
+          "path": "actions/dynamic_recovery/DR02/session_009/videos/head_left_eye.mp4",
+          "size": 64611764,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR02/session_009/videos/head_left_eye.mp4",
+          "sha256": "d1f0ed37ca4ca413241d5778ec1fd2ed7b2f30a1c4eb403da19885587fb009e2"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR02/session_009/videos/head_right_eye.mp4",
+          "size": 64631068,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR02/session_009/videos/head_right_eye.mp4",
+          "sha256": "0b93cf3a2258a110871a96dd889ce19afd20d38a46b339984942317a2d4d42d1"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR02/session_009/videos/frame_timestamps.npz",
+          "size": 264212,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR02/session_009/videos/frame_timestamps.npz",
+          "sha256": "be54b97f3fff964450f7d457fce7cba831fcc9f5d9d810f6f88c90a4c666dfd5"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR02/session_009/cameras/poses.npz",
+          "size": 1130891,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR02/session_009/cameras/poses.npz",
+          "sha256": "5defabbf93031eb9b2a9cd0846f755be105e5c2e76e2a3e058391fed62ca24d9"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR02/session_009/motions/smplx.npz",
+          "size": 11096584,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR02/session_009/motions/smplx.npz",
+          "sha256": "47619ed4541a68349476577ecd35b9793e8c16dc0c37be48e5546ec150cb6c54"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR02/session_009/meta.json",
+          "size": 15885,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR02/session_009/meta.json",
+          "git_blob_sha1": "fa7bc4056a33cd7eb369693ac5042147f11f8516"
+        }
+      ]
+    },
+    {
+      "path": "actions/locomanipulation/LM22/session_025",
+      "split": "train",
+      "participant": "P11",
+      "family": "locomanipulation",
+      "primitive": "LM22",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 94.025,
+      "assets": [
+        {
+          "path": "actions/locomanipulation/LM22/session_025/videos/head_left_eye.mp4",
+          "size": 47101050,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM22/session_025/videos/head_left_eye.mp4",
+          "sha256": "a184af74fefa12edf3451553901477f586d1c6f4cd10d425b29818856820db37"
+        },
+        {
+          "path": "actions/locomanipulation/LM22/session_025/videos/head_right_eye.mp4",
+          "size": 47045457,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM22/session_025/videos/head_right_eye.mp4",
+          "sha256": "b4c81fa91fcd8fa8c9b6e78923157348a9d93b7607b78f499bb6dc20fca5b560"
+        },
+        {
+          "path": "actions/locomanipulation/LM22/session_025/videos/frame_timestamps.npz",
+          "size": 190695,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM22/session_025/videos/frame_timestamps.npz",
+          "sha256": "a95cca2f133fb902e0929cf06ff86ddb4a8415886f62ab74adff577f17021b5c"
+        },
+        {
+          "path": "actions/locomanipulation/LM22/session_025/cameras/poses.npz",
+          "size": 826179,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM22/session_025/cameras/poses.npz",
+          "sha256": "28e071cc4fef11ecd469000b6a4ca77e8865e9684a9b4fef87cbd1e68448e6c3"
+        },
+        {
+          "path": "actions/locomanipulation/LM22/session_025/motions/smplx.npz",
+          "size": 7939491,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM22/session_025/motions/smplx.npz",
+          "sha256": "b062c5dfcd3c7c8e52a1a9068ec664f81bf9dfcfa547d01c86bf6073b84cca2f"
+        },
+        {
+          "path": "actions/locomanipulation/LM22/session_025/meta.json",
+          "size": 15225,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM22/session_025/meta.json",
+          "git_blob_sha1": "b51edda03147aa5cf0ae33b757fa84cc0f2c3fbc"
+        }
+      ]
+    },
+    {
+      "path": "actions/locomotion_primitives/P35/session_022",
+      "split": "train",
+      "participant": "P12",
+      "family": "locomotion_primitives",
+      "primitive": "P35",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 86.59166666666667,
+      "assets": [
+        {
+          "path": "actions/locomotion_primitives/P35/session_022/videos/head_left_eye.mp4",
+          "size": 43393461,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P35/session_022/videos/head_left_eye.mp4",
+          "sha256": "1273402f6764136fe625609235ef95a5216cd131fd9c4aa05b782107f1b79d6c"
+        },
+        {
+          "path": "actions/locomotion_primitives/P35/session_022/videos/head_right_eye.mp4",
+          "size": 43396044,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P35/session_022/videos/head_right_eye.mp4",
+          "sha256": "b70917260454f395a375a39058578b9362f0eed62d81df0bcd9d4dae104f02c9"
+        },
+        {
+          "path": "actions/locomotion_primitives/P35/session_022/videos/frame_timestamps.npz",
+          "size": 181278,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P35/session_022/videos/frame_timestamps.npz",
+          "sha256": "310619fddc5448ade6af55f39391d920ccde8f15ff159c9e5a61b1277b553738"
+        },
+        {
+          "path": "actions/locomotion_primitives/P35/session_022/cameras/poses.npz",
+          "size": 761477,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P35/session_022/cameras/poses.npz",
+          "sha256": "5e9a8765968f4f8305d725236919379f6ee1ef08bb5e83261a1147c571cea00b"
+        },
+        {
+          "path": "actions/locomotion_primitives/P35/session_022/motions/smplx.npz",
+          "size": 7371794,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P35/session_022/motions/smplx.npz",
+          "sha256": "1455f0d89b3b167daabc908118933bb217f83f07083c7b1394854ebda8960ff4"
+        },
+        {
+          "path": "actions/locomotion_primitives/P35/session_022/meta.json",
+          "size": 15198,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P35/session_022/meta.json",
+          "git_blob_sha1": "9caeab38f916c467705b7ce89f82c06d39761082"
+        }
+      ]
+    },
+    {
+      "path": "actions/long_horizon_composite/LH01/session_010",
+      "split": "train",
+      "participant": "P13",
+      "family": "long_horizon_composite",
+      "primitive": "LH01",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 114.825,
+      "assets": [
+        {
+          "path": "actions/long_horizon_composite/LH01/session_010/videos/head_left_eye.mp4",
+          "size": 57504652,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH01/session_010/videos/head_left_eye.mp4",
+          "sha256": "b526a2265c3cdd438c4d015dd1f3023423600344aad95cc37866a28c225aa5e8"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH01/session_010/videos/head_right_eye.mp4",
+          "size": 57469217,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH01/session_010/videos/head_right_eye.mp4",
+          "sha256": "74688a41793fde7c1e820b2c89f3c3cc96f075c905ef19c2dd18126024a95008"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH01/session_010/videos/frame_timestamps.npz",
+          "size": 235063,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH01/session_010/videos/frame_timestamps.npz",
+          "sha256": "6053e66054000fa4eb54e4995e55e08d49a0405bef64fe5547410d33ecc79f39"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH01/session_010/cameras/poses.npz",
+          "size": 1008577,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH01/session_010/cameras/poses.npz",
+          "sha256": "a0ad62ae3201857c5d1d33d35bc5342cb6e23b4926ed3326fb3e293259661224"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH01/session_010/motions/smplx.npz",
+          "size": 5283368,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH01/session_010/motions/smplx.npz",
+          "sha256": "fc3250a3e785a210a746cdb3bedd45f5428a6eb7ff43930090b5be0d2f475998"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH01/session_010/meta.json",
+          "size": 13018,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH01/session_010/meta.json",
+          "git_blob_sha1": "dab344bad9c633ddb2790b642ea9e34e84cf9cd8"
+        }
+      ]
+    },
+    {
+      "path": "actions/long_horizon_composite/LH08/session_017",
+      "split": "train",
+      "participant": "P14",
+      "family": "long_horizon_composite",
+      "primitive": "LH08",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 108.025,
+      "assets": [
+        {
+          "path": "actions/long_horizon_composite/LH08/session_017/videos/head_left_eye.mp4",
+          "size": 54062621,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH08/session_017/videos/head_left_eye.mp4",
+          "sha256": "196a4fb5fadf7d1b4c251c4d487de8030bb921bff1f447c720e5e56a9a06c75d"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH08/session_017/videos/head_right_eye.mp4",
+          "size": 54054501,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH08/session_017/videos/head_right_eye.mp4",
+          "sha256": "9377cfa8a16fa297c1bf899108f5812e65914995c11a3be91121cbb5e63094c8"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH08/session_017/videos/frame_timestamps.npz",
+          "size": 216320,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH08/session_017/videos/frame_timestamps.npz",
+          "sha256": "c2e1736eeefb5be7f4a50e5c0dd344b5cf6117efb6924f11fc72b9748884a0b4"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH08/session_017/cameras/poses.npz",
+          "size": 945540,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH08/session_017/cameras/poses.npz",
+          "sha256": "50f0024f795fb39a2d49ffb06f9132d65e5f0bf389b09921e173ea8ac3e6fdc0"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH08/session_017/motions/smplx.npz",
+          "size": 9310081,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH08/session_017/motions/smplx.npz",
+          "sha256": "d0ffb6e209cff9ee91468ac5c9206bf0fc99b63565de2eb81d85e55cc96647c3"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH08/session_017/meta.json",
+          "size": 15994,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH08/session_017/meta.json",
+          "git_blob_sha1": "1bfd4046a6fd7839ce47633696425ff241c4d216"
+        }
+      ]
+    },
+    {
+      "path": "actions/environment_coupled_wholebody/EC02/session_001",
+      "split": "train",
+      "participant": "P01",
+      "family": "environment_coupled_wholebody",
+      "primitive": "EC02",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 94.01666666666667,
+      "assets": [
+        {
+          "path": "actions/environment_coupled_wholebody/EC02/session_001/videos/head_left_eye.mp4",
+          "size": 47093615,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC02/session_001/videos/head_left_eye.mp4",
+          "sha256": "da56d354773758737c8000cfc9428f1d8282620a903657eaabff358123b37d9b"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC02/session_001/videos/head_right_eye.mp4",
+          "size": 47072149,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC02/session_001/videos/head_right_eye.mp4",
+          "sha256": "890f20f9b375458736c9a90a595f65f9e86132a050be15e7ba8ca87ecc5105a0"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC02/session_001/videos/frame_timestamps.npz",
+          "size": 199339,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC02/session_001/videos/frame_timestamps.npz",
+          "sha256": "626cfe5831e67cee9557fcc60873f5d42a4ac36fb9ce8ca4aac5954647d0fa5f"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC02/session_001/cameras/poses.npz",
+          "size": 831842,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC02/session_001/cameras/poses.npz",
+          "sha256": "e458a97eb483246e6b0d4844eb60780ca2a76a97f53869f79da9f3b176ce4ada"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC02/session_001/motions/smplx.npz",
+          "size": 6571875,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC02/session_001/motions/smplx.npz",
+          "sha256": "989aa518a63047e3b1ce7a66f8fb774b3137d849dd67bda2229688194f129965"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC02/session_001/meta.json",
+          "size": 15199,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC02/session_001/meta.json",
+          "git_blob_sha1": "88db899d76c678274a9075d269a2b7a073b0cdbd"
+        }
+      ]
+    },
+    {
+      "path": "actions/dynamic_recovery/DR10/session_003",
+      "split": "train",
+      "participant": "P03",
+      "family": "dynamic_recovery",
+      "primitive": "DR10",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 124.025,
+      "assets": [
+        {
+          "path": "actions/dynamic_recovery/DR10/session_003/videos/head_left_eye.mp4",
+          "size": 62117512,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR10/session_003/videos/head_left_eye.mp4",
+          "sha256": "80ef1e771d106c3ca94ff21520259c2203ee4223002a501391ca91fc2be3a648"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR10/session_003/videos/head_right_eye.mp4",
+          "size": 62091913,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR10/session_003/videos/head_right_eye.mp4",
+          "sha256": "c7bfe8e42055c6c5bda5ac447e8faaa1ae70d8454ced8ab678e5c277a1bfaeda"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR10/session_003/videos/frame_timestamps.npz",
+          "size": 244308,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR10/session_003/videos/frame_timestamps.npz",
+          "sha256": "fb8ada8e3914274c5c6aab809884f05431e42c232ba72ddb8d4c5e10b5dbf0c4"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR10/session_003/cameras/poses.npz",
+          "size": 1081044,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR10/session_003/cameras/poses.npz",
+          "sha256": "bc462f0395e91cd58b36499003113fb034b3b495b8b7322e06c9533c127c9a4b"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR10/session_003/motions/smplx.npz",
+          "size": 10193424,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR10/session_003/motions/smplx.npz",
+          "sha256": "c1ea75b930501959c040b2134fa71255a7fd569af098eced9b8d2c1210e005ff"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR10/session_003/meta.json",
+          "size": 14964,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR10/session_003/meta.json",
+          "git_blob_sha1": "18f788fa48594521aef295b68fac762ebff060f7"
+        }
+      ]
+    },
+    {
+      "path": "actions/static_manipulation/SM23/session_002",
+      "split": "train",
+      "participant": "P05",
+      "family": "static_manipulation",
+      "primitive": "SM23",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 94.025,
+      "assets": [
+        {
+          "path": "actions/static_manipulation/SM23/session_002/videos/head_left_eye.mp4",
+          "size": 47123226,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM23/session_002/videos/head_left_eye.mp4",
+          "sha256": "eebf905446042c3d18cf042e7fa99586caae270228c1bc8a6cc6fbdf28af7d65"
+        },
+        {
+          "path": "actions/static_manipulation/SM23/session_002/videos/head_right_eye.mp4",
+          "size": 47136027,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM23/session_002/videos/head_right_eye.mp4",
+          "sha256": "4b50412bd239612408e35d43476c3c48cbb4e8b9ecedd450e21460581974e197"
+        },
+        {
+          "path": "actions/static_manipulation/SM23/session_002/videos/frame_timestamps.npz",
+          "size": 199329,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM23/session_002/videos/frame_timestamps.npz",
+          "sha256": "2b87809d17a7f030373819d947a7b4220e788a9236c84281b8e444288442d490"
+        },
+        {
+          "path": "actions/static_manipulation/SM23/session_002/cameras/poses.npz",
+          "size": 818165,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM23/session_002/cameras/poses.npz",
+          "sha256": "2ccc1dc55d0548ba4473b6c8d26a112284c2a45a9c77de34fda332802c1eeb7f"
+        },
+        {
+          "path": "actions/static_manipulation/SM23/session_002/motions/smplx.npz",
+          "size": 7632307,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM23/session_002/motions/smplx.npz",
+          "sha256": "2c3133e4a30669f2990eeb5ac5a27527db970993a01ce6d67c0ac33271526c45"
+        },
+        {
+          "path": "actions/static_manipulation/SM23/session_002/meta.json",
+          "size": 15544,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM23/session_002/meta.json",
+          "git_blob_sha1": "45bd607acd9a5a9e505b9a96199c24642ae66551"
+        }
+      ]
+    },
+    {
+      "path": "actions/dynamic_recovery/DR06/session_002",
+      "split": "train",
+      "participant": "P07",
+      "family": "dynamic_recovery",
+      "primitive": "DR06",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 74.025,
+      "assets": [
+        {
+          "path": "actions/dynamic_recovery/DR06/session_002/videos/head_left_eye.mp4",
+          "size": 37060621,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR06/session_002/videos/head_left_eye.mp4",
+          "sha256": "175c6e12a89ebb2f6083e0463b823fd27da0f9ebb82d0b4f366877ec79040788"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR06/session_002/videos/head_right_eye.mp4",
+          "size": 37077359,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR06/session_002/videos/head_right_eye.mp4",
+          "sha256": "e97ad8ee851cd9c542b73152aa7273ce3bef93fc87a810a78d228261777221d3"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR06/session_002/videos/frame_timestamps.npz",
+          "size": 151390,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR06/session_002/videos/frame_timestamps.npz",
+          "sha256": "2fc98848eb287ee2f5e04cfc18dad92bae14aa5f828851b2d550f7c78ff4a9f4"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR06/session_002/cameras/poses.npz",
+          "size": 656338,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR06/session_002/cameras/poses.npz",
+          "sha256": "eaf9c111390e1594f533324f98ad3a37e3efaa000f4344d22ab739d1fcefd783"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR06/session_002/motions/smplx.npz",
+          "size": 6390642,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR06/session_002/motions/smplx.npz",
+          "sha256": "52144b2b298e7d6d94bd50c27afcdf43892c212589e6f91b33a214446b0d5322"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR06/session_002/meta.json",
+          "size": 15364,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR06/session_002/meta.json",
+          "git_blob_sha1": "3d66fafd7608a994e60027c678e5c2a197b7872f"
+        }
+      ]
+    },
+    {
+      "path": "actions/environment_coupled_wholebody/EC08/session_019",
+      "split": "train",
+      "participant": "P08",
+      "family": "environment_coupled_wholebody",
+      "primitive": "EC08",
+      "pairs": 125,
+      "device": "e3296774a321bb51",
+      "duration_s": 91.55833333333334,
+      "assets": [
+        {
+          "path": "actions/environment_coupled_wholebody/EC08/session_019/videos/head_left_eye.mp4",
+          "size": 40676028,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC08/session_019/videos/head_left_eye.mp4",
+          "sha256": "ff08d4657c5d5c024b1a9f716fc418c9c30e5ba16f982674cac194d3342c6bd5"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC08/session_019/videos/head_right_eye.mp4",
+          "size": 45832353,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC08/session_019/videos/head_right_eye.mp4",
+          "sha256": "bf6a351f469fbf43610f2e11ff1c4dfc43bbccd80ba5c3ced2d2061e622e9dee"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC08/session_019/videos/frame_timestamps.npz",
+          "size": 182347,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC08/session_019/videos/frame_timestamps.npz",
+          "sha256": "fc045e47cbd46713424688f9e5eaa9ff4de711fed192b3729cfd5a44289c1f4d"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC08/session_019/cameras/poses.npz",
+          "size": 787432,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC08/session_019/cameras/poses.npz",
+          "sha256": "3a64bc9491fa2e6c117aed2d2d14b0d20fd4d05ec98ae2adcd034d2668cb9323"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC08/session_019/motions/smplx.npz",
+          "size": 7628366,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC08/session_019/motions/smplx.npz",
+          "sha256": "ec3a9904910b5f59726724a74ecea118481cabb8cbab07a9ac7b3dc76fda34ff"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC08/session_019/meta.json",
+          "size": 15303,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC08/session_019/meta.json",
+          "git_blob_sha1": "9829d7567030bf65c489b1781fd91a85743692c5"
+        }
+      ]
+    },
+    {
+      "path": "actions/static_manipulation/SM03/session_001",
+      "split": "train",
+      "participant": "P10",
+      "family": "static_manipulation",
+      "primitive": "SM03",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 129.025,
+      "assets": [
+        {
+          "path": "actions/static_manipulation/SM03/session_001/videos/head_left_eye.mp4",
+          "size": 64575977,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM03/session_001/videos/head_left_eye.mp4",
+          "sha256": "fe2a9dc439a50ee31cb46b4e8c6f4e974301211bb56cdb1a11d4e10754abd856"
+        },
+        {
+          "path": "actions/static_manipulation/SM03/session_001/videos/head_right_eye.mp4",
+          "size": 64573683,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM03/session_001/videos/head_right_eye.mp4",
+          "sha256": "40e61880d8153fabaa02a6e717c25b4f9f599bfd2f6d2e0c01fcaa7efc16c35f"
+        },
+        {
+          "path": "actions/static_manipulation/SM03/session_001/videos/frame_timestamps.npz",
+          "size": 257761,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM03/session_001/videos/frame_timestamps.npz",
+          "sha256": "74178b7baa1d142a1945f6db83fd76365d69e7ee806b594408cb181c71299961"
+        },
+        {
+          "path": "actions/static_manipulation/SM03/session_001/cameras/poses.npz",
+          "size": 1128650,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM03/session_001/cameras/poses.npz",
+          "sha256": "532aace4bdce05b78fef43521d7b595dff9cff15a5483665f9c44a19b857bae8"
+        },
+        {
+          "path": "actions/static_manipulation/SM03/session_001/motions/smplx.npz",
+          "size": 10881032,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM03/session_001/motions/smplx.npz",
+          "sha256": "c8bd99a903da463cbcf3b315fbf9888d3e3645e4fa1f596d108c8f71e3df4066"
+        },
+        {
+          "path": "actions/static_manipulation/SM03/session_001/meta.json",
+          "size": 15485,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM03/session_001/meta.json",
+          "git_blob_sha1": "f3b6fd0646ff29d2198baa0005e9b6a0ef378e2e"
+        }
+      ]
+    },
+    {
+      "path": "actions/locomotion_posture_dynamics/D07/session_007",
+      "split": "train",
+      "participant": "P11",
+      "family": "locomotion_posture_dynamics",
+      "primitive": "D07",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 89.025,
+      "assets": [
+        {
+          "path": "actions/locomotion_posture_dynamics/D07/session_007/videos/head_left_eye.mp4",
+          "size": 44593177,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D07/session_007/videos/head_left_eye.mp4",
+          "sha256": "47af663a75d8638bd69cde942e02e413140465e6b71b4fc3608f190ccb973332"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D07/session_007/videos/head_right_eye.mp4",
+          "size": 44585933,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D07/session_007/videos/head_right_eye.mp4",
+          "sha256": "205741d8774ac57c4e754388bcbbe4a3eded61a7ff651f9dad58b881f696264d"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D07/session_007/videos/frame_timestamps.npz",
+          "size": 186707,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D07/session_007/videos/frame_timestamps.npz",
+          "sha256": "31703537432a8c5237b22e80f53725e0382a2cad63f68059f177b4e4907a29ff"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D07/session_007/cameras/poses.npz",
+          "size": 776418,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D07/session_007/cameras/poses.npz",
+          "sha256": "a5d6b4b47e026b325c0b4cb44c96a09a76a0fa382f8284c65a6bfeee2dd5d51f"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D07/session_007/motions/smplx.npz",
+          "size": 7088865,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D07/session_007/motions/smplx.npz",
+          "sha256": "20b18e70095a6a0125729e47ca4b7174e8ecbcce353a66801689e7b84943545f"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D07/session_007/meta.json",
+          "size": 15455,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D07/session_007/meta.json",
+          "git_blob_sha1": "3937ed2c99ccfd4bd05518b54e75286194242e8e"
+        }
+      ]
+    },
+    {
+      "path": "actions/locomanipulation/LM59/session_019",
+      "split": "train",
+      "participant": "P12",
+      "family": "locomanipulation",
+      "primitive": "LM59",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 118.95833333333333,
+      "assets": [
+        {
+          "path": "actions/locomanipulation/LM59/session_019/videos/head_left_eye.mp4",
+          "size": 59515283,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM59/session_019/videos/head_left_eye.mp4",
+          "sha256": "6f5831a10a4ad7aac3b9b71a5d5c605a1e3225b58e6672d08a5b3ecff8c40582"
+        },
+        {
+          "path": "actions/locomanipulation/LM59/session_019/videos/head_right_eye.mp4",
+          "size": 59450869,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM59/session_019/videos/head_right_eye.mp4",
+          "sha256": "19f4981fc67eda75d244b0824242a23cb04d9d85307c091f304bea45942f59ec"
+        },
+        {
+          "path": "actions/locomanipulation/LM59/session_019/videos/frame_timestamps.npz",
+          "size": 243654,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM59/session_019/videos/frame_timestamps.npz",
+          "sha256": "8f6234b4e9845b2a1413471b72d2b6d0626236e3649495ddceb52f324e6fb573"
+        },
+        {
+          "path": "actions/locomanipulation/LM59/session_019/cameras/poses.npz",
+          "size": 1042701,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM59/session_019/cameras/poses.npz",
+          "sha256": "1c1458d84e8fa50dee220df1aa69186edebceb6b02aa32a5c067f9f43dfe640b"
+        },
+        {
+          "path": "actions/locomanipulation/LM59/session_019/motions/smplx.npz",
+          "size": 5470826,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM59/session_019/motions/smplx.npz",
+          "sha256": "8c7346c97fa6f47d2ac941943508dadafdf2dff8b27d218c08a75c0bd3b49e8b"
+        },
+        {
+          "path": "actions/locomanipulation/LM59/session_019/meta.json",
+          "size": 12905,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM59/session_019/meta.json",
+          "git_blob_sha1": "726bf2d2ed342e2ede66d68f8fad2dce7a20f950"
+        }
+      ]
+    },
+    {
+      "path": "actions/environment_coupled_wholebody/EC09/session_003",
+      "split": "train",
+      "participant": "P13",
+      "family": "environment_coupled_wholebody",
+      "primitive": "EC09",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 81.59166666666667,
+      "assets": [
+        {
+          "path": "actions/environment_coupled_wholebody/EC09/session_003/videos/head_left_eye.mp4",
+          "size": 40781502,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC09/session_003/videos/head_left_eye.mp4",
+          "sha256": "d9b5129108b8aa22fa14b60d449ed0bc6a64c27b7c633ee36c2baceb005033e0"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC09/session_003/videos/head_right_eye.mp4",
+          "size": 40838907,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC09/session_003/videos/head_right_eye.mp4",
+          "sha256": "10f857de059bedf418c194ffb42832d5fb39c5c451b2757659d0cd7128dc0b2f"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC09/session_003/videos/frame_timestamps.npz",
+          "size": 170641,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC09/session_003/videos/frame_timestamps.npz",
+          "sha256": "54ecdec377aebfd4791afa295bf63163a89d83ce30d35084edc6a3e1bad97e92"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC09/session_003/cameras/poses.npz",
+          "size": 716781,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC09/session_003/cameras/poses.npz",
+          "sha256": "91aff25fdf3c2b23cc0801290938ffec66247a5ff5bc95fd85607e7959c8af54"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC09/session_003/motions/smplx.npz",
+          "size": 7063640,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC09/session_003/motions/smplx.npz",
+          "sha256": "74f5adad9bd6c1e7b336c6bfb0e9fa7713e8b7a8a78f9f9060519263ae28a4d6"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC09/session_003/meta.json",
+          "size": 15182,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC09/session_003/meta.json",
+          "git_blob_sha1": "9c5d053f3b5e88dc9fd2473ac5fc38d9edf9f5e6"
+        }
+      ]
+    },
+    {
+      "path": "actions/dynamic_recovery/DR07/session_005",
+      "split": "train",
+      "participant": "P14",
+      "family": "dynamic_recovery",
+      "primitive": "DR07",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 124.025,
+      "assets": [
+        {
+          "path": "actions/dynamic_recovery/DR07/session_005/videos/head_left_eye.mp4",
+          "size": 62086722,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR07/session_005/videos/head_left_eye.mp4",
+          "sha256": "c05c6cfc5a85792fe1230622bc9959f85da14041f2f51f385641cc66c61a32e9"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR07/session_005/videos/head_right_eye.mp4",
+          "size": 62055586,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR07/session_005/videos/head_right_eye.mp4",
+          "sha256": "fe7b8913055df93c3a3f4ad9465b3e6b5a46e4b6e64b6ac73ad3a29993c62e4f"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR07/session_005/videos/frame_timestamps.npz",
+          "size": 252765,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR07/session_005/videos/frame_timestamps.npz",
+          "sha256": "a28fd9e30fc1eac9cd8b1fca803ba5aa02185df69e741509e0fb4a51b9091112"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR07/session_005/cameras/poses.npz",
+          "size": 1087737,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR07/session_005/cameras/poses.npz",
+          "sha256": "ccf0b0261b9c2516150319cafd9fe01ef297609a1c36d8f5580d934acf4c136f"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR07/session_005/motions/smplx.npz",
+          "size": 10500731,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR07/session_005/motions/smplx.npz",
+          "sha256": "15857c8e158a8bee1e1f3afd35f104292395e921dbb8c3d091cdd4fb024a561e"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR07/session_005/meta.json",
+          "size": 15464,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR07/session_005/meta.json",
+          "git_blob_sha1": "dca14354b560d8170a7cba4b9bd3fe4f923760ab"
+        }
+      ]
+    },
+    {
+      "path": "actions/dynamic_recovery/DR01/session_003",
+      "split": "train",
+      "participant": "P01",
+      "family": "dynamic_recovery",
+      "primitive": "DR01",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 69.025,
+      "assets": [
+        {
+          "path": "actions/dynamic_recovery/DR01/session_003/videos/head_left_eye.mp4",
+          "size": 34538978,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR01/session_003/videos/head_left_eye.mp4",
+          "sha256": "ad8a38e6f2cfbfd58f1b93b00347c04c65f664c4bea40efedd0ace01b56f35b6"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR01/session_003/videos/head_right_eye.mp4",
+          "size": 34541542,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR01/session_003/videos/head_right_eye.mp4",
+          "sha256": "5f490013c1f60020760fa554a3b90b5ce131719f3ce74aaf77f63b0d1c10eac8"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR01/session_003/videos/frame_timestamps.npz",
+          "size": 148908,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR01/session_003/videos/frame_timestamps.npz",
+          "sha256": "d0fcfe27d662b44631aec4bfa4b47c9f4c02c958c7df96fbf30710fb97fb1ea7"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR01/session_003/cameras/poses.npz",
+          "size": 612825,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR01/session_003/cameras/poses.npz",
+          "sha256": "874bb7c8850c05ae97a6d968ca72169c56a905926e7736651292a9278b7b805e"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR01/session_003/motions/smplx.npz",
+          "size": 5859011,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR01/session_003/motions/smplx.npz",
+          "sha256": "e702bfd9236076b4ef97fdb1de4874790c238029acc2f5b318f8858c707a1fcb"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR01/session_003/meta.json",
+          "size": 15326,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR01/session_003/meta.json",
+          "git_blob_sha1": "38cbf477e6b3063e00f26b4e2fd4dbb4b90a496e"
+        }
+      ]
+    },
+    {
+      "path": "actions/long_horizon_composite/LH11/session_002",
+      "split": "train",
+      "participant": "P03",
+      "family": "long_horizon_composite",
+      "primitive": "LH11",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 131.025,
+      "assets": [
+        {
+          "path": "actions/long_horizon_composite/LH11/session_002/videos/head_left_eye.mp4",
+          "size": 63787793,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH11/session_002/videos/head_left_eye.mp4",
+          "sha256": "994b61a694807c9930be1988d349460958ace807524d7c2f524d408afd4e7be2"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH11/session_002/videos/head_right_eye.mp4",
+          "size": 65669043,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH11/session_002/videos/head_right_eye.mp4",
+          "sha256": "44db03e40a87e5adf6862206960f7381e6a4aea328c91af8a037529a1ac4ba17"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH11/session_002/videos/frame_timestamps.npz",
+          "size": 257335,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH11/session_002/videos/frame_timestamps.npz",
+          "sha256": "fc693f0988889483a38cc1790dce725fedbcdc2eec96937d015c770e23dc37d8"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH11/session_002/cameras/poses.npz",
+          "size": 1137528,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH11/session_002/cameras/poses.npz",
+          "sha256": "5c7712c23716f8dbd8012b381a5ba8cdb8b9bf19d0aa3c3f495eb5a1d3db8d46"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH11/session_002/motions/smplx.npz",
+          "size": 10563147,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH11/session_002/motions/smplx.npz",
+          "sha256": "4dbc7ecab18242d0de17112d8abd3732cc53dbd97ceaed7284a781101d026fd2"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH11/session_002/meta.json",
+          "size": 17667,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH11/session_002/meta.json",
+          "git_blob_sha1": "686272d592972fcc19477e84ba58426d5230b5b9"
+        }
+      ]
+    },
+    {
+      "path": "actions/long_horizon_composite/LH05/session_006",
+      "split": "train",
+      "participant": "P05",
+      "family": "long_horizon_composite",
+      "primitive": "LH05",
+      "pairs": 125,
+      "device": "e3296774a321bb51",
+      "duration_s": 128.025,
+      "assets": [
+        {
+          "path": "actions/long_horizon_composite/LH05/session_006/videos/head_left_eye.mp4",
+          "size": 63886297,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH05/session_006/videos/head_left_eye.mp4",
+          "sha256": "41a43df0be24c0b5a70a2262872c24a1bc686891628c01e2994d526841d7d0ca"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH05/session_006/videos/head_right_eye.mp4",
+          "size": 64114010,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH05/session_006/videos/head_right_eye.mp4",
+          "sha256": "8b8fc47de2687967f2e174e1e53f0270e7b00a19f122829c5b33ee6ea2a3146a"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH05/session_006/videos/frame_timestamps.npz",
+          "size": 257361,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH05/session_006/videos/frame_timestamps.npz",
+          "sha256": "1cc10ef48b03835cfb3944ae4e3ad8676677a16f5fca3d33a965966b9031f93a"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH05/session_006/cameras/poses.npz",
+          "size": 1125753,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH05/session_006/cameras/poses.npz",
+          "sha256": "abf8f84c97f21be8a4e19e7321f016a340ae32a84e53d666c9bc8a71a98cd64f"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH05/session_006/motions/smplx.npz",
+          "size": 5919150,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH05/session_006/motions/smplx.npz",
+          "sha256": "daea9eec2e05d1daa969d9538eadb6c0ca60962ad76036a9218eadf0b5134aef"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH05/session_006/meta.json",
+          "size": 13455,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH05/session_006/meta.json",
+          "git_blob_sha1": "8c66f8ed032d5bc63f61a004979cf83b50bdd8d7"
+        }
+      ]
+    },
+    {
+      "path": "actions/static_manipulation/SM41/session_002",
+      "split": "train",
+      "participant": "P07",
+      "family": "static_manipulation",
+      "primitive": "SM41",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 124.025,
+      "assets": [
+        {
+          "path": "actions/static_manipulation/SM41/session_002/videos/head_left_eye.mp4",
+          "size": 62122164,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM41/session_002/videos/head_left_eye.mp4",
+          "sha256": "77f5b22da3f69fd432d4231aa30290b2660657e6a13c892ab69b83346c2a6537"
+        },
+        {
+          "path": "actions/static_manipulation/SM41/session_002/videos/head_right_eye.mp4",
+          "size": 62127771,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM41/session_002/videos/head_right_eye.mp4",
+          "sha256": "598b64dfbc2ea93b4d998644932567f00752b3778e5da1955d9a06c3305e8ff2"
+        },
+        {
+          "path": "actions/static_manipulation/SM41/session_002/videos/frame_timestamps.npz",
+          "size": 257815,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM41/session_002/videos/frame_timestamps.npz",
+          "sha256": "870937d8d16fcd55a23173d3713441015db90203e21ffdd893b62c707c341712"
+        },
+        {
+          "path": "actions/static_manipulation/SM41/session_002/cameras/poses.npz",
+          "size": 1095607,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM41/session_002/cameras/poses.npz",
+          "sha256": "4c2f711df44f02cb4c2a28f9ccdd6822f8f1cdd4f641af058b68177e355561d7"
+        },
+        {
+          "path": "actions/static_manipulation/SM41/session_002/motions/smplx.npz",
+          "size": 10301851,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM41/session_002/motions/smplx.npz",
+          "sha256": "a01d3be2866ae27c5229aac73758974181b33d0419316f327486350f24ceba5a"
+        },
+        {
+          "path": "actions/static_manipulation/SM41/session_002/meta.json",
+          "size": 15043,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM41/session_002/meta.json",
+          "git_blob_sha1": "62119adf929de3af02ef46cde05b014f30f61274"
+        }
+      ]
+    },
+    {
+      "path": "actions/long_horizon_composite/LH09/session_004",
+      "split": "train",
+      "participant": "P08",
+      "family": "long_horizon_composite",
+      "primitive": "LH09",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 127.95833333333333,
+      "assets": [
+        {
+          "path": "actions/long_horizon_composite/LH09/session_004/videos/head_left_eye.mp4",
+          "size": 64098744,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH09/session_004/videos/head_left_eye.mp4",
+          "sha256": "7ef1f71e8f57aaabf4be4ce0abd3b9f3205b8065867115a351cf156afcd8d0ed"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH09/session_004/videos/head_right_eye.mp4",
+          "size": 64081256,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH09/session_004/videos/head_right_eye.mp4",
+          "sha256": "e6cdf993afaf63af84d77447b92f4375f9d06df2f3b8bbe625934afdff9de868"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH09/session_004/videos/frame_timestamps.npz",
+          "size": 261804,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH09/session_004/videos/frame_timestamps.npz",
+          "sha256": "a699d13fec7eb2d8de5d5c982887ed80cc32dd5f8109ff971164d87362a20e3a"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH09/session_004/cameras/poses.npz",
+          "size": 1119488,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH09/session_004/cameras/poses.npz",
+          "sha256": "66d8defe6a6e3d143d617b426b50b5acc515ce3089b2e459818de5b552787855"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH09/session_004/motions/smplx.npz",
+          "size": 5901902,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH09/session_004/motions/smplx.npz",
+          "sha256": "32b28739e39d0242cb39e000779acb0d9150d8387aba2d1c939930b035852167"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH09/session_004/meta.json",
+          "size": 14711,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH09/session_004/meta.json",
+          "git_blob_sha1": "e549058fb6cc1851c7774155526af8f03b3e98af"
+        }
+      ]
+    },
+    {
+      "path": "actions/environment_coupled_wholebody/EC07/session_009",
+      "split": "train",
+      "participant": "P10",
+      "family": "environment_coupled_wholebody",
+      "primitive": "EC07",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 89.59166666666667,
+      "assets": [
+        {
+          "path": "actions/environment_coupled_wholebody/EC07/session_009/videos/head_left_eye.mp4",
+          "size": 44804025,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC07/session_009/videos/head_left_eye.mp4",
+          "sha256": "47042597390d312daad133cd425505f0096949e7ca717b40d4b082b9d519d080"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC07/session_009/videos/head_right_eye.mp4",
+          "size": 44815739,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC07/session_009/videos/head_right_eye.mp4",
+          "sha256": "4a0826a9101fd8034d36eb80f497d82348819afb5fc813d9bce8cba0035fabc5"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC07/session_009/videos/frame_timestamps.npz",
+          "size": 187340,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC07/session_009/videos/frame_timestamps.npz",
+          "sha256": "5f9874c76e4c47a24a31e782712f8d37c79208019b2b9737ce379baf3e842732"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC07/session_009/cameras/poses.npz",
+          "size": 789510,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC07/session_009/cameras/poses.npz",
+          "sha256": "7de948750c7d0f155a19929dba3712298a6601c96632f46d8e7e274aa8e899f1"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC07/session_009/motions/smplx.npz",
+          "size": 7740095,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC07/session_009/motions/smplx.npz",
+          "sha256": "6239c971c2b6dc6ed923feadce2eb274cbe24235f046ea857b2f25c29557d7e3"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC07/session_009/meta.json",
+          "size": 14889,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC07/session_009/meta.json",
+          "git_blob_sha1": "cdc80485a5910ae0cf42d5ed0a125b7d58be6ce2"
+        }
+      ]
+    },
+    {
+      "path": "actions/locomotion_primitives/P10/session_009",
+      "split": "train",
+      "participant": "P11",
+      "family": "locomotion_primitives",
+      "primitive": "P10",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 94.025,
+      "assets": [
+        {
+          "path": "actions/locomotion_primitives/P10/session_009/videos/head_left_eye.mp4",
+          "size": 47054773,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P10/session_009/videos/head_left_eye.mp4",
+          "sha256": "fcd3ef25901563379b377182c3bf4540147de50bde0d70705e727eb8f159b5f8"
+        },
+        {
+          "path": "actions/locomotion_primitives/P10/session_009/videos/head_right_eye.mp4",
+          "size": 47103393,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P10/session_009/videos/head_right_eye.mp4",
+          "sha256": "f4ba071c61477de79dce23e7e54b1dff9790ecee738dd81aa347eb49c057022d"
+        },
+        {
+          "path": "actions/locomotion_primitives/P10/session_009/videos/frame_timestamps.npz",
+          "size": 193318,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P10/session_009/videos/frame_timestamps.npz",
+          "sha256": "7f7398034f823307f35363aab4be4fb595c8890dc08ec936ffe016a2f8e042ed"
+        },
+        {
+          "path": "actions/locomotion_primitives/P10/session_009/cameras/poses.npz",
+          "size": 827931,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P10/session_009/cameras/poses.npz",
+          "sha256": "b30ebe236ca7872086112ed15b84c78fd1aebda2eb2f9436327a8a2db024095f"
+        },
+        {
+          "path": "actions/locomotion_primitives/P10/session_009/motions/smplx.npz",
+          "size": 7312434,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P10/session_009/motions/smplx.npz",
+          "sha256": "8a5f9738a95b43626623df568fba416b3107499fcc4b4bc5a0ffaa2e23d3222a"
+        },
+        {
+          "path": "actions/locomotion_primitives/P10/session_009/meta.json",
+          "size": 15007,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P10/session_009/meta.json",
+          "git_blob_sha1": "68a6b3b6165426eb5d50ca8d927231048528d181"
+        }
+      ]
+    },
+    {
+      "path": "actions/static_manipulation/SM18/session_008",
+      "split": "train",
+      "participant": "P12",
+      "family": "static_manipulation",
+      "primitive": "SM18",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 140.025,
+      "assets": [
+        {
+          "path": "actions/static_manipulation/SM18/session_008/videos/head_left_eye.mp4",
+          "size": 69735521,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM18/session_008/videos/head_left_eye.mp4",
+          "sha256": "af0dc3e82cc382f0ebe5253cae276194ec73567890e984d735d643ec20a9e440"
+        },
+        {
+          "path": "actions/static_manipulation/SM18/session_008/videos/head_right_eye.mp4",
+          "size": 70095259,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM18/session_008/videos/head_right_eye.mp4",
+          "sha256": "43ea080cbd4deb10ee20733bb2dae1cc9434ac5c316891bddcc59d2080de5742"
+        },
+        {
+          "path": "actions/static_manipulation/SM18/session_008/videos/frame_timestamps.npz",
+          "size": 276067,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM18/session_008/videos/frame_timestamps.npz",
+          "sha256": "539088173005d510561722e357b62debcc0d98c35459704bff11a0456787bbdb"
+        },
+        {
+          "path": "actions/static_manipulation/SM18/session_008/cameras/poses.npz",
+          "size": 1218719,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM18/session_008/cameras/poses.npz",
+          "sha256": "c4ce1933528d44218814eb03a1433b4f5be6e3613f80e9f97670efa5f56d505d"
+        },
+        {
+          "path": "actions/static_manipulation/SM18/session_008/motions/smplx.npz",
+          "size": 6415896,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM18/session_008/motions/smplx.npz",
+          "sha256": "932b2a760956f6370b96a2610be6b6b7204af8887e574dd7a96957afe835d9f4"
+        },
+        {
+          "path": "actions/static_manipulation/SM18/session_008/meta.json",
+          "size": 14092,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM18/session_008/meta.json",
+          "git_blob_sha1": "37609928dd06e0377e97fb5074f08f5d4a5959c5"
+        }
+      ]
+    },
+    {
+      "path": "actions/static_manipulation/SM11/session_004",
+      "split": "train",
+      "participant": "P13",
+      "family": "static_manipulation",
+      "primitive": "SM11",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 104.625,
+      "assets": [
+        {
+          "path": "actions/static_manipulation/SM11/session_004/videos/head_left_eye.mp4",
+          "size": 52354006,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM11/session_004/videos/head_left_eye.mp4",
+          "sha256": "d5bb5a43901ff248720beee0ecb895453c02837747c5402c9dabca42569448af"
+        },
+        {
+          "path": "actions/static_manipulation/SM11/session_004/videos/head_right_eye.mp4",
+          "size": 52433126,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM11/session_004/videos/head_right_eye.mp4",
+          "sha256": "1a45db3460687e4e1d5dde1fde0800941663d70435c3232dd2ac47e82f18bf4b"
+        },
+        {
+          "path": "actions/static_manipulation/SM11/session_004/videos/frame_timestamps.npz",
+          "size": 209567,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM11/session_004/videos/frame_timestamps.npz",
+          "sha256": "15fff0251b48f0c4ef26beecb577b59827eae71fd67bd9c6dd1575a2d988bd9d"
+        },
+        {
+          "path": "actions/static_manipulation/SM11/session_004/cameras/poses.npz",
+          "size": 910967,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM11/session_004/cameras/poses.npz",
+          "sha256": "25de910930dd4723cb56ddb6cedac2e2e7c820e2469b937dd15f3db4b5e47212"
+        },
+        {
+          "path": "actions/static_manipulation/SM11/session_004/motions/smplx.npz",
+          "size": 4790193,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM11/session_004/motions/smplx.npz",
+          "sha256": "cae21a87ae8290179a330f5d256658902927299bc089eee1191ed541d2ee4050"
+        },
+        {
+          "path": "actions/static_manipulation/SM11/session_004/meta.json",
+          "size": 13238,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM11/session_004/meta.json",
+          "git_blob_sha1": "6280d0d0bcbc06c24789279ae429958e199a7c4f"
+        }
+      ]
+    },
+    {
+      "path": "actions/static_manipulation/SM06/session_006",
+      "split": "train",
+      "participant": "P14",
+      "family": "static_manipulation",
+      "primitive": "SM06",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 125.96666666666667,
+      "assets": [
+        {
+          "path": "actions/static_manipulation/SM06/session_006/videos/head_left_eye.mp4",
+          "size": 65039294,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM06/session_006/videos/head_left_eye.mp4",
+          "sha256": "84e7dbbde33d8a0afd58a0a16eb9c827181d56e069f11322c73f4a0a9a58f27d"
+        },
+        {
+          "path": "actions/static_manipulation/SM06/session_006/videos/head_right_eye.mp4",
+          "size": 65063856,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM06/session_006/videos/head_right_eye.mp4",
+          "sha256": "a707c0609dc32a87c411cd2c41c4ace4af7837e211c2ac4b2a5ed4ab469bb0f9"
+        },
+        {
+          "path": "actions/static_manipulation/SM06/session_006/videos/frame_timestamps.npz",
+          "size": 270051,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM06/session_006/videos/frame_timestamps.npz",
+          "sha256": "40dd196c7c32744bd1020dc9f8a1644cbd5a59f75eff06c26591d99bf8b1043e"
+        },
+        {
+          "path": "actions/static_manipulation/SM06/session_006/cameras/poses.npz",
+          "size": 1130423,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM06/session_006/cameras/poses.npz",
+          "sha256": "fa3e349316f8deb1ba4ec6d0b7e0e4442896f65d06dcf094ac312ba4ec8b5255"
+        },
+        {
+          "path": "actions/static_manipulation/SM06/session_006/motions/smplx.npz",
+          "size": 9999198,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM06/session_006/motions/smplx.npz",
+          "sha256": "ceba6e95bd53fab31870c2f63884ab9a3158f0da041ad3c55d0f2f4cc33f432f"
+        },
+        {
+          "path": "actions/static_manipulation/SM06/session_006/meta.json",
+          "size": 15510,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/static_manipulation/SM06/session_006/meta.json",
+          "git_blob_sha1": "928091248ee52b9c68be2d63856c3972422f541c"
+        }
+      ]
+    },
+    {
+      "path": "actions/environment_coupled_wholebody/EC03/session_001",
+      "split": "train",
+      "participant": "P01",
+      "family": "environment_coupled_wholebody",
+      "primitive": "EC03",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 114.025,
+      "assets": [
+        {
+          "path": "actions/environment_coupled_wholebody/EC03/session_001/videos/head_left_eye.mp4",
+          "size": 57112414,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC03/session_001/videos/head_left_eye.mp4",
+          "sha256": "d06cb765d472b5e61e9884b834e0159aa14025c868a5fa049e042e22a895f506"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC03/session_001/videos/head_right_eye.mp4",
+          "size": 57132999,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC03/session_001/videos/head_right_eye.mp4",
+          "sha256": "6a4f7bdd7678fc285197e8f8c76ad8fe0b3846782eac60a6bdff023d15dbbd65"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC03/session_001/videos/frame_timestamps.npz",
+          "size": 235682,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC03/session_001/videos/frame_timestamps.npz",
+          "sha256": "4c0c8e0a9f8e1e348b20d87066a8eb4a651d0b42a25fad740af2fbc0f916f73b"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC03/session_001/cameras/poses.npz",
+          "size": 1001282,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC03/session_001/cameras/poses.npz",
+          "sha256": "9e10373c88d3e59c4d72d7a3b4aee52bd89c9b06982799f8b7ef4a1234073718"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC03/session_001/motions/smplx.npz",
+          "size": 9333962,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC03/session_001/motions/smplx.npz",
+          "sha256": "0007bd65cfd25c8dc57192d21a41584a2e831b9753fd998e9467b70a75585eeb"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC03/session_001/meta.json",
+          "size": 15372,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC03/session_001/meta.json",
+          "git_blob_sha1": "12c64bd1db7b6cadec210763f2ef3aff49455433"
+        }
+      ]
+    },
+    {
+      "path": "actions/dynamic_recovery/DR11/session_003",
+      "split": "train",
+      "participant": "P03",
+      "family": "dynamic_recovery",
+      "primitive": "DR11",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 129.025,
+      "assets": [
+        {
+          "path": "actions/dynamic_recovery/DR11/session_003/videos/head_left_eye.mp4",
+          "size": 64613762,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR11/session_003/videos/head_left_eye.mp4",
+          "sha256": "a21c0fad97164b7804bfe0b005ef3ff9efa04cf3807c38288d6cf4a7f1651981"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR11/session_003/videos/head_right_eye.mp4",
+          "size": 64601403,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR11/session_003/videos/head_right_eye.mp4",
+          "sha256": "c6e69a328269935e6fac1e9b41ef6a67c7237ba300425ec4c85a648d957c1484"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR11/session_003/videos/frame_timestamps.npz",
+          "size": 255378,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR11/session_003/videos/frame_timestamps.npz",
+          "sha256": "7e0b21f5755beccc2e891ce53041c0a32b6e3a6ba4469e0c03103ce29f377b1a"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR11/session_003/cameras/poses.npz",
+          "size": 1126944,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR11/session_003/cameras/poses.npz",
+          "sha256": "4d8635df48973e9b45c28bad5f388160a5f23134d0d7116c96b9a6f839c964b0"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR11/session_003/motions/smplx.npz",
+          "size": 10729676,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR11/session_003/motions/smplx.npz",
+          "sha256": "d386794bc16403a90d356ae8780c3dbf90587df56b74e401559d9139d9e625a9"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR11/session_003/meta.json",
+          "size": 14861,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR11/session_003/meta.json",
+          "git_blob_sha1": "1c49e778d8cac46f859e83c760dbc44dd099aaff"
+        }
+      ]
+    },
+    {
+      "path": "actions/long_horizon_composite/LH10/session_008",
+      "split": "train",
+      "participant": "P05",
+      "family": "long_horizon_composite",
+      "primitive": "LH10",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 164.19166666666666,
+      "assets": [
+        {
+          "path": "actions/long_horizon_composite/LH10/session_008/videos/head_left_eye.mp4",
+          "size": 77981222,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH10/session_008/videos/head_left_eye.mp4",
+          "sha256": "199eb42c01c6b7b1228b22f9b0df8edc7bb1d82905abaca357cad5aff31a3b67"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH10/session_008/videos/head_right_eye.mp4",
+          "size": 82236826,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH10/session_008/videos/head_right_eye.mp4",
+          "sha256": "3e998768a6069e2c76e6e8268db6bb137bb554e88a17f17a8771e63729ae8d12"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH10/session_008/videos/frame_timestamps.npz",
+          "size": 321166,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH10/session_008/videos/frame_timestamps.npz",
+          "sha256": "980eaa97c80395e582bda908817c17e4166fa22340d752d5c80e334011d82e57"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH10/session_008/cameras/poses.npz",
+          "size": 1419841,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH10/session_008/cameras/poses.npz",
+          "sha256": "80f63bc52276174736100d0785d682df9f90a5a14ef4801a542cd2e34ae8362c"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH10/session_008/motions/smplx.npz",
+          "size": 14068248,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH10/session_008/motions/smplx.npz",
+          "sha256": "f491138a2793511bb86891c24f3ff0497054e9e14102c32d0e5f9186b6fc8467"
+        },
+        {
+          "path": "actions/long_horizon_composite/LH10/session_008/meta.json",
+          "size": 17775,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/long_horizon_composite/LH10/session_008/meta.json",
+          "git_blob_sha1": "3b39f7e55ff9ce0903632de24ce13135e084a5d7"
+        }
+      ]
+    },
+    {
+      "path": "actions/human_human_locomanipulation/HH08/session_003",
+      "split": "train",
+      "participant": "P07",
+      "family": "human_human_locomanipulation",
+      "primitive": "HH08",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 79.025,
+      "assets": [
+        {
+          "path": "actions/human_human_locomanipulation/HH08/session_003/videos/head_left_eye.mp4",
+          "size": 39562349,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH08/session_003/videos/head_left_eye.mp4",
+          "sha256": "019616e6d2ad8747a1948370468fc1abf07f1edd3ffdd081735a39e9de6e028a"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH08/session_003/videos/head_right_eye.mp4",
+          "size": 39548335,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH08/session_003/videos/head_right_eye.mp4",
+          "sha256": "1c9ba4be699ec9e5887dbdeb03cdd1a191673ccdc5585725584bc1b1e1c737e3"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH08/session_003/videos/frame_timestamps.npz",
+          "size": 238754,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH08/session_003/videos/frame_timestamps.npz",
+          "sha256": "c85735850344e86c2f146808b3a6105a14e04ad1833fe23e17d9110e4629ec51"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH08/session_003/cameras/poses.npz",
+          "size": 739168,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH08/session_003/cameras/poses.npz",
+          "sha256": "74c57b60749ca18c35779ef87cf68d32eb9930fc703f8ea47cc5923479a63c79"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH08/session_003/motions/smplx.npz",
+          "size": 6727170,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH08/session_003/motions/smplx.npz",
+          "sha256": "a8c8584eacc77a64ba79c9ae9f7347dba91e16375ff6862e68ef97775e7b018a"
+        },
+        {
+          "path": "actions/human_human_locomanipulation/HH08/session_003/meta.json",
+          "size": 15308,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/human_human_locomanipulation/HH08/session_003/meta.json",
+          "git_blob_sha1": "512086d3eb5603672123cdc61d604e49e18db529"
+        }
+      ]
+    },
+    {
+      "path": "actions/dynamic_recovery/DR15/session_005",
+      "split": "train",
+      "participant": "P08",
+      "family": "dynamic_recovery",
+      "primitive": "DR15",
+      "pairs": 125,
+      "device": "e3296774a321bb51",
+      "duration_s": 106.825,
+      "assets": [
+        {
+          "path": "actions/dynamic_recovery/DR15/session_005/videos/head_left_eye.mp4",
+          "size": 53356638,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR15/session_005/videos/head_left_eye.mp4",
+          "sha256": "c4a5ef06addf29b05c5ff9b20d4f335020b1540de7253f274639e19730ad0631"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR15/session_005/videos/head_right_eye.mp4",
+          "size": 53503054,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR15/session_005/videos/head_right_eye.mp4",
+          "sha256": "0dff1eaa6e952d335b5d1eac7234f318c5f5a483640fb619de71c3c8309a42c8"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR15/session_005/videos/frame_timestamps.npz",
+          "size": 217549,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR15/session_005/videos/frame_timestamps.npz",
+          "sha256": "32a59f0cac9ce5895462b777330c7457a6cff5e255b6ad9b0567166c0d288906"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR15/session_005/cameras/poses.npz",
+          "size": 936020,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR15/session_005/cameras/poses.npz",
+          "sha256": "a2002d4cef2b5a287a4a97ac7c7f56257402ad06af1195b0d60fd2c9751f493c"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR15/session_005/motions/smplx.npz",
+          "size": 9051807,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR15/session_005/motions/smplx.npz",
+          "sha256": "374e5b18377fe9162c75697be0a5cdf127c21be6ed679b3dc897bf1a099e9fa3"
+        },
+        {
+          "path": "actions/dynamic_recovery/DR15/session_005/meta.json",
+          "size": 15284,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/dynamic_recovery/DR15/session_005/meta.json",
+          "git_blob_sha1": "12bd65619bbb44a5489d6847c9a8e7f13206ea52"
+        }
+      ]
+    },
+    {
+      "path": "actions/environment_coupled_wholebody/EC04/session_004",
+      "split": "train",
+      "participant": "P10",
+      "family": "environment_coupled_wholebody",
+      "primitive": "EC04",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 90.59166666666667,
+      "assets": [
+        {
+          "path": "actions/environment_coupled_wholebody/EC04/session_004/videos/head_left_eye.mp4",
+          "size": 45390464,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC04/session_004/videos/head_left_eye.mp4",
+          "sha256": "81410647585a71c20bcfeccbeddee7662d0732781c9ee7f1ce5753bf65a2f492"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC04/session_004/videos/head_right_eye.mp4",
+          "size": 45376398,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC04/session_004/videos/head_right_eye.mp4",
+          "sha256": "a375f522f05dc928740eeca5ce3221370f4d988dfd27c6ec671ee5735c7336fb"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC04/session_004/videos/frame_timestamps.npz",
+          "size": 194323,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC04/session_004/videos/frame_timestamps.npz",
+          "sha256": "93f39035e27983401807714bfbb51fca3f3c70a6e6c5957117c7cfd475e84d62"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC04/session_004/cameras/poses.npz",
+          "size": 799680,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC04/session_004/cameras/poses.npz",
+          "sha256": "8d5767dc0b74f260a82562da2d9ede5d6b6e3ea31a1a3e0c7166c75f16dafc5e"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC04/session_004/motions/smplx.npz",
+          "size": 7818301,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC04/session_004/motions/smplx.npz",
+          "sha256": "b0ae857d6688bbed3169ddf930cac4c9215d8a160714f476888e32a622489d9e"
+        },
+        {
+          "path": "actions/environment_coupled_wholebody/EC04/session_004/meta.json",
+          "size": 14844,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/environment_coupled_wholebody/EC04/session_004/meta.json",
+          "git_blob_sha1": "13f807e1b11c133f2a603cd60db47e2b94567ea5"
+        }
+      ]
+    },
+    {
+      "path": "actions/locomotion_posture_dynamics/D27/session_006",
+      "split": "train",
+      "participant": "P11",
+      "family": "locomotion_posture_dynamics",
+      "primitive": "D27",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 89.025,
+      "assets": [
+        {
+          "path": "actions/locomotion_posture_dynamics/D27/session_006/videos/head_left_eye.mp4",
+          "size": 44584200,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D27/session_006/videos/head_left_eye.mp4",
+          "sha256": "cff437f95c66850ab78189c9e322a513b1dabdf94549caa79ac5e9b65a7b01e4"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D27/session_006/videos/head_right_eye.mp4",
+          "size": 44558117,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D27/session_006/videos/head_right_eye.mp4",
+          "sha256": "d9fc06a2367669a255f316280c12721155f4a57fefa88208de68ecea973bbc00"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D27/session_006/videos/frame_timestamps.npz",
+          "size": 186499,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D27/session_006/videos/frame_timestamps.npz",
+          "sha256": "18fbfd4ba72098037dbf1959bfab32deaf994a53bfe01ddab04347be4d3183a0"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D27/session_006/cameras/poses.npz",
+          "size": 785180,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D27/session_006/cameras/poses.npz",
+          "sha256": "aa28c6546443e6a7c208dc29a070f96572b31ca185861f9d62a43888a7e26f1e"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D27/session_006/motions/smplx.npz",
+          "size": 6997250,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D27/session_006/motions/smplx.npz",
+          "sha256": "7a3c4d20a26cc9980843ba694942bcef9299315c9251d5744e18b6ad29323a06"
+        },
+        {
+          "path": "actions/locomotion_posture_dynamics/D27/session_006/meta.json",
+          "size": 14919,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_posture_dynamics/D27/session_006/meta.json",
+          "git_blob_sha1": "4e5cd4d19db209c0e34de3aa120dfc61fd205db7"
+        }
+      ]
+    },
+    {
+      "path": "actions/locomotion_primitives/P23/session_041",
+      "split": "train",
+      "participant": "P12",
+      "family": "locomotion_primitives",
+      "primitive": "P23",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 98.59166666666667,
+      "assets": [
+        {
+          "path": "actions/locomotion_primitives/P23/session_041/videos/head_left_eye.mp4",
+          "size": 49199720,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P23/session_041/videos/head_left_eye.mp4",
+          "sha256": "46c591e509aa2e2fa2bb8f6066428e70652f59a9211b5b97b3b0449735d289cd"
+        },
+        {
+          "path": "actions/locomotion_primitives/P23/session_041/videos/head_right_eye.mp4",
+          "size": 49362460,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P23/session_041/videos/head_right_eye.mp4",
+          "sha256": "b55f9c55501678a57a8d604d1f742298a42c017721896fcf4bb1fda964198ebc"
+        },
+        {
+          "path": "actions/locomotion_primitives/P23/session_041/videos/frame_timestamps.npz",
+          "size": 192378,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P23/session_041/videos/frame_timestamps.npz",
+          "sha256": "37ba30255113b3463e3756f79b3f771c9cb673dd9ab1651f02b546284bda4661"
+        },
+        {
+          "path": "actions/locomotion_primitives/P23/session_041/cameras/poses.npz",
+          "size": 857272,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P23/session_041/cameras/poses.npz",
+          "sha256": "6882cf4ba914d03069341a207754543a0c004f53e4f5cb44206a3518276d12af"
+        },
+        {
+          "path": "actions/locomotion_primitives/P23/session_041/motions/smplx.npz",
+          "size": 4567686,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P23/session_041/motions/smplx.npz",
+          "sha256": "1712e08c6fc73105e257113dd176f01e2018ff1ce1d5c012dd70e1cc9f86132a"
+        },
+        {
+          "path": "actions/locomotion_primitives/P23/session_041/meta.json",
+          "size": 12413,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P23/session_041/meta.json",
+          "git_blob_sha1": "72780526004d296cede02b75dc0952674c81c071"
+        }
+      ]
+    },
+    {
+      "path": "actions/locomanipulation/LM60/session_010",
+      "split": "train",
+      "participant": "P13",
+      "family": "locomanipulation",
+      "primitive": "LM60",
+      "pairs": 125,
+      "device": "c9205ac6e17d2d5c",
+      "duration_s": 95.79166666666667,
+      "assets": [
+        {
+          "path": "actions/locomanipulation/LM60/session_010/videos/head_left_eye.mp4",
+          "size": 47698583,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM60/session_010/videos/head_left_eye.mp4",
+          "sha256": "34f9bd6320150279d197a5b92a725a3d4fead7e3f569a1028dd88d1a627abb56"
+        },
+        {
+          "path": "actions/locomanipulation/LM60/session_010/videos/head_right_eye.mp4",
+          "size": 47940029,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM60/session_010/videos/head_right_eye.mp4",
+          "sha256": "bf7187a944d4f503c624de7563a01ff00020ead8aa9ffcc97e8dcf6e755be302"
+        },
+        {
+          "path": "actions/locomanipulation/LM60/session_010/videos/frame_timestamps.npz",
+          "size": 151186,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM60/session_010/videos/frame_timestamps.npz",
+          "sha256": "cf99b8afd6585ff6a71240906ec09c00a1ba30c41ddb176019967c545f72586d"
+        },
+        {
+          "path": "actions/locomanipulation/LM60/session_010/cameras/poses.npz",
+          "size": 835317,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM60/session_010/cameras/poses.npz",
+          "sha256": "f09d0f38967423882a918ab608a38647696d3c988584f98790b1c98494c86cf7"
+        },
+        {
+          "path": "actions/locomanipulation/LM60/session_010/motions/smplx.npz",
+          "size": 8214103,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM60/session_010/motions/smplx.npz",
+          "sha256": "accc40860783fb06fb3bdfc61c7982939e0bef4e2aca1b39491bba8750cb85cb"
+        },
+        {
+          "path": "actions/locomanipulation/LM60/session_010/meta.json",
+          "size": 13997,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomanipulation/LM60/session_010/meta.json",
+          "git_blob_sha1": "3ec7b291b136a8d4cf9e51018e5d2f6847c8add6"
+        }
+      ]
+    },
+    {
+      "path": "actions/locomotion_primitives/P04/session_014",
+      "split": "train",
+      "participant": "P14",
+      "family": "locomotion_primitives",
+      "primitive": "P04",
+      "pairs": 125,
+      "device": "e17c9efadb69e7b1",
+      "duration_s": 89.025,
+      "assets": [
+        {
+          "path": "actions/locomotion_primitives/P04/session_014/videos/head_left_eye.mp4",
+          "size": 44630710,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P04/session_014/videos/head_left_eye.mp4",
+          "sha256": "1e25e055f347c20a3cbcac11765e5944809b8aae7e1205deebf7cfc127296ac9"
+        },
+        {
+          "path": "actions/locomotion_primitives/P04/session_014/videos/head_right_eye.mp4",
+          "size": 44557433,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P04/session_014/videos/head_right_eye.mp4",
+          "sha256": "4d8527118d299e0317e704d53b6274c04d0b290e5eff4e98ad6c59992afa0e74"
+        },
+        {
+          "path": "actions/locomotion_primitives/P04/session_014/videos/frame_timestamps.npz",
+          "size": 189537,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P04/session_014/videos/frame_timestamps.npz",
+          "sha256": "a0116ff9a1408f8ec02cbf1dbb79eaaefebb127a6cd3062679bc0b957c95c0ab"
+        },
+        {
+          "path": "actions/locomotion_primitives/P04/session_014/cameras/poses.npz",
+          "size": 784516,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P04/session_014/cameras/poses.npz",
+          "sha256": "598f0fa291137729a98e164a684ed69168a9da1d4f12928896e439a6b100df80"
+        },
+        {
+          "path": "actions/locomotion_primitives/P04/session_014/motions/smplx.npz",
+          "size": 7242313,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P04/session_014/motions/smplx.npz",
+          "sha256": "d930d2a6e3a704bdbf689db7805707896dad17ab2aaf57a4de90a76d655b63cf"
+        },
+        {
+          "path": "actions/locomotion_primitives/P04/session_014/meta.json",
+          "size": 14923,
+          "url": "https://huggingface.co/datasets/BitRobot/robomocap/resolve/9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d/actions/locomotion_primitives/P04/session_014/meta.json",
+          "git_blob_sha1": "4239cd5998e3c79bdd0d66335fda190f256ddc63"
+        }
+      ]
+    }
+  ],
+  "calibration": [],
+  "files": 336,
+  "download_bytes": 6453311645,
+  "pairs_per_split": {
+    "train": 7000
+  },
+  "validation_test_source": "previous_6000_image_training",
+  "payload_download_started": false
+}
