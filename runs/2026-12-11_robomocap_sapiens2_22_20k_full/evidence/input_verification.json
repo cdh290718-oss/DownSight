@@ -1,0 +1,49 @@
+{
+  "workspace_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "worktree_dirty": true,
+  "public_base": "ca078472ba2f222af35b73a6a6d2c509d9bde722",
+  "training_started": false,
+  "queued_job_canceled_before_launch": true,
+  "prior_trainer_matches_public_base": true,
+  "prior_job_status": {
+    "phase": "training",
+    "epoch": 4
+  },
+  "inputs": {
+    "directory": "outputs/robomocap_sapiens2_22_20k_diverse_20261211",
+    "samples_sha256": "362d31a487b440ef1cac47d355c985cfeaf66d5c36937a7069f9014c7ec28af2",
+    "mapping_sha256": "c5e914826347885e96ac40be052669fda8b36215e051675b89989b90c3955bfe",
+    "train_images": 20000,
+    "val_images": 1500,
+    "test_images": 1500,
+    "train_participants": 10,
+    "train_sessions": 80,
+    "action_primitives": 80,
+    "action_families": 8,
+    "valid_head_images": {
+      "train": 0,
+      "val": 0,
+      "test": 0
+    },
+    "held_out_exact_match": true,
+    "rw20000_checkpoint": "outputs/rw_a20000_training_20261117T152700444455Z/results/adapter_01.safetensors",
+    "rw20000_sha256": "57be3cd654227a7a3ecb3a7a29bdff544f7288fc63d14f41ef71226e7d971c98",
+    "official_base_sha256": "2dab7014a17e99e460c18817325a71dd7a81ce48d87027f01c2ee7d7b3af969f"
+  },
+  "proposed": {
+    "channels": 318,
+    "supervised_joint_slots": 22,
+    "backbone_blocks": 40,
+    "epochs": 5,
+    "effective_batch": 4,
+    "microbatch": 1,
+    "gradient_accumulation": 4,
+    "head_lr": 0.0001,
+    "backbone_lr": 1e-05,
+    "weight_decay": 0.01,
+    "max_gradient_norm": 1,
+    "seed": 20261210,
+    "steps_per_epoch": 5000,
+    "maximum_optimizer_steps": 25000
+  }
+}
