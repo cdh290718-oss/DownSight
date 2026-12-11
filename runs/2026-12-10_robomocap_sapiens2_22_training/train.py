@@ -86,7 +86,7 @@ class BatchSource:
         return torch.cat(view), source_visibility
 
 
-def read_sets(out, pose, channels, smoke):
+def read_sets(out, pose, channels, smoke, train_images=EXPECTED_IMAGES['train']):
     if smoke:
         with np.load(PREFLIGHT / 'targets.npz', allow_pickle=False) as data:
             names = [f'{pair}_{eye}.png' for pair in data['pairs'][:4] for eye in ('left', 'right')]
@@ -102,7 +102,7 @@ def read_sets(out, pose, channels, smoke):
     sets, people = {}, []
     with np.load(path, allow_pickle=False) as data:
         assert len(np.unique(data['images'])) == len(data['images'])
-        for key, count in EXPECTED_IMAGES.items():
+        for key, count in {**EXPECTED_IMAGES, 'train': train_images}.items():
             selected = data['split'] == key
             assert int(selected.sum()) == count
             people.append(set(data['participant'][selected]))
@@ -208,7 +208,7 @@ def save_resume(path, model, optimizer, rng, epoch, data_hash, validation, best)
     temporary.replace(path)
 
 
-def main(out, smoke):
+def main(out, smoke, train_images=EXPECTED_IMAGES['train']):
     assert torch.cuda.is_available()
     torch.manual_seed(SEED)
     torch.set_num_threads(2)
@@ -225,7 +225,7 @@ def main(out, smoke):
     assert len(model.backbone.blocks) == 40
     model.requires_grad_(False)
     model.decode_head.requires_grad_(True)
-    sets, data_hash = read_sets(out, pose, channels, smoke)
+    sets, data_hash = read_sets(out, pose, channels, smoke, train_images)
     train = sets['train']
     supervised = np.zeros(TOTAL_CHANNELS, dtype=bool)
     supervised[channels] = train.valid.any(axis=0)
@@ -298,6 +298,9 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('out', type=Path)
     parser.add_argument('stage', choices=('train', 'smoke'))
+    parser.add_argument('--train-images', type=int, default=EXPECTED_IMAGES['train'])
     args = parser.parse_args()
+    if args.train_images <= 0 or args.train_images % BATCH:
+        parser.error('--train-images must be a positive multiple of the batch size')
     args.out.resolve().relative_to(ROOT / 'outputs')
-    main(args.out.resolve(), args.stage == 'smoke')
+    main(args.out.resolve(), args.stage == 'smoke', args.train_images)

@@ -74,8 +74,8 @@ def fetch(root, item):
             time.sleep(i + 1)
 
 
-def main(out):
-    plan = read(PLAN)
+def main(out, plan_path=PLAN):
+    plan = read(plan_path)
     assets = [a for row in plan['sessions'] for a in row['assets']] + plan['calibration']
     assert len(assets) == plan['files'] == len({a['path'] for a in assets})
     assert sum(a['size'] for a in assets) == plan['download_bytes']
@@ -93,6 +93,7 @@ def main(out):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('out', type=Path)
+    parser.add_argument('--plan', type=Path, default=PLAN)
     args = parser.parse_args()
     args.out.resolve().relative_to(ROOT / 'outputs')
-    main(args.out.resolve())
+    main(args.out.resolve(), args.plan.resolve())

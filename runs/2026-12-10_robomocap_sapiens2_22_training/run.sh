@@ -27,5 +27,5 @@ case "$1" in
             git show 56ee49398f8f3d528b912200a2ca1fc3dc926a0a:runs/2026-12-10_robomocap_sapiens2_22_plan/evidence/joint_mapping.json > "$out/joint_mapping.json"
         fi
         sapiens_python="$root/../miniconda3/envs/stereo-hand-fusion/bin/python"
-        exec "$sapiens_python" -Bu "$run/train.py" "$out" "$1" ;;
+        exec "$sapiens_python" -Bu "$run/train.py" "$out" "$1" "${@:3}" ;;
 esac

@@ -1,0 +1,49 @@
+{
+  "exit_status": 0,
+  "selection_revision": "9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d",
+  "reviewed_base": "95aa130085256310105290d0f2535878cb20cf82",
+  "execution_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "worktree_dirty": true,
+  "acquisition_plan_sha256": "7bcfbd0b1ceb8bcf9533fffbda970ee96524fa1605d5891a2b63aa8727bda9ca",
+  "approved_files": 336,
+  "approved_bytes": 6453311645,
+  "verified_files_at_snapshot": 24,
+  "verified_bytes_at_snapshot": 455809379,
+  "background_job_running": true,
+  "phase": "downloading",
+  "command": "bash runs/2026-12-11_robomocap_sapiens2_22_20k/job.sh outputs/robomocap_sapiens2_22_20k_diverse_20261211",
+  "shell_syntax_exit_status": 0,
+  "train_cli_help_exit_status": 0,
+  "preparation_preflight": {
+    "session": "actions/environment_coupled_wholebody/EC11/session_014",
+    "complete_verified_assets": 6,
+    "eligible_pairs": 2536,
+    "sampled_pairs": 125,
+    "head_valid_images": 0,
+    "shortage_allocation_regression": [
+      121,
+      129
+    ],
+    "held_out_preflight": {
+      "train": 6000,
+      "val": 1500,
+      "test": 1500
+    }
+  },
+  "required_images": {
+    "train": 20000,
+    "val": 1500,
+    "test": 1500
+  },
+  "epochs": 5,
+  "batch": 4,
+  "source_sha256": {
+    "runs/2026-12-11_robomocap_sapiens2_22_20k/prepare.py": "3da930bc2d1b23c827bc299bf6e9c189b2d62a82ba20543b069ad94d623f2f0e",
+    "runs/2026-12-11_robomocap_sapiens2_22_20k/job.sh": "a06d6ca0a2d42e12d7e3046fd45d8dc2b4648950b25bcc8346261d9b29ca9591",
+    "runs/2026-12-10_robomocap_sapiens2_22_training/download.py": "4d8428642ab1675d502d3888a24dba0871257503d86fb67848cda4afdb06a622",
+    "runs/2026-12-10_robomocap_sapiens2_22_training/train.py": "cdbabee86243d60782f0dceec9a5d49211a27e1ccad0073ddb86b3991afb1100",
+    "runs/2026-12-10_robomocap_sapiens2_22_training/run.sh": "673d704c45f2bc600a45796529988092e5e16656c7e53c23db1e8d9799045f75"
+  },
+  "next_output": "test_rmse.json",
+  "test_present": false
+}
