@@ -1,0 +1,271 @@
+{
+  "exit_status": 0,
+  "source": "rw20000_exact_pre_robomocap_initialization",
+  "optimizer_steps": 0,
+  "seed": 20261210,
+  "batch": 4,
+  "autocast": "bfloat16",
+  "added_channels": "random_initialization",
+  "native_channels": 308,
+  "image_counts": {
+    "val": 1500,
+    "test": 1500
+  },
+  "elapsed_seconds": {
+    "val": 556.4029914736748,
+    "test": 556.5837281532586
+  },
+  "cuda_peak_allocated_bytes": 7409624576,
+  "dataset_sha256": "0350209c26f549fec2d0fd888e38a5328ce0a83000cbf60d99af514bddc14635",
+  "mapping_sha256": "c5e914826347885e96ac40be052669fda8b36215e051675b89989b90c3955bfe",
+  "baseline_sha256": "2dab7014a17e99e460c18817325a71dd7a81ce48d87027f01c2ee7d7b3af969f",
+  "adapter_sha256": "57be3cd654227a7a3ecb3a7a29bdff544f7288fc63d14f41ef71226e7d971c98",
+  "script_sha256": "67dcdcfe5415ef4d51cbb00e8421f6df31d23da41c46bb7c8098ae9149f27b4a",
+  "training_protocol_sha256": "58dc1d0805e490e40f64a64c042db39438ace78118276815a9467fad0ac21447",
+  "initialization_sha256": "647d2750f3999505db42f27c5523fcd8d4c7196f9e13bde1034ac1f46b42fda2",
+  "execution_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "sapiens_code_head": "7e5bae88456ac418ff0e58e74106c9fe192055d4",
+  "worktree_dirty": true,
+  "val": {
+    "total": {
+      "valid_points": 30152,
+      "rmse_px": 874.0442739046856
+    },
+    "original12": {
+      "valid_points": 17499,
+      "rmse_px": 54.546227521978544
+    },
+    "added10": {
+      "valid_points": 12653,
+      "rmse_px": 1347.7314841904608
+    },
+    "eyes": {
+      "left": {
+        "valid_points": 15150,
+        "rmse_px": 834.7253412264581
+      },
+      "right": {
+        "valid_points": 15002,
+        "rmse_px": 912.0324629843713
+      }
+    },
+    "joints": {
+      "pelvis": {
+        "valid_points": 1500,
+        "rmse_px": 93.69355271826178
+      },
+      "left_hip": {
+        "valid_points": 1500,
+        "rmse_px": 53.42926859292396
+      },
+      "right_hip": {
+        "valid_points": 1500,
+        "rmse_px": 46.01870795826006
+      },
+      "spine1": {
+        "valid_points": 1488,
+        "rmse_px": 320.44475833013155
+      },
+      "left_knee": {
+        "valid_points": 1500,
+        "rmse_px": 39.751071968068565
+      },
+      "right_knee": {
+        "valid_points": 1500,
+        "rmse_px": 36.838007483070406
+      },
+      "spine2": {
+        "valid_points": 1469,
+        "rmse_px": 2577.075880728249
+      },
+      "left_ankle": {
+        "valid_points": 1500,
+        "rmse_px": 58.199185982875285
+      },
+      "right_ankle": {
+        "valid_points": 1500,
+        "rmse_px": 51.796454475903914
+      },
+      "spine3": {
+        "valid_points": 1451,
+        "rmse_px": 2136.0584543701966
+      },
+      "left_foot": {
+        "valid_points": 1492,
+        "rmse_px": 1917.8703817654198
+      },
+      "right_foot": {
+        "valid_points": 1495,
+        "rmse_px": 92.33516239842169
+      },
+      "neck": {
+        "valid_points": 1003,
+        "rmse_px": 433.4895845238993
+      },
+      "left_collar": {
+        "valid_points": 1395,
+        "rmse_px": 351.77211288484546
+      },
+      "right_collar": {
+        "valid_points": 1360,
+        "rmse_px": 652.0850675898694
+      },
+      "head": {
+        "valid_points": 0,
+        "rmse_px": null
+      },
+      "left_shoulder": {
+        "valid_points": 1300,
+        "rmse_px": 51.33700390243277
+      },
+      "right_shoulder": {
+        "valid_points": 1357,
+        "rmse_px": 42.598837262853415
+      },
+      "left_elbow": {
+        "valid_points": 1482,
+        "rmse_px": 62.64087826981455
+      },
+      "right_elbow": {
+        "valid_points": 1478,
+        "rmse_px": 68.72784054341764
+      },
+      "left_wrist": {
+        "valid_points": 1441,
+        "rmse_px": 61.51181174388081
+      },
+      "right_wrist": {
+        "valid_points": 1441,
+        "rmse_px": 69.48659481795247
+      }
+    }
+  },
+  "test": {
+    "total": {
+      "valid_points": 29526,
+      "rmse_px": 869.0966443659199
+    },
+    "original12": {
+      "valid_points": 17321,
+      "rmse_px": 61.279650274056095
+    },
+    "added10": {
+      "valid_points": 12205,
+      "rmse_px": 1349.7932425560753
+    },
+    "eyes": {
+      "left": {
+        "valid_points": 14888,
+        "rmse_px": 930.1148657509252
+      },
+      "right": {
+        "valid_points": 14638,
+        "rmse_px": 802.2900325717324
+      }
+    },
+    "joints": {
+      "pelvis": {
+        "valid_points": 1401,
+        "rmse_px": 105.93816885867766
+      },
+      "left_hip": {
+        "valid_points": 1404,
+        "rmse_px": 49.856085802927176
+      },
+      "right_hip": {
+        "valid_points": 1403,
+        "rmse_px": 45.115596814035996
+      },
+      "spine1": {
+        "valid_points": 1389,
+        "rmse_px": 316.883266674254
+      },
+      "left_knee": {
+        "valid_points": 1500,
+        "rmse_px": 53.03927690301324
+      },
+      "right_knee": {
+        "valid_points": 1500,
+        "rmse_px": 52.48811134167324
+      },
+      "spine2": {
+        "valid_points": 1384,
+        "rmse_px": 2523.9931748999347
+      },
+      "left_ankle": {
+        "valid_points": 1500,
+        "rmse_px": 65.60511693325122
+      },
+      "right_ankle": {
+        "valid_points": 1500,
+        "rmse_px": 62.73411724071488
+      },
+      "spine3": {
+        "valid_points": 1380,
+        "rmse_px": 2165.984722816537
+      },
+      "left_foot": {
+        "valid_points": 1500,
+        "rmse_px": 1946.318935092397
+      },
+      "right_foot": {
+        "valid_points": 1500,
+        "rmse_px": 116.68424494754821
+      },
+      "neck": {
+        "valid_points": 920,
+        "rmse_px": 409.4879051007776
+      },
+      "left_collar": {
+        "valid_points": 1383,
+        "rmse_px": 349.71314525894
+      },
+      "right_collar": {
+        "valid_points": 1348,
+        "rmse_px": 753.0598947319975
+      },
+      "head": {
+        "valid_points": 0,
+        "rmse_px": null
+      },
+      "left_shoulder": {
+        "valid_points": 1323,
+        "rmse_px": 56.50304768427555
+      },
+      "right_shoulder": {
+        "valid_points": 1279,
+        "rmse_px": 54.10273205683756
+      },
+      "left_elbow": {
+        "valid_points": 1494,
+        "rmse_px": 64.92063378215937
+      },
+      "right_elbow": {
+        "valid_points": 1425,
+        "rmse_px": 72.29916590650119
+      },
+      "left_wrist": {
+        "valid_points": 1496,
+        "rmse_px": 78.98931267092816
+      },
+      "right_wrist": {
+        "valid_points": 1497,
+        "rmse_px": 68.08544623858148
+      }
+    }
+  },
+  "checks": {
+    "dataset_hash_matches": true,
+    "masks_match_both_splits": true,
+    "pooled_rmse_matches": true,
+    "checkpoint_hashes_match_expansion_preflight": true,
+    "source_matches_public_base": true
+  },
+  "execution": {
+    "command": "python -Bu runs/2026-12-11_robomocap_sapiens2_22_epoch0/evaluate.py outputs/robomocap_sapiens2_22_training_recovery_20261211 outputs/robomocap_sapiens2_22_epoch0_20261211",
+    "environment": "stereo-hand-fusion",
+    "gpu_memory_fraction": 0.31,
+    "job_exit_status": 0,
+    "public_base": "e27719ad07a953305bc83286e026cc165bce1f93"
+  }
+}
