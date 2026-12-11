@@ -1,0 +1,21 @@
+{
+  "exit_status": 0,
+  "original_jpegs_identical": {
+    "interpolation": 80,
+    "flow": 80
+  },
+  "working_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "baseline": "c0da97b06316b9d112fd83c943615f9eed14c849",
+  "working_changes": true,
+  "command": "bash runs/2026-12-11_robomocap_head_locked_inpaint/run.sh",
+  "source_sha256": {
+    "replay.py": "fe524371113446111b9a8f97fb238fa4f6689dfee787a5ade84b66ee8550d28e",
+    "run.sh": "bba3b77827b278b9cc0bef1b0f2b485008a3f5171d1d6416fef754248ead9209"
+  },
+  "recovered": {
+    "exit_status": 1,
+    "phase": "head audit JSON serialization after successful render",
+    "error": "NumPy integer in head_chain",
+    "recovery": "bash runs/2026-12-11_robomocap_head_locked_inpaint/run.sh --verify-only"
+  }
+}
