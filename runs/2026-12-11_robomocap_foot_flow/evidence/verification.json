@@ -1,0 +1,1049 @@
+{
+  "sessions": {
+    "DR03_session003": {
+      "session": "actions/dynamic_recovery/DR03/session_003",
+      "n": 90,
+      "duration_s": 3.0000549999967916,
+      "frames": [
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369
+      ],
+      "blocked_frames": [
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341
+      ],
+      "trained_session_split": null,
+      "flow_context_source": "frozen non-foot SMPL-X joints and calibrated projections",
+      "foot_masked_joints": [
+        7,
+        8
+      ],
+      "marker_valid_frames": [
+        90,
+        90
+      ],
+      "marker_low_speed_frames": [
+        49,
+        47
+      ],
+      "unchanged_center_max_mm": 0.0,
+      "pelvis_vertical_range_mm": 93.36608648300171,
+      "invariant_nonankle_input": true,
+      "input_sha256": {
+        "motion": "757275a3ad347dcead097eab1219c2f089a67bf39fd6fb4a62a1d93b20c9071e",
+        "times": "be28df9c0213558887f990e7b293807a730b96023c69d5c7421265b3af3e5136",
+        "cameras": "7ddc90a814f5159007b3a7978c0aecf4628b51acacc8746e26ddfa4c8e6e6e05",
+        "calibration": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72"
+      },
+      "marker_sha256": "d72680845469e933d995dee352608a588a45d48abcb89bd0e7a2db62e5faf107",
+      "smplx_model_sha256": "b2a3686c9d6d218ff6822fba411c607a3c8125a70af340f384ce68bebecabe0e",
+      "pose_sha256": "756dc29e198cf5b6c12b8c62043bb2d70128856ebefd47a961fde1a363cafd88",
+      "mean_flow_difference_from_geometry_deg": [
+        0.301353410392935,
+        0.16854718232880134
+      ],
+      "metrics": {
+        "all": {
+          "official": {
+            "roll_marker_mae_deg": [
+              71.75880863949955,
+              63.797521705205774
+            ],
+            "pitch_marker_mae_deg": [
+              6.6350333341719985,
+              11.080283536662463
+            ],
+            "frame_orientation_mae_deg": 85.7255859779119,
+            "roll_abs_median_deg": [
+              70.24365234375,
+              75.36062622070312
+            ],
+            "roll_over_45_frames": [
+              87,
+              84
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                30.032717895507812,
+                34.573570251464844,
+                36.49096984863281
+              ],
+              [
+                30.92619857788086,
+                48.994510650634766,
+                53.66056098937988
+              ]
+            ],
+            "heel_excursion_mm": [
+              175.3520050048828,
+              184.17361450195312
+            ]
+          },
+          "geometry_seed": {
+            "roll_marker_mae_deg": [
+              0.9202942051884994,
+              1.1192698665269667
+            ],
+            "pitch_marker_mae_deg": [
+              3.6554417506544524e-05,
+              3.282017893769128e-05
+            ],
+            "frame_orientation_mae_deg": 0.00010718651872768392,
+            "roll_abs_median_deg": [
+              5.756125450134277,
+              8.723678588867188
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                12.723803520202637,
+                15.700250625610352,
+                27.784735107421874
+              ],
+              [
+                14.308738613128662,
+                18.403738021850586,
+                38.230279922485344
+              ]
+            ],
+            "heel_excursion_mm": [
+              161.70423889160156,
+              189.62063598632812
+            ]
+          },
+          "flow_seed": {
+            "roll_marker_mae_deg": [
+              5.264175208315088,
+              2.978105877145981
+            ],
+            "pitch_marker_mae_deg": [
+              5.395134715743273,
+              3.1183218589203245
+            ],
+            "frame_orientation_mae_deg": 7.867430508794866,
+            "roll_abs_median_deg": [
+              1.9413292407989502,
+              10.777810096740723
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                16.064513397216796,
+                23.9133243560791,
+                44.250662231445304
+              ],
+              [
+                16.120362567901612,
+                22.596031188964844,
+                33.41956100463867
+              ]
+            ],
+            "heel_excursion_mm": [
+              162.80850219726562,
+              194.31979370117188
+            ]
+          },
+          "geometry": {
+            "roll_marker_mae_deg": [
+              0.4797027456327409,
+              0.5317469937977307
+            ],
+            "pitch_marker_mae_deg": [
+              0.5776100980202844,
+              0.8068743942508896
+            ],
+            "frame_orientation_mae_deg": 4.945525879477922,
+            "roll_abs_median_deg": [
+              5.438262462615967,
+              8.83195686340332
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                11.509346771240235,
+                14.569133758544922,
+                27.232807540893553
+              ],
+              [
+                14.305433559417725,
+                20.80574607849121,
+                38.868490982055654
+              ]
+            ],
+            "heel_excursion_mm": [
+              160.76625061035156,
+              189.8902587890625
+            ]
+          },
+          "flow": {
+            "roll_marker_mae_deg": [
+              0.36166148426231925,
+              0.5238120885645674
+            ],
+            "pitch_marker_mae_deg": [
+              0.4780413529746269,
+              0.8185496418616144
+            ],
+            "frame_orientation_mae_deg": 4.996054077221401,
+            "roll_abs_median_deg": [
+              5.211361408233643,
+              8.902313232421875
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                12.023967361450195,
+                15.034646034240723,
+                27.97886161804199
+              ],
+              [
+                14.760458374023438,
+                21.352529525756836,
+                38.722200012207026
+              ]
+            ],
+            "heel_excursion_mm": [
+              160.8512725830078,
+              190.0269317626953
+            ]
+          },
+          "prior_ankle_residual_deg_rms": [
+            10.344625058188502,
+            5.900580704877587
+          ]
+        },
+        "blocked": {
+          "official": {
+            "roll_marker_mae_deg": [
+              77.4229111027907,
+              49.15398031542146
+            ],
+            "pitch_marker_mae_deg": [
+              3.342268292653802,
+              18.92294108472634
+            ],
+            "frame_orientation_mae_deg": 87.25093147189331,
+            "roll_abs_median_deg": [
+              70.24365234375,
+              75.36062622070312
+            ],
+            "roll_over_45_frames": [
+              87,
+              84
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                33.74246692657471,
+                34.41378402709961,
+                35.59662227630615
+              ],
+              []
+            ],
+            "heel_excursion_mm": [
+              175.3520050048828,
+              184.17361450195312
+            ]
+          },
+          "geometry_seed": {
+            "roll_marker_mae_deg": [
+              0.9926032471467234,
+              12.483101128543867
+            ],
+            "pitch_marker_mae_deg": [
+              0.6044787771287573,
+              6.28729229156924
+            ],
+            "frame_orientation_mae_deg": 10.530093066017395,
+            "roll_abs_median_deg": [
+              5.826972484588623,
+              8.695487976074219
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                12.334017610549926,
+                15.476137161254883,
+                19.107017612457273
+              ],
+              []
+            ],
+            "heel_excursion_mm": [
+              161.73184204101562,
+              173.1961669921875
+            ]
+          },
+          "flow_seed": {
+            "roll_marker_mae_deg": [
+              6.18166734734583,
+              12.768365074202869
+            ],
+            "pitch_marker_mae_deg": [
+              5.73188652143057,
+              4.556954066258961
+            ],
+            "frame_orientation_mae_deg": 14.244643944239892,
+            "roll_abs_median_deg": [
+              2.0138189792633057,
+              10.790956497192383
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                15.538182878494263,
+                18.737808227539062,
+                22.78368225097656
+              ],
+              []
+            ],
+            "heel_excursion_mm": [
+              162.6794891357422,
+              180.328857421875
+            ]
+          },
+          "geometry": {
+            "roll_marker_mae_deg": [
+              0.8326087566336682,
+              12.528809625909183
+            ],
+            "pitch_marker_mae_deg": [
+              0.5685869509475389,
+              6.378539055434392
+            ],
+            "frame_orientation_mae_deg": 11.393548966375553,
+            "roll_abs_median_deg": [
+              5.545281410217285,
+              8.781038284301758
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                11.591526889801026,
+                14.998912811279297,
+                18.652538871765135
+              ],
+              []
+            ],
+            "heel_excursion_mm": [
+              160.88381958007812,
+              173.0362548828125
+            ]
+          },
+          "flow": {
+            "roll_marker_mae_deg": [
+              5.2193819857826655,
+              12.517808486029956
+            ],
+            "pitch_marker_mae_deg": [
+              4.616810083838064,
+              4.7427992823742775
+            ],
+            "frame_orientation_mae_deg": 13.560496048234867,
+            "roll_abs_median_deg": [
+              5.138527870178223,
+              8.854461669921875
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                15.923984479904174,
+                18.65638828277588,
+                23.20564575195312
+              ],
+              []
+            ],
+            "heel_excursion_mm": [
+              162.0460205078125,
+              175.83294677734375
+            ]
+          }
+        }
+      },
+      "display_floor_world_z_m": 0.013780005276203156,
+      "videos": {
+        "flow": {
+          "path": "outputs/robomocap_foot_flow_20261211/DR03_session003/flow.mp4",
+          "sha256": "58a799fc71ff5bf61246442f17ec6ae73cd73e350eae0a8475163c50d970a5b1",
+          "frames": 90,
+          "stream": {
+            "width": 860,
+            "height": 582,
+            "time_base": "1/60000",
+            "duration_ts": 180003
+          },
+          "pts_identical": true,
+          "decode_exit_status": 0
+        },
+        "comparison": {
+          "path": "outputs/robomocap_foot_flow_20261211/DR03_session003/comparison.mp4",
+          "sha256": "fbf0c3dd553388ca95f7e4722f8df6ee12e8c3637af80fe658790fb88a001ba9",
+          "frames": 90,
+          "stream": {
+            "width": 860,
+            "height": 1164,
+            "time_base": "1/60000",
+            "duration_ts": 180003
+          },
+          "pts_identical": true,
+          "decode_exit_status": 0
+        }
+      }
+    },
+    "D03_session013": {
+      "session": "actions/locomotion_posture_dynamics/D03/session_013",
+      "n": 90,
+      "duration_s": 2.9999670000033802,
+      "frames": [
+        605,
+        606,
+        607,
+        608,
+        609,
+        610,
+        611,
+        612,
+        613,
+        614,
+        615,
+        616,
+        617,
+        618,
+        619,
+        620,
+        621,
+        622,
+        623,
+        624,
+        625,
+        626,
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        635,
+        636,
+        637,
+        638,
+        639,
+        640,
+        641,
+        642,
+        643,
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693,
+        694
+      ],
+      "blocked_frames": [
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666
+      ],
+      "trained_session_split": "train",
+      "flow_context_source": "frozen non-foot SMPL-X joints and calibrated projections",
+      "foot_masked_joints": [
+        7,
+        8
+      ],
+      "marker_valid_frames": [
+        90,
+        90
+      ],
+      "marker_low_speed_frames": [
+        90,
+        90
+      ],
+      "unchanged_center_max_mm": 0.0,
+      "pelvis_vertical_range_mm": 352.85425186157227,
+      "invariant_nonankle_input": true,
+      "input_sha256": {
+        "motion": "42ad576688050eec8561aaaa6dae3ae75093d75950312cdfd2f259fb70a25b3c",
+        "times": "86d6fb2bae265210af01fe49b2e25f04d796bfa3051e1f4e84ba69bf9eb4d9d9",
+        "cameras": "e1bee3990e92a93e2a666c3ca71b674ebddfa7e50f873f048647e7c218675a19",
+        "calibration": "e84c4695750d6db2ed6f990a09294ab335bb3715f369dd489ba0f9b04bd84cca"
+      },
+      "marker_sha256": "fc9edf04c99e77511ad4ccee069bba90426c66547237b6283f5dbc210f7b196f",
+      "smplx_model_sha256": "b2a3686c9d6d218ff6822fba411c607a3c8125a70af340f384ce68bebecabe0e",
+      "pose_sha256": "9be92d6e060ec3d061783ecd827ccaf7d9395846fe789be3c528a01fe9002b13",
+      "mean_flow_difference_from_geometry_deg": [
+        0.2641295296494499,
+        0.17980497304228057
+      ],
+      "metrics": {
+        "all": {
+          "official": {
+            "roll_marker_mae_deg": [
+              9.83773960226532,
+              4.730862871911435
+            ],
+            "pitch_marker_mae_deg": [
+              16.451286116083974,
+              14.903531252381084
+            ],
+            "frame_orientation_mae_deg": 18.006789682077248,
+            "roll_abs_median_deg": [
+              6.911524295806885,
+              10.637107849121094
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                5.870363116264343,
+                8.117936611175537,
+                11.473601293563842
+              ],
+              [
+                4.5146725416183475,
+                9.118803024291992,
+                12.225334358215331
+              ]
+            ],
+            "heel_excursion_mm": [
+              6.199031829833984,
+              8.418500900268555
+            ]
+          },
+          "geometry_seed": {
+            "roll_marker_mae_deg": [
+              0.12935583682621785,
+              0.14503419239453313
+            ],
+            "pitch_marker_mae_deg": [
+              3.140336667853837e-05,
+              3.9229182056102175e-05
+            ],
+            "frame_orientation_mae_deg": 0.00011090115341087557,
+            "roll_abs_median_deg": [
+              2.8261876106262207,
+              5.899712562561035
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                -14.83612518310547,
+                -13.154775142669678,
+                -8.438050746917725
+              ],
+              [
+                -5.765370917320252,
+                -3.4449546337127686,
+                0.8975803852081295
+              ]
+            ],
+            "heel_excursion_mm": [
+              7.259845733642578,
+              8.796662330627441
+            ]
+          },
+          "flow_seed": {
+            "roll_marker_mae_deg": [
+              4.124402863290106,
+              2.4789020064251375
+            ],
+            "pitch_marker_mae_deg": [
+              5.446978133220327,
+              3.7784190067443957
+            ],
+            "frame_orientation_mae_deg": 6.921407389625699,
+            "roll_abs_median_deg": [
+              1.544551134109497,
+              8.130990982055664
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                -6.767721343040466,
+                2.101510763168335,
+                10.970697927474975
+              ],
+              [
+                -9.119261884689331,
+                4.161223649978638,
+                13.418293237686157
+              ]
+            ],
+            "heel_excursion_mm": [
+              6.963163375854492,
+              12.48180866241455
+            ]
+          },
+          "geometry": {
+            "roll_marker_mae_deg": [
+              0.06559577553682823,
+              0.06918479088301474
+            ],
+            "pitch_marker_mae_deg": [
+              0.02899868026847806,
+              0.08743219299843277
+            ],
+            "frame_orientation_mae_deg": 0.6303539222797316,
+            "roll_abs_median_deg": [
+              2.799818515777588,
+              5.829225540161133
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                -14.823590564727784,
+                -13.150438785552979,
+                -8.565390348434448
+              ],
+              [
+                -6.072327518463135,
+                -3.6483705043792725,
+                1.0267093777656553
+              ]
+            ],
+            "heel_excursion_mm": [
+              7.273435592651367,
+              8.687108993530273
+            ]
+          },
+          "flow": {
+            "roll_marker_mae_deg": [
+              0.09301488820134973,
+              0.12002495862488408
+            ],
+            "pitch_marker_mae_deg": [
+              0.17419876142394347,
+              0.16113376126817894
+            ],
+            "frame_orientation_mae_deg": 0.6859726377614779,
+            "roll_abs_median_deg": [
+              2.713845729827881,
+              5.902521133422852
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                -14.427000331878663,
+                -12.645721435546875,
+                -7.917611432075501
+              ],
+              [
+                -5.973555016517639,
+                -3.6116987466812134,
+                1.4014795422554016
+              ]
+            ],
+            "heel_excursion_mm": [
+              7.195174694061279,
+              8.637725830078125
+            ]
+          },
+          "prior_ankle_residual_deg_rms": [
+            7.7662240403967715,
+            6.779170363129233
+          ]
+        },
+        "blocked": {
+          "official": {
+            "roll_marker_mae_deg": [
+              9.911330325553271,
+              4.7553123065253455
+            ],
+            "pitch_marker_mae_deg": [
+              16.224599832714528,
+              14.602362026622037
+            ],
+            "frame_orientation_mae_deg": 17.738205714934068,
+            "roll_abs_median_deg": [
+              6.911524295806885,
+              10.637107849121094
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                8.041700172424317,
+                9.727365970611572,
+                11.889544105529785
+              ],
+              [
+                9.688676118850708,
+                10.64338493347168,
+                12.270459413528442
+              ]
+            ],
+            "heel_excursion_mm": [
+              6.199031829833984,
+              8.418500900268555
+            ]
+          },
+          "geometry_seed": {
+            "roll_marker_mae_deg": [
+              0.21460270568782835,
+              0.09407183357424061
+            ],
+            "pitch_marker_mae_deg": [
+              0.07871043127868001,
+              0.06886199101819801
+            ],
+            "frame_orientation_mae_deg": 0.10177882267326155,
+            "roll_abs_median_deg": [
+              2.8261876106262207,
+              5.899712562561035
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                -13.946968078613281,
+                -10.943219184875488,
+                -7.794061303138733
+              ],
+              [
+                -4.304245090484619,
+                -1.7168967723846436,
+                1.0123103857040405
+              ]
+            ],
+            "heel_excursion_mm": [
+              7.212817668914795,
+              8.796662330627441
+            ]
+          },
+          "flow_seed": {
+            "roll_marker_mae_deg": [
+              4.092003338684094,
+              2.978390915038224
+            ],
+            "pitch_marker_mae_deg": [
+              5.667176467101707,
+              3.376036970870258
+            ],
+            "frame_orientation_mae_deg": 6.735724566280165,
+            "roll_abs_median_deg": [
+              1.5473783016204834,
+              8.13031005859375
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                -2.772076427936554,
+                4.407316446304321,
+                11.10090456008911
+              ],
+              [
+                -11.367119741439819,
+                4.6555399894714355,
+                13.828340148925781
+              ]
+            ],
+            "heel_excursion_mm": [
+              6.937801837921143,
+              12.412727355957031
+            ]
+          },
+          "geometry": {
+            "roll_marker_mae_deg": [
+              0.15753378157868733,
+              0.053714246706900504
+            ],
+            "pitch_marker_mae_deg": [
+              0.06151353758666341,
+              0.06220094892968775
+            ],
+            "frame_orientation_mae_deg": 0.29915543097351427,
+            "roll_abs_median_deg": [
+              2.7996344566345215,
+              5.828768253326416
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                -13.962403154373169,
+                -10.98606014251709,
+                -7.820484042167664
+              ],
+              [
+                -4.421579837799072,
+                -1.738086462020874,
+                1.0801583528518677
+              ]
+            ],
+            "heel_excursion_mm": [
+              7.215917110443115,
+              8.686274528503418
+            ]
+          },
+          "flow": {
+            "roll_marker_mae_deg": [
+              3.5697573428285145,
+              2.5070638088802855
+            ],
+            "pitch_marker_mae_deg": [
+              4.6026204868365665,
+              2.493293202287711
+            ],
+            "frame_orientation_mae_deg": 5.444337599828363,
+            "roll_abs_median_deg": [
+              2.6273274421691895,
+              5.980636119842529
+            ],
+            "roll_over_45_frames": [
+              0,
+              0
+            ],
+            "low_speed_patch_height_mm": [
+              [
+                -4.671254754066467,
+                0.5808621644973755,
+                7.196548557281493
+              ],
+              [
+                -8.177971839904785,
+                1.3955535888671875,
+                12.631575870513915
+              ]
+            ],
+            "heel_excursion_mm": [
+              6.5705180168151855,
+              8.66571044921875
+            ]
+          }
+        }
+      },
+      "display_floor_world_z_m": -0.013449673354625703,
+      "videos": {
+        "flow": {
+          "path": "outputs/robomocap_foot_flow_20261211/D03_session013/flow.mp4",
+          "sha256": "42fcb4c361f9eaf641fbd8d101f62de130ad4fce4cb982c3445d79ad6ff4fea9",
+          "frames": 90,
+          "stream": {
+            "width": 860,
+            "height": 582,
+            "time_base": "1/60000",
+            "duration_ts": 179998
+          },
+          "pts_identical": true,
+          "decode_exit_status": 0
+        },
+        "comparison": {
+          "path": "outputs/robomocap_foot_flow_20261211/D03_session013/comparison.mp4",
+          "sha256": "70302b0a3f7450ca8d0c9b19c74d3c066e1f81b0c4aebcf8cf94b99f7931d65c",
+          "frames": 90,
+          "stream": {
+            "width": 860,
+            "height": 1164,
+            "time_base": "1/60000",
+            "duration_ts": 179998
+          },
+          "pts_identical": true,
+          "decode_exit_status": 0
+        }
+      }
+    }
+  },
+  "weights_sha256": "afa5314c28cb90230fb89ea377598d75204564e072c9f981ee6880ab5b96f3a9",
+  "execution_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "execution_worktree_dirty": true,
+  "skip_render": false,
+  "exit_status": 0
+}
