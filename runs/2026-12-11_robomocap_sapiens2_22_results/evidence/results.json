@@ -1,0 +1,835 @@
+{
+  "command": "bash runs/2026-12-11_robomocap_sapiens2_22_recovery/job.sh outputs/robomocap_sapiens2_22_training_recovery_20261211",
+  "public_handoff_base": "b8c08ee7845a67b8590199719cd7e2e574a71669",
+  "job_exit_status": 0,
+  "status": {
+    "phase": "completed",
+    "result": {
+      "epoch": 5,
+      "validation_rmse_px": 32.43656224476621,
+      "filename": "best_after_epoch_05.safetensors",
+      "sha256": "26b0fdc25d39f6d909dac8cd44e852f613c3828973a019bf338017877e19d47a"
+    }
+  },
+  "training": {
+    "exit_status": 0,
+    "source": "official_participant_split",
+    "dataset_sha256": "0350209c26f549fec2d0fd888e38a5328ce0a83000cbf60d99af514bddc14635",
+    "baseline_sha256": "2dab7014a17e99e460c18817325a71dd7a81ce48d87027f01c2ee7d7b3af969f",
+    "adapter_sha256": "57be3cd654227a7a3ecb3a7a29bdff544f7288fc63d14f41ef71226e7d971c98",
+    "script_sha256": "58dc1d0805e490e40f64a64c042db39438ace78118276815a9467fad0ac21447",
+    "execution_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+    "worktree_dirty": true,
+    "image_counts": {
+      "train": 6000,
+      "val": 1500,
+      "test": 1500
+    },
+    "batch": 4,
+    "seed": 20261210,
+    "head_lr": 0.0001,
+    "tail_lr": 1e-05,
+    "supervised_channels": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      41,
+      62,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316
+    ],
+    "head_train_valid_images": 0,
+    "validation": [
+      {
+        "epoch": 1,
+        "mean_train_loss": 0.00031637791792551675,
+        "backbone_blocks_trainable": 0,
+        "validation": {
+          "total": {
+            "valid_points": 30152,
+            "rmse_px": 42.58255030298489
+          },
+          "original12": {
+            "valid_points": 17499,
+            "rmse_px": 44.91253501268317
+          },
+          "added10": {
+            "valid_points": 12653,
+            "rmse_px": 39.13225967938353
+          },
+          "eyes": {
+            "left": {
+              "valid_points": 15150,
+              "rmse_px": 39.413809864039926
+            },
+            "right": {
+              "valid_points": 15002,
+              "rmse_px": 45.55943414168276
+            }
+          },
+          "joints": {
+            "pelvis": {
+              "valid_points": 1500,
+              "rmse_px": 26.095215770539998
+            },
+            "left_hip": {
+              "valid_points": 1500,
+              "rmse_px": 23.67429774188967
+            },
+            "right_hip": {
+              "valid_points": 1500,
+              "rmse_px": 25.995647998717907
+            },
+            "spine1": {
+              "valid_points": 1488,
+              "rmse_px": 33.69224423142174
+            },
+            "left_knee": {
+              "valid_points": 1500,
+              "rmse_px": 37.5363566415624
+            },
+            "right_knee": {
+              "valid_points": 1500,
+              "rmse_px": 32.874305003943604
+            },
+            "spine2": {
+              "valid_points": 1469,
+              "rmse_px": 33.852302464451114
+            },
+            "left_ankle": {
+              "valid_points": 1500,
+              "rmse_px": 47.30125670873342
+            },
+            "right_ankle": {
+              "valid_points": 1500,
+              "rmse_px": 43.91597249478394
+            },
+            "spine3": {
+              "valid_points": 1451,
+              "rmse_px": 32.579334399867214
+            },
+            "left_foot": {
+              "valid_points": 1492,
+              "rmse_px": 52.023984763144774
+            },
+            "right_foot": {
+              "valid_points": 1495,
+              "rmse_px": 48.81338304706492
+            },
+            "neck": {
+              "valid_points": 1003,
+              "rmse_px": 41.42230039935495
+            },
+            "left_collar": {
+              "valid_points": 1395,
+              "rmse_px": 31.731193003080875
+            },
+            "right_collar": {
+              "valid_points": 1360,
+              "rmse_px": 44.68855881567858
+            },
+            "head": {
+              "valid_points": 0,
+              "rmse_px": null
+            },
+            "left_shoulder": {
+              "valid_points": 1300,
+              "rmse_px": 35.61756200226078
+            },
+            "right_shoulder": {
+              "valid_points": 1357,
+              "rmse_px": 43.93840212748851
+            },
+            "left_elbow": {
+              "valid_points": 1482,
+              "rmse_px": 61.844824894037636
+            },
+            "right_elbow": {
+              "valid_points": 1478,
+              "rmse_px": 58.243070591702434
+            },
+            "left_wrist": {
+              "valid_points": 1441,
+              "rmse_px": 53.65493830786447
+            },
+            "right_wrist": {
+              "valid_points": 1441,
+              "rmse_px": 55.008727929118514
+            }
+          }
+        }
+      },
+      {
+        "epoch": 2,
+        "mean_train_loss": 0.0001736194046898163,
+        "backbone_blocks_trainable": 8,
+        "validation": {
+          "total": {
+            "valid_points": 30152,
+            "rmse_px": 37.182590116580336
+          },
+          "original12": {
+            "valid_points": 17499,
+            "rmse_px": 37.86978210760104
+          },
+          "added10": {
+            "valid_points": 12653,
+            "rmse_px": 36.210725596026144
+          },
+          "eyes": {
+            "left": {
+              "valid_points": 15150,
+              "rmse_px": 35.43861060009419
+            },
+            "right": {
+              "valid_points": 15002,
+              "rmse_px": 38.86443541222448
+            }
+          },
+          "joints": {
+            "pelvis": {
+              "valid_points": 1500,
+              "rmse_px": 23.47786011892768
+            },
+            "left_hip": {
+              "valid_points": 1500,
+              "rmse_px": 19.918103414540163
+            },
+            "right_hip": {
+              "valid_points": 1500,
+              "rmse_px": 21.690532004808595
+            },
+            "spine1": {
+              "valid_points": 1488,
+              "rmse_px": 35.186150290934165
+            },
+            "left_knee": {
+              "valid_points": 1500,
+              "rmse_px": 30.447348174820487
+            },
+            "right_knee": {
+              "valid_points": 1500,
+              "rmse_px": 29.10173811120849
+            },
+            "spine2": {
+              "valid_points": 1469,
+              "rmse_px": 37.964002429164836
+            },
+            "left_ankle": {
+              "valid_points": 1500,
+              "rmse_px": 36.75978856289019
+            },
+            "right_ankle": {
+              "valid_points": 1500,
+              "rmse_px": 36.24831166689769
+            },
+            "spine3": {
+              "valid_points": 1451,
+              "rmse_px": 37.93027488032085
+            },
+            "left_foot": {
+              "valid_points": 1492,
+              "rmse_px": 39.022531547124025
+            },
+            "right_foot": {
+              "valid_points": 1495,
+              "rmse_px": 41.004840962871654
+            },
+            "neck": {
+              "valid_points": 1003,
+              "rmse_px": 44.558969450005954
+            },
+            "left_collar": {
+              "valid_points": 1395,
+              "rmse_px": 26.245133468170543
+            },
+            "right_collar": {
+              "valid_points": 1360,
+              "rmse_px": 38.14638901278007
+            },
+            "head": {
+              "valid_points": 0,
+              "rmse_px": null
+            },
+            "left_shoulder": {
+              "valid_points": 1300,
+              "rmse_px": 32.31970521260876
+            },
+            "right_shoulder": {
+              "valid_points": 1357,
+              "rmse_px": 40.23690144629052
+            },
+            "left_elbow": {
+              "valid_points": 1482,
+              "rmse_px": 56.5690299914545
+            },
+            "right_elbow": {
+              "valid_points": 1478,
+              "rmse_px": 47.87629864945305
+            },
+            "left_wrist": {
+              "valid_points": 1441,
+              "rmse_px": 41.04692552698149
+            },
+            "right_wrist": {
+              "valid_points": 1441,
+              "rmse_px": 45.80255251678884
+            }
+          }
+        }
+      },
+      {
+        "epoch": 3,
+        "mean_train_loss": 0.00010577859564606721,
+        "backbone_blocks_trainable": 8,
+        "validation": {
+          "total": {
+            "valid_points": 30152,
+            "rmse_px": 33.54343902356488
+          },
+          "original12": {
+            "valid_points": 17499,
+            "rmse_px": 34.35772239853866
+          },
+          "added10": {
+            "valid_points": 12653,
+            "rmse_px": 32.38356953564895
+          },
+          "eyes": {
+            "left": {
+              "valid_points": 15150,
+              "rmse_px": 32.15946701098691
+            },
+            "right": {
+              "valid_points": 15002,
+              "rmse_px": 34.88538878550091
+            }
+          },
+          "joints": {
+            "pelvis": {
+              "valid_points": 1500,
+              "rmse_px": 23.094746424600796
+            },
+            "left_hip": {
+              "valid_points": 1500,
+              "rmse_px": 20.496984801322064
+            },
+            "right_hip": {
+              "valid_points": 1500,
+              "rmse_px": 23.009509457178737
+            },
+            "spine1": {
+              "valid_points": 1488,
+              "rmse_px": 31.27001131044384
+            },
+            "left_knee": {
+              "valid_points": 1500,
+              "rmse_px": 27.15040252744724
+            },
+            "right_knee": {
+              "valid_points": 1500,
+              "rmse_px": 28.671151878244885
+            },
+            "spine2": {
+              "valid_points": 1469,
+              "rmse_px": 31.740509065590462
+            },
+            "left_ankle": {
+              "valid_points": 1500,
+              "rmse_px": 34.080713935096256
+            },
+            "right_ankle": {
+              "valid_points": 1500,
+              "rmse_px": 33.538862690370365
+            },
+            "spine3": {
+              "valid_points": 1451,
+              "rmse_px": 32.090850684860705
+            },
+            "left_foot": {
+              "valid_points": 1492,
+              "rmse_px": 37.49701634951287
+            },
+            "right_foot": {
+              "valid_points": 1495,
+              "rmse_px": 37.94132078622425
+            },
+            "neck": {
+              "valid_points": 1003,
+              "rmse_px": 38.117173818902536
+            },
+            "left_collar": {
+              "valid_points": 1395,
+              "rmse_px": 23.892947043091702
+            },
+            "right_collar": {
+              "valid_points": 1360,
+              "rmse_px": 33.61023980044539
+            },
+            "head": {
+              "valid_points": 0,
+              "rmse_px": null
+            },
+            "left_shoulder": {
+              "valid_points": 1300,
+              "rmse_px": 32.09034565086543
+            },
+            "right_shoulder": {
+              "valid_points": 1357,
+              "rmse_px": 37.873460580627864
+            },
+            "left_elbow": {
+              "valid_points": 1482,
+              "rmse_px": 53.08251047719189
+            },
+            "right_elbow": {
+              "valid_points": 1478,
+              "rmse_px": 44.368617397145115
+            },
+            "left_wrist": {
+              "valid_points": 1441,
+              "rmse_px": 33.15212193298146
+            },
+            "right_wrist": {
+              "valid_points": 1441,
+              "rmse_px": 32.36769160964966
+            }
+          }
+        }
+      },
+      {
+        "epoch": 4,
+        "mean_train_loss": 7.820332875780877e-05,
+        "backbone_blocks_trainable": 8,
+        "validation": {
+          "total": {
+            "valid_points": 30152,
+            "rmse_px": 33.605554429270306
+          },
+          "original12": {
+            "valid_points": 17499,
+            "rmse_px": 35.442112753585974
+          },
+          "added10": {
+            "valid_points": 12653,
+            "rmse_px": 30.88617743797343
+          },
+          "eyes": {
+            "left": {
+              "valid_points": 15150,
+              "rmse_px": 31.966564404428745
+            },
+            "right": {
+              "valid_points": 15002,
+              "rmse_px": 35.18331403788558
+            }
+          },
+          "joints": {
+            "pelvis": {
+              "valid_points": 1500,
+              "rmse_px": 20.116986536410963
+            },
+            "left_hip": {
+              "valid_points": 1500,
+              "rmse_px": 17.48829115648648
+            },
+            "right_hip": {
+              "valid_points": 1500,
+              "rmse_px": 18.776372631200566
+            },
+            "spine1": {
+              "valid_points": 1488,
+              "rmse_px": 28.20894415551409
+            },
+            "left_knee": {
+              "valid_points": 1500,
+              "rmse_px": 26.610638640907
+            },
+            "right_knee": {
+              "valid_points": 1500,
+              "rmse_px": 27.047122379855466
+            },
+            "spine2": {
+              "valid_points": 1469,
+              "rmse_px": 27.67323581997415
+            },
+            "left_ankle": {
+              "valid_points": 1500,
+              "rmse_px": 33.80135148156923
+            },
+            "right_ankle": {
+              "valid_points": 1500,
+              "rmse_px": 33.4066840288647
+            },
+            "spine3": {
+              "valid_points": 1451,
+              "rmse_px": 29.46407327570271
+            },
+            "left_foot": {
+              "valid_points": 1492,
+              "rmse_px": 37.627125831383296
+            },
+            "right_foot": {
+              "valid_points": 1495,
+              "rmse_px": 40.71243122794388
+            },
+            "neck": {
+              "valid_points": 1003,
+              "rmse_px": 37.49445683968302
+            },
+            "left_collar": {
+              "valid_points": 1395,
+              "rmse_px": 21.77317711199886
+            },
+            "right_collar": {
+              "valid_points": 1360,
+              "rmse_px": 30.109420514043578
+            },
+            "head": {
+              "valid_points": 0,
+              "rmse_px": null
+            },
+            "left_shoulder": {
+              "valid_points": 1300,
+              "rmse_px": 32.73045380850681
+            },
+            "right_shoulder": {
+              "valid_points": 1357,
+              "rmse_px": 39.23747284508236
+            },
+            "left_elbow": {
+              "valid_points": 1482,
+              "rmse_px": 54.11679817500817
+            },
+            "right_elbow": {
+              "valid_points": 1478,
+              "rmse_px": 47.34196765914245
+            },
+            "left_wrist": {
+              "valid_points": 1441,
+              "rmse_px": 34.83037931649867
+            },
+            "right_wrist": {
+              "valid_points": 1441,
+              "rmse_px": 42.17789545035401
+            }
+          }
+        }
+      },
+      {
+        "epoch": 5,
+        "mean_train_loss": 6.035253682906235e-05,
+        "backbone_blocks_trainable": 8,
+        "validation": {
+          "total": {
+            "valid_points": 30152,
+            "rmse_px": 32.43656224476621
+          },
+          "original12": {
+            "valid_points": 17499,
+            "rmse_px": 33.796997263335506
+          },
+          "added10": {
+            "valid_points": 12653,
+            "rmse_px": 30.455115329336802
+          },
+          "eyes": {
+            "left": {
+              "valid_points": 15150,
+              "rmse_px": 31.18495372700274
+            },
+            "right": {
+              "valid_points": 15002,
+              "rmse_px": 33.65331145520992
+            }
+          },
+          "joints": {
+            "pelvis": {
+              "valid_points": 1500,
+              "rmse_px": 22.559124008187716
+            },
+            "left_hip": {
+              "valid_points": 1500,
+              "rmse_px": 19.888202050545605
+            },
+            "right_hip": {
+              "valid_points": 1500,
+              "rmse_px": 20.522465082124068
+            },
+            "spine1": {
+              "valid_points": 1488,
+              "rmse_px": 31.747272251886518
+            },
+            "left_knee": {
+              "valid_points": 1500,
+              "rmse_px": 25.344069834533276
+            },
+            "right_knee": {
+              "valid_points": 1500,
+              "rmse_px": 25.178173180306896
+            },
+            "spine2": {
+              "valid_points": 1469,
+              "rmse_px": 29.354659981169437
+            },
+            "left_ankle": {
+              "valid_points": 1500,
+              "rmse_px": 32.91462738927943
+            },
+            "right_ankle": {
+              "valid_points": 1500,
+              "rmse_px": 32.73393435831047
+            },
+            "spine3": {
+              "valid_points": 1451,
+              "rmse_px": 28.995738206883452
+            },
+            "left_foot": {
+              "valid_points": 1492,
+              "rmse_px": 37.32481792149743
+            },
+            "right_foot": {
+              "valid_points": 1495,
+              "rmse_px": 35.83574136579646
+            },
+            "neck": {
+              "valid_points": 1003,
+              "rmse_px": 36.05393050772109
+            },
+            "left_collar": {
+              "valid_points": 1395,
+              "rmse_px": 22.14781034870792
+            },
+            "right_collar": {
+              "valid_points": 1360,
+              "rmse_px": 27.122338813247367
+            },
+            "head": {
+              "valid_points": 0,
+              "rmse_px": null
+            },
+            "left_shoulder": {
+              "valid_points": 1300,
+              "rmse_px": 33.115306126290584
+            },
+            "right_shoulder": {
+              "valid_points": 1357,
+              "rmse_px": 38.01049721159492
+            },
+            "left_elbow": {
+              "valid_points": 1482,
+              "rmse_px": 51.60853881360454
+            },
+            "right_elbow": {
+              "valid_points": 1478,
+              "rmse_px": 42.97310217886833
+            },
+            "left_wrist": {
+              "valid_points": 1441,
+              "rmse_px": 33.02642087476395
+            },
+            "right_wrist": {
+              "valid_points": 1441,
+              "rmse_px": 37.0833887528845
+            }
+          }
+        }
+      }
+    ],
+    "best": {
+      "epoch": 5,
+      "validation_rmse_px": 32.43656224476621,
+      "filename": "best_after_epoch_05.safetensors",
+      "sha256": "26b0fdc25d39f6d909dac8cd44e852f613c3828973a019bf338017877e19d47a"
+    },
+    "test": {
+      "total": {
+        "valid_points": 29526,
+        "rmse_px": 35.52572119935056
+      },
+      "original12": {
+        "valid_points": 17321,
+        "rmse_px": 37.64422200386129
+      },
+      "added10": {
+        "valid_points": 12205,
+        "rmse_px": 32.28142056920939
+      },
+      "eyes": {
+        "left": {
+          "valid_points": 14888,
+          "rmse_px": 37.34739728317223
+        },
+        "right": {
+          "valid_points": 14638,
+          "rmse_px": 33.57169065429597
+        }
+      },
+      "joints": {
+        "pelvis": {
+          "valid_points": 1401,
+          "rmse_px": 20.85310532473075
+        },
+        "left_hip": {
+          "valid_points": 1404,
+          "rmse_px": 19.102446938950767
+        },
+        "right_hip": {
+          "valid_points": 1403,
+          "rmse_px": 20.710456697953195
+        },
+        "spine1": {
+          "valid_points": 1389,
+          "rmse_px": 30.430904225547415
+        },
+        "left_knee": {
+          "valid_points": 1500,
+          "rmse_px": 33.962199387503254
+        },
+        "right_knee": {
+          "valid_points": 1500,
+          "rmse_px": 30.329336091375268
+        },
+        "spine2": {
+          "valid_points": 1384,
+          "rmse_px": 29.87428879515903
+        },
+        "left_ankle": {
+          "valid_points": 1500,
+          "rmse_px": 38.61776986040572
+        },
+        "right_ankle": {
+          "valid_points": 1500,
+          "rmse_px": 38.06750254085872
+        },
+        "spine3": {
+          "valid_points": 1380,
+          "rmse_px": 27.55797514960086
+        },
+        "left_foot": {
+          "valid_points": 1500,
+          "rmse_px": 41.403709418132465
+        },
+        "right_foot": {
+          "valid_points": 1500,
+          "rmse_px": 40.523836505961796
+        },
+        "neck": {
+          "valid_points": 920,
+          "rmse_px": 38.46464184781307
+        },
+        "left_collar": {
+          "valid_points": 1383,
+          "rmse_px": 26.226641109460573
+        },
+        "right_collar": {
+          "valid_points": 1348,
+          "rmse_px": 29.747736333570263
+        },
+        "head": {
+          "valid_points": 0,
+          "rmse_px": null
+        },
+        "left_shoulder": {
+          "valid_points": 1323,
+          "rmse_px": 48.901923715274584
+        },
+        "right_shoulder": {
+          "valid_points": 1279,
+          "rmse_px": 40.90028060290746
+        },
+        "left_elbow": {
+          "valid_points": 1494,
+          "rmse_px": 42.45823181824713
+        },
+        "right_elbow": {
+          "valid_points": 1425,
+          "rmse_px": 41.69949679565282
+        },
+        "left_wrist": {
+          "valid_points": 1496,
+          "rmse_px": 47.9982818314503
+        },
+        "right_wrist": {
+          "valid_points": 1497,
+          "rmse_px": 36.45637511719735
+        }
+      }
+    }
+  },
+  "comparison": {
+    "val": {
+      "original12": {
+        "valid_points": 17499,
+        "before_px": 54.546227521978544,
+        "after_px": 33.796997263335506,
+        "reduction_percent": 38.03971640436997
+      },
+      "left_wrist": {
+        "valid_points": 1441,
+        "before_px": 61.51181174388081,
+        "after_px": 33.02642087476395,
+        "reduction_percent": 46.308814618763996
+      },
+      "right_wrist": {
+        "valid_points": 1441,
+        "before_px": 69.48659481795247,
+        "after_px": 37.0833887528845,
+        "reduction_percent": 46.632312534469335
+      }
+    },
+    "test": {
+      "original12": {
+        "valid_points": 17321,
+        "before_px": 61.279650274056095,
+        "after_px": 37.64422200386129,
+        "reduction_percent": 38.56978322247592
+      },
+      "left_wrist": {
+        "valid_points": 1496,
+        "before_px": 78.98931267092816,
+        "after_px": 47.9982818314503,
+        "reduction_percent": 39.234460703041464
+      },
+      "right_wrist": {
+        "valid_points": 1497,
+        "before_px": 68.08544623858148,
+        "after_px": 36.45637511719735,
+        "reduction_percent": 46.45496632356817
+      }
+    }
+  },
+  "participant_counts": [
+    8,
+    2,
+    2
+  ],
+  "original_recovery_job_exit": 1,
+  "validation_log": [
+    "Epoch 1: validation RMSE 42.5826 px",
+    "Epoch 2: validation RMSE 37.1826 px",
+    "Epoch 3: validation RMSE 33.5434 px",
+    "Epoch 4: validation RMSE 33.6056 px",
+    "Epoch 5: validation RMSE 32.4366 px"
+  ],
+  "checks": {
+    "best_is_min_validation_rmse": true,
+    "checkpoint_sha256_matches": true,
+    "dataset_and_masks_match_baseline": true,
+    "archived_source_matches_execution": true
+  }
+}
