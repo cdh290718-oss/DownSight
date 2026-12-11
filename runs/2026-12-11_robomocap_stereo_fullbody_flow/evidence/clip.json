@@ -1,0 +1,290 @@
+{
+  "exit_status": 0,
+  "scores": {
+    "official22_projection": {
+      "v7": {
+        "rmse_px": 18.651350021362305,
+        "shoulder_elbow_rmse_px": 15.498476028442383,
+        "shoulder_surface_cost": [
+          0.10568228363990784,
+          0.06416180729866028
+        ],
+        "official_body_mean_deg": 26.756806121210257,
+        "official_shoulder_elbow_mean_deg": 34.25527282744407
+      },
+      "previous_direct": {
+        "rmse_px": 23.492826461791992,
+        "shoulder_elbow_rmse_px": 28.831390380859375,
+        "shoulder_surface_cost": [
+          0.10472507774829865,
+          0.06229250505566597
+        ],
+        "official_body_mean_deg": 25.40014459900264,
+        "official_shoulder_elbow_mean_deg": 31.838663377895404
+      },
+      "previous_guided": {
+        "rmse_px": 17.83953857421875,
+        "shoulder_elbow_rmse_px": 15.4019193649292,
+        "shoulder_surface_cost": [
+          0.0995100885629654,
+          0.06108012795448303
+        ],
+        "official_body_mean_deg": 26.1087910094894,
+        "official_shoulder_elbow_mean_deg": 33.98349228661827
+      },
+      "stereo_condition_direct": {
+        "rmse_px": 22.86430549621582,
+        "shoulder_elbow_rmse_px": 26.14653778076172,
+        "shoulder_surface_cost": [
+          0.10546434670686722,
+          0.06319045275449753
+        ],
+        "official_body_mean_deg": 25.415012295095437,
+        "official_shoulder_elbow_mean_deg": 31.881586450154686
+      },
+      "stereo_condition_guided": {
+        "rmse_px": 17.82337760925293,
+        "shoulder_elbow_rmse_px": 15.415056228637695,
+        "shoulder_surface_cost": [
+          0.09981513023376465,
+          0.061328090727329254
+        ],
+        "official_body_mean_deg": 26.149617718625393,
+        "official_shoulder_elbow_mean_deg": 33.983894814609855
+      },
+      "stereo_reprojection_direct": {
+        "rmse_px": 22.001693725585938,
+        "shoulder_elbow_rmse_px": 24.61701202392578,
+        "shoulder_surface_cost": [
+          0.10733020305633545,
+          0.06398842483758926
+        ],
+        "official_body_mean_deg": 25.565823354613155,
+        "official_shoulder_elbow_mean_deg": 32.1451632482879
+      },
+      "stereo_reprojection_guided": {
+        "rmse_px": 17.83875846862793,
+        "shoulder_elbow_rmse_px": 15.406891822814941,
+        "shoulder_surface_cost": [
+          0.09978972375392914,
+          0.061133891344070435
+        ],
+        "official_body_mean_deg": 26.173650132201857,
+        "official_shoulder_elbow_mean_deg": 34.001926778727054
+      }
+    },
+    "actual12_detector": {
+      "v7": {
+        "rmse_px": 265.06732177734375,
+        "shoulder_elbow_rmse_px": 39.09441375732422,
+        "shoulder_surface_cost": [
+          0.10568228363990784,
+          0.06416180729866028
+        ],
+        "official_body_mean_deg": 26.756806121210257,
+        "official_shoulder_elbow_mean_deg": 34.25527282744407
+      },
+      "previous_direct": {
+        "rmse_px": 279.5344543457031,
+        "shoulder_elbow_rmse_px": 72.13814544677734,
+        "shoulder_surface_cost": [
+          0.0865153819322586,
+          0.05737169086933136
+        ],
+        "official_body_mean_deg": 25.56584123106706,
+        "official_shoulder_elbow_mean_deg": 32.374390006777006
+      },
+      "previous_guided": {
+        "rmse_px": 178.905517578125,
+        "shoulder_elbow_rmse_px": 39.101341247558594,
+        "shoulder_surface_cost": [
+          0.10694674402475357,
+          0.05436994507908821
+        ],
+        "official_body_mean_deg": 28.698839916778095,
+        "official_shoulder_elbow_mean_deg": 40.4779897191354
+      },
+      "stereo_condition_direct": {
+        "rmse_px": 279.4314270019531,
+        "shoulder_elbow_rmse_px": 68.69359588623047,
+        "shoulder_surface_cost": [
+          0.08191299438476562,
+          0.05684953182935715
+        ],
+        "official_body_mean_deg": 25.408876709933956,
+        "official_shoulder_elbow_mean_deg": 31.985825382438808
+      },
+      "stereo_condition_guided": {
+        "rmse_px": 178.90499877929688,
+        "shoulder_elbow_rmse_px": 39.09435272216797,
+        "shoulder_surface_cost": [
+          0.10659770667552948,
+          0.054222069680690765
+        ],
+        "official_body_mean_deg": 28.661253659211678,
+        "official_shoulder_elbow_mean_deg": 40.4559218888149
+      },
+      "stereo_reprojection_direct": {
+        "rmse_px": 274.66619873046875,
+        "shoulder_elbow_rmse_px": 59.97255325317383,
+        "shoulder_surface_cost": [
+          0.08563470840454102,
+          0.05869850143790245
+        ],
+        "official_body_mean_deg": 25.507261072020732,
+        "official_shoulder_elbow_mean_deg": 32.22659348116901
+      },
+      "stereo_reprojection_guided": {
+        "rmse_px": 178.95826721191406,
+        "shoulder_elbow_rmse_px": 39.09434127807617,
+        "shoulder_surface_cost": [
+          0.10654731094837189,
+          0.054935961961746216
+        ],
+        "official_body_mean_deg": 28.738917562766936,
+        "official_shoulder_elbow_mean_deg": 40.34844079591918
+      }
+    }
+  },
+  "held_out_frames": [
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238
+  ],
+  "camera_sha256": "ff9e538f5e4c2bdee5325f7f9d55285526e644b15ed5014262e691d40c75cc61",
+  "model_sha256": {
+    "previous": "6bd309351e5b09d18a6ab3992c675b937a66db2c4d54876c0ed71a2f353f0dfb",
+    "stereo_condition": "d401acacb943a5f93573fcd4c84e9e9155b9e7abed74fcedf5b4e543911f0e65",
+    "stereo_reprojection": "afa5314c28cb90230fb89ea377598d75204564e072c9f981ee6880ab5b96f3a9"
+  },
+  "prior_pose_sha256": "6d929526c38f2b8a9eb1a9aa6ba7e2bdc6ceaf33e12a0b976d9d961d0efacb8a",
+  "real_detector_sha256": "0d7752719d9d9d0a56468bc97f2e3647490d93e37606fcfbf5c8e2cf77e569b6",
+  "original_v7": {
+    "path": "outputs/robomocap_v7_official22_20261210/robomocap_v7_official22_raw.mp4",
+    "sha256": "9f3b0306e6abd5e7538d5818871476dffecdfd06837a73570165065b631713a3",
+    "frames": 90,
+    "stream": {
+      "width": 860,
+      "height": 582,
+      "time_base": "1/60000",
+      "duration_ts": 180000
+    },
+    "pts_identical": true,
+    "decode_exit_status": 0
+  },
+  "videos": {
+    "refined": {
+      "path": "outputs/robomocap_stereo_fullbody_flow_20261211/robomocap_stereo_trained_flow_refined.mp4",
+      "sha256": "ed86ac2bbb06ba16de63d75bbe3e3f4d552b5f91022da63a3edb3b7933e091c5",
+      "frames": 90,
+      "stream": {
+        "width": 860,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    },
+    "comparison": {
+      "path": "outputs/robomocap_stereo_fullbody_flow_20261211/robomocap_stereo_trained_flow_comparison.mp4",
+      "sha256": "292db2f5d3caadfa7a8377e8348ea5a8b433f0a489c93e089c7096dba8924705",
+      "frames": 90,
+      "stream": {
+        "width": 860,
+        "height": 1164,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    }
+  }
+}

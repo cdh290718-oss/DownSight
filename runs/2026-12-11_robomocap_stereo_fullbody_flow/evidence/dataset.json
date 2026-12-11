@@ -1,0 +1,332 @@
+{
+  "exit_status": 0,
+  "windows": {
+    "train": 5122,
+    "val": 751,
+    "test": 750
+  },
+  "participants": {
+    "train": [
+      "P01",
+      "P03",
+      "P05",
+      "P07",
+      "P10",
+      "P13",
+      "P14"
+    ],
+    "val": [
+      "P04",
+      "P06"
+    ],
+    "test": [
+      "P02",
+      "P09"
+    ]
+  },
+  "prior_dataset_sha256": "ef09f17e83414a2949ed901f9cfac85ad536da1923be6020f020aadc7cab5677",
+  "prior_windows_sha256": "492e11ca7d5527f6daddfd406219d7f306de2faf11d432fba8350804fc2880b1",
+  "stereo_windows_sha256": "75e8f05044950571410376a94f4051ea4ef8732d0ea0f2f56641fcf9bdde80cd",
+  "detector_observation_sha256": "dd623b87b8a381631b802588000d06c22909a40ee2e94971b6f5c41c928a97ca",
+  "detector_image_count": 252,
+  "detector_weights_sha256": "57be3cd654227a7a3ecb3a7a29bdff544f7288fc63d14f41ef71226e7d971c98",
+  "sources": [
+    {
+      "session": "actions/locomotion_primitives/P02/session_002",
+      "camera_sha256": "f07932cade707a375581cfdde25650989ea20db68a7d8e6183fb16cc65d49964",
+      "calibration_sha256": "b1d07e0667a109d60fa8980e41b2cf842e1cc2fca762a5df0a64a10e716faf31",
+      "split": "train",
+      "windows": 244,
+      "valid_eye_points": 485896,
+      "real_detector_eye_points": 356
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D42/session_002",
+      "camera_sha256": "494d63435ed17ac837369ba5fc9fa24b3f2d67b3306185a96b8560eda712a0f5",
+      "calibration_sha256": "b1d07e0667a109d60fa8980e41b2cf842e1cc2fca762a5df0a64a10e716faf31",
+      "split": "train",
+      "windows": 186,
+      "valid_eye_points": 313387,
+      "real_detector_eye_points": 252
+    },
+    {
+      "session": "actions/locomanipulation/LM18/session_013",
+      "camera_sha256": "dfa33f738e3a2aad6a07bc06cdee80ac6448b83218d20a08620affb16404b426",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 244,
+      "valid_eye_points": 491736,
+      "real_detector_eye_points": 351
+    },
+    {
+      "session": "actions/locomotion_primitives/P15/session_008",
+      "camera_sha256": "5226679324c07f63daa5cac05650eab50d118a3cd2b8ec73ba946796a72fe749",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 244,
+      "valid_eye_points": 491592,
+      "real_detector_eye_points": 316
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D41/session_006",
+      "camera_sha256": "60ad07ef55c7d690f7cef398006e5e956ad354770be197ed7d3066e7395ebcb1",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 256,
+      "valid_eye_points": 515438,
+      "real_detector_eye_points": 338
+    },
+    {
+      "session": "actions/locomanipulation/LM15/session_009",
+      "camera_sha256": "91e5ef90ae9247f005dce0dc2aed07f98ea2b3a1c04cd0e2599fbfb0ddae1aab",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 244,
+      "valid_eye_points": 490764,
+      "real_detector_eye_points": 220
+    },
+    {
+      "session": "actions/locomotion_primitives/P19/session_012",
+      "camera_sha256": "6f8213294921867aeb5d4332debdc9949a875919d99a9a93ae7121e26c0078e0",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 242,
+      "valid_eye_points": 487824,
+      "real_detector_eye_points": 330
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D50/session_008",
+      "camera_sha256": "d4020742cef0e8ed28d7bf68fd77bcdec1c7b6826234991f1671a928a62ad9d8",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 257,
+      "valid_eye_points": 513991,
+      "real_detector_eye_points": 356
+    },
+    {
+      "session": "actions/locomanipulation/LM65/session_008",
+      "camera_sha256": "dbcf8130e93edc5c70c3201bb25ae215635c7a21dfc001ee560b7932cb443c51",
+      "calibration_sha256": "f59b0e7d85748c37c136c9d052e3671ad4a0fcbcb748da72a136c92228ada9d5",
+      "split": "train",
+      "windows": 248,
+      "valid_eye_points": 461628,
+      "real_detector_eye_points": 355
+    },
+    {
+      "session": "actions/locomotion_primitives/P39/session_011",
+      "camera_sha256": "204c0c7f405122b77060a1353b02d083586d8735990aa98704d43742b358713e",
+      "calibration_sha256": "f59b0e7d85748c37c136c9d052e3671ad4a0fcbcb748da72a136c92228ada9d5",
+      "split": "train",
+      "windows": 249,
+      "valid_eye_points": 496495,
+      "real_detector_eye_points": 364
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D03/session_013",
+      "camera_sha256": "e1bee3990e92a93e2a666c3ca71b674ebddfa7e50f873f048647e7c218675a19",
+      "calibration_sha256": "e84c4695750d6db2ed6f990a09294ab335bb3715f369dd489ba0f9b04bd84cca",
+      "split": "train",
+      "windows": 253,
+      "valid_eye_points": 492972,
+      "real_detector_eye_points": 404
+    },
+    {
+      "session": "actions/locomanipulation/LM85/session_043",
+      "camera_sha256": "ec428f09f31887f7d899bf61e3c5ac937dc87fe81c69dc88b666666225444c24",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 244,
+      "valid_eye_points": 491636,
+      "real_detector_eye_points": 348
+    },
+    {
+      "session": "actions/locomotion_primitives/P21/session_007",
+      "camera_sha256": "243e8d8dc1d86aec2bf9e1dccbe88f4dbdb153183256a331deafcab052bb4fc5",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 244,
+      "valid_eye_points": 490940,
+      "real_detector_eye_points": 324
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D54/session_003",
+      "camera_sha256": "d8948218f026d5f5dccc710ac0594180096d9dabc7bee69f96d330be8fc9a4f5",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 244,
+      "valid_eye_points": 484832,
+      "real_detector_eye_points": 306
+    },
+    {
+      "session": "actions/locomanipulation/LM21/session_001",
+      "camera_sha256": "f2cb0112730dc03ec770c62844c1af7e3f265c802fc68fdd0440c6e75b674fb1",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 256,
+      "valid_eye_points": 506622,
+      "real_detector_eye_points": 310
+    },
+    {
+      "session": "actions/locomotion_primitives/P06/session_015",
+      "camera_sha256": "5822669dbb793e076f440750a13d6b3674940e96a31cb56e799051b407a53e92",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 244,
+      "valid_eye_points": 491148,
+      "real_detector_eye_points": 305
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D59/session_001",
+      "camera_sha256": "0d1359f92bbccb14ca6ec3e36173cb77ae15800c9dd59b6019c14136ca79ea60",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 231,
+      "valid_eye_points": 447628,
+      "real_detector_eye_points": 299
+    },
+    {
+      "session": "actions/locomanipulation/LM17/session_006",
+      "camera_sha256": "6e18b8b3f697b1d1b3380c97c3d876fb3e49a731318c20994f1bbb7db614b38a",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 243,
+      "valid_eye_points": 487980,
+      "real_detector_eye_points": 320
+    },
+    {
+      "session": "actions/locomotion_primitives/P20/session_008",
+      "camera_sha256": "a7dd713e023bbb093bb9b4a0a3b2f64757f7cf6db39da5c4b754ee7361794e69",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 257,
+      "valid_eye_points": 516448,
+      "real_detector_eye_points": 293
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D02/session_011",
+      "camera_sha256": "9e1cc74a74d47ebaee55934a114cc50e61d2e6b2870f8fa45de0cde3dd27839f",
+      "calibration_sha256": "e84c4695750d6db2ed6f990a09294ab335bb3715f369dd489ba0f9b04bd84cca",
+      "split": "train",
+      "windows": 248,
+      "valid_eye_points": 470075,
+      "real_detector_eye_points": 346
+    },
+    {
+      "session": "actions/locomanipulation/LM66/session_014",
+      "camera_sha256": "545c6bdaa44992815a599798e8cf2ba483e9628e50a2f99fcf75ec9780acad10",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "train",
+      "windows": 244,
+      "valid_eye_points": 485984,
+      "real_detector_eye_points": 350
+    },
+    {
+      "session": "actions/locomotion_primitives/P09/session_011",
+      "camera_sha256": "474c7f36b3b155bb30bff614a2a3b1d762c320a06342b70b37ed7dda8793f245",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "val",
+      "windows": 122,
+      "valid_eye_points": 239174,
+      "real_detector_eye_points": 0
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D04/session_011",
+      "camera_sha256": "ad80570bef33e492647d5c44ba3f4db43eac5bd0ee102074c7a79fd91a3ac07c",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "val",
+      "windows": 122,
+      "valid_eye_points": 202005,
+      "real_detector_eye_points": 0
+    },
+    {
+      "session": "actions/locomanipulation/LM85/session_046",
+      "camera_sha256": "c9a1b7ebe5c399450dc00f906213c9adada7c1165f7ccb4fd8cf6fd12109caaf",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "val",
+      "windows": 135,
+      "valid_eye_points": 256312,
+      "real_detector_eye_points": 0
+    },
+    {
+      "session": "actions/locomotion_primitives/P03/session_021",
+      "camera_sha256": "8974d557822c884922e12a30c0af551a31a7e1b919fee860b77f5090c893d1fa",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "val",
+      "windows": 122,
+      "valid_eye_points": 245298,
+      "real_detector_eye_points": 0
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D41/session_025",
+      "camera_sha256": "26f2a99058990a707aca1fd97c997a5b5adac0f8c62498040dbe6d06c0d3eead",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "val",
+      "windows": 128,
+      "valid_eye_points": 257860,
+      "real_detector_eye_points": 0
+    },
+    {
+      "session": "actions/locomanipulation/LM70/session_021",
+      "camera_sha256": "b6398750a2a195395838adeedc6d6f304a20c9172ce79f82e6f181727571009a",
+      "calibration_sha256": "f59b0e7d85748c37c136c9d052e3671ad4a0fcbcb748da72a136c92228ada9d5",
+      "split": "val",
+      "windows": 122,
+      "valid_eye_points": 245292,
+      "real_detector_eye_points": 0
+    },
+    {
+      "session": "actions/locomotion_primitives/P21/session_019",
+      "camera_sha256": "b1574dd8918d69f35c29501765d7fbe906ee496973fc9cf644eaed89aec90e59",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "test",
+      "windows": 122,
+      "valid_eye_points": 232498,
+      "real_detector_eye_points": 0
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D02/session_006",
+      "camera_sha256": "23a2452096fe0d34747e75f230d8684cd5d9c4a3d84784ae8625a84d6718b25a",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "test",
+      "windows": 122,
+      "valid_eye_points": 237086,
+      "real_detector_eye_points": 0
+    },
+    {
+      "session": "actions/locomanipulation/LM24/session_016",
+      "camera_sha256": "aec158144595cc3e96ec31da5a9d9804c920205fa72c0b2c060dc93b71a0212d",
+      "calibration_sha256": "e84c4695750d6db2ed6f990a09294ab335bb3715f369dd489ba0f9b04bd84cca",
+      "split": "test",
+      "windows": 127,
+      "valid_eye_points": 244689,
+      "real_detector_eye_points": 0
+    },
+    {
+      "session": "actions/locomotion_primitives/P01/session_020",
+      "camera_sha256": "86a8e2a4ab53ce577aa3eeb540cc6f97beaab896571ff32cf3f8e02d8f08b5ae",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "test",
+      "windows": 122,
+      "valid_eye_points": 241318,
+      "real_detector_eye_points": 0
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D29/session_009",
+      "camera_sha256": "3ba5847d2bec903259151837396287399425079eb9b2a83112de845b927e4607",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "test",
+      "windows": 122,
+      "valid_eye_points": 243130,
+      "real_detector_eye_points": 0
+    },
+    {
+      "session": "actions/locomanipulation/LM23/session_029",
+      "camera_sha256": "b6045c7e3d3230bda8630ed5e3a2c9329efb8c3ad24b326357b16210d372fdc2",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72",
+      "split": "test",
+      "windows": 135,
+      "valid_eye_points": 268696,
+      "real_detector_eye_points": 0
+    }
+  ]
+}

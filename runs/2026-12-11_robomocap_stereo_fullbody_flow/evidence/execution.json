@@ -1,0 +1,29 @@
+{
+  "exit_status": 0,
+  "working_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "baseline": "b8c08ee7845a67b8590199719cd7e2e574a71669",
+  "publication_parent": "574e917016b195386ab6fa987c739a9caab7c977",
+  "working_changes": true,
+  "reproducible_command": "bash runs/2026-12-11_robomocap_stereo_fullbody_flow/run.sh outputs/robomocap_stereo_fullbody_flow_20261211",
+  "stages": [
+    {
+      "command": "<DETECTOR_PYTHON> -Bu runs/2026-12-11_robomocap_stereo_fullbody_flow/detect.py outputs/robomocap_stereo_fullbody_flow_20261211",
+      "status": 0
+    },
+    {
+      "command": "<BODY_PYTHON> -Bu runs/2026-12-11_robomocap_stereo_fullbody_flow/fit.py outputs/robomocap_stereo_fullbody_flow_20261211",
+      "status": 0
+    },
+    {
+      "command": "bash runs/2026-12-11_robomocap_stereo_fullbody_flow/run.sh outputs/robomocap_stereo_fullbody_flow_20261211 clip",
+      "status": 0
+    }
+  ],
+  "source_sha256": {
+    "data.py": "fd2795277fc4323fdad12215a804d8a4f3d9c46b35a5eabac18ad788922a802c",
+    "run.sh": "e96e0e5c89205e962b33b02d8e3815458d730e08c075f6042705ae685bf8ee49",
+    "detect.py": "51895c1a23eb6389dba49ce4454e266a3a5b8f1f32383223f6c8d9db86830ea2",
+    "clip.py": "61fefb287d83d680b618375ca321b73bfdb7e031905494a3aed0893cff40f0a2",
+    "fit.py": "33878fea5a197b95e7e7ad960257aa350b53eb21b5d0849ab89cdedfcb9adb1a"
+  }
+}
