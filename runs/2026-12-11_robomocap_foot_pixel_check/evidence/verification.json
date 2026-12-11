@@ -1,0 +1,8048 @@
+{
+  "mapping": [
+    {
+      "name": "left_ankle",
+      "smplx_id": 7,
+      "channel": 13,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 14
+    },
+    {
+      "name": "right_ankle",
+      "smplx_id": 8,
+      "channel": 14,
+      "initialization": "rw20000",
+      "horizontal_flip_channel": 13
+    },
+    {
+      "name": "left_foot",
+      "smplx_id": 10,
+      "channel": 312,
+      "initialization": "new",
+      "horizontal_flip_channel": 313
+    },
+    {
+      "name": "right_foot",
+      "smplx_id": 11,
+      "channel": 313,
+      "initialization": "new",
+      "horizontal_flip_channel": 312
+    }
+  ],
+  "mapping_sha256": "c5e914826347885e96ac40be052669fda8b36215e051675b89989b90c3955bfe",
+  "sessions": [
+    {
+      "session": "actions/dynamic_recovery/DR03/session_003",
+      "frames": 90,
+      "summary": {
+        "left_ankle": {
+          "common_views": 180,
+          "median_px": 0.0,
+          "p95_px": 0.0,
+          "max_px": 0.0,
+          "median_3d_mm": 0.0,
+          "max_3d_mm": 0.0
+        },
+        "right_ankle": {
+          "common_views": 180,
+          "median_px": 0.0,
+          "p95_px": 0.0,
+          "max_px": 0.0,
+          "median_3d_mm": 0.0,
+          "max_3d_mm": 0.0
+        },
+        "left_foot": {
+          "common_views": 180,
+          "median_px": 9.878973549738653,
+          "p95_px": 17.400443647454512,
+          "max_px": 19.22480793078654,
+          "median_3d_mm": 48.16870880126953,
+          "max_3d_mm": 60.029029846191406
+        },
+        "right_foot": {
+          "common_views": 180,
+          "median_px": 12.863045002349818,
+          "p95_px": 19.32918185959893,
+          "max_px": 21.354148579302763,
+          "median_3d_mm": 44.99938201904297,
+          "max_3d_mm": 67.8001708984375
+        }
+      },
+      "rows": [
+        {
+          "eye": "left",
+          "frame": 280,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.352400897544879,
+            12.666451046242551
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 281,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.135094981220098,
+            12.717617557132625
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 282,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.921068689718663,
+            12.847396459249408
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 283,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.703977176572507,
+            12.986998566795785
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 284,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.4600073919287215,
+            13.1682375290652
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 285,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.166608483968397,
+            13.498990954644894
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 286,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.8052290886050395,
+            13.778335414513386
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 287,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.3838883428452675,
+            14.066088478969242
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 288,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.128627767903363,
+            14.333783130462045
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 289,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.120865433795886,
+            14.775205109846256
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 290,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.213052516849831,
+            15.108575295988933
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 291,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.586259995001505,
+            15.549507586114071
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 292,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.55316896900958,
+            15.943992426054905
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 293,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            16.244691657637798,
+            16.388518558903932
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 294,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            18.725176560524456,
+            16.4575782687774
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 295,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            19.22480793078654,
+            16.193137826528893
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 296,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            17.39547747510104,
+            15.673461734483649
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 297,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            13.799864804307848,
+            14.977164871367762
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 298,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.550190640812776,
+            14.011092732530619
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 299,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.014756256391735,
+            12.878693545450226
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 300,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            10.767460297165469,
+            10.614666263762677
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 301,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            15.436261316807489,
+            4.0750344141814985
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 302,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            17.59884932721592,
+            6.968553481047598
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 303,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            18.261542472510513,
+            10.390655348227689
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 304,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            18.411957143453364,
+            12.341718410970978
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 305,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            18.181786739543167,
+            13.803351991161087
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 306,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            17.57592836759005,
+            14.93010749141345
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 307,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            16.555465544872376,
+            16.371218603690522
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 308,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            15.344273525431708,
+            17.096513688361362
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 309,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            13.856413208451633,
+            16.408087067134083
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 310,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.359320691858183,
+            14.475199809838553
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 311,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            11.20911509816688,
+            12.518660089488804
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 312,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            10.344825995081202,
+            11.113181325334955
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 313,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.712356155349676,
+            6.077539093736579
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 314,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.27205220892892,
+            4.562118041278862
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 315,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.909977791379227,
+            5.482394406977459
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 316,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.491432670531688,
+            6.618155736068736
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 317,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.869391947405553,
+            6.905601436706604
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 318,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.378355519493259,
+            6.737540108284079
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 319,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.030234090882188,
+            7.074554964416064
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 320,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.632141081715508,
+            7.586355417201207
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 321,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.507935711675395,
+            7.62215522696086
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 322,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.1639767424186225,
+            7.594680722802052
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 323,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.058819890910781,
+            7.499254104512543
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 324,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.458714038320272,
+            7.694125619266303
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 325,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.658798215929101,
+            7.944182994191086
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 326,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.110824686684294,
+            8.125037253278872
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 327,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.87472882016747,
+            8.459302081024504
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 328,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.777480937750717,
+            8.550443748304675
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 329,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.763052449250292,
+            8.435598550777458
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 330,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.456252695692302,
+            8.164787612001884
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 331,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.5467660479612,
+            7.743625426265731
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 332,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.683565940048971,
+            7.204573477347315
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 333,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.266789090826449,
+            6.471630859005977
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 334,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.978070949234091,
+            5.691595671288431
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 335,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.891998705122994,
+            5.106583273072174
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 336,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.883218279309839,
+            4.857069453458973
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 337,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            10.816418829637202,
+            5.121081765618947
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 338,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            11.710578193327452,
+            5.753709927500354
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 339,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.419547755944421,
+            6.478187612663082
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 340,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.999586273659112,
+            7.860152398276433
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 341,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            13.431477039477842,
+            11.065421645128596
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 342,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            13.750988454026917,
+            13.146130488013023
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 343,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            13.869438322011126,
+            13.791249927329817
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 344,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            13.963765782543781,
+            14.115720205935398
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 345,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            13.986974008881248,
+            14.16889428702217
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 346,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.008119331231466,
+            13.779993642739985
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 347,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.043719072698496,
+            13.253886075399123
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 348,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.165905721153202,
+            13.007121819470571
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 349,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.330836234291985,
+            12.468219455432566
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 350,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.509204118857893,
+            11.607555651240599
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 351,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.676451213186759,
+            10.371389481612864
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 352,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.856098832096603,
+            9.101833944913123
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 353,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            15.122633170431083,
+            7.339330703606689
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 354,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            15.445337180155642,
+            5.499837172531595
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 355,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            15.676996306595528,
+            4.6326072297480225
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 356,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            15.788587580127588,
+            5.291567559953483
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 357,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            15.742577576585278,
+            10.30500237155955
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 358,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.9563817273125,
+            15.96167102670121
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 359,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.972996671914244,
+            18.57155936927043
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 360,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.726793520255326,
+            19.409762395176184
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 361,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            3.9355552238875484,
+            19.29572896130619
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 362,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            4.727674820553868,
+            19.07500016215126
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 363,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.365309728831097,
+            18.859863869781055
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 364,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.725091473169392,
+            18.595881256300544
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 365,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.699189484866597,
+            18.248456457288686
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 366,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            11.374386891156314,
+            17.887239902094908
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 367,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.290141463570722,
+            17.487935739128144
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 368,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.57752960824693,
+            16.97489369805378
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 369,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.218411179431865,
+            16.47671744459831
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 280,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.1838887518845524,
+            14.266272414432295
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 281,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.986769242493139,
+            14.327196718524606
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 282,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.795492768219807,
+            14.46922835126853
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 283,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.604415029301053,
+            14.610688890995647
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 284,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.395296393124659,
+            14.801461489849668
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 285,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.144559948089227,
+            15.141730531676462
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 286,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.839422757462385,
+            15.426217183933415
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 287,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.495602402300787,
+            15.723030250928044
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 288,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.3261332054106925,
+            15.994408303411667
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 289,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.439726477523098,
+            16.44185503142782
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 290,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.507080498503582,
+            16.77461474389607
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 291,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.664367291200525,
+            17.215837147188612
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 292,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            11.44784886129536,
+            17.612011912079886
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 293,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            15.043846532123437,
+            18.024833989068213
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 294,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            17.494800922170505,
+            18.06359370515491
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 295,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            17.958840456813434,
+            17.760807858276856
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 296,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            16.045323265812,
+            17.19123159596604
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 297,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.354388088340459,
+            16.427758247298858
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 298,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.09809014001181,
+            15.381994638396339
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 299,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.815641549667564,
+            14.146534759795506
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 300,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.548941301595487,
+            11.820104660273755
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 301,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.268060814045114,
+            4.786869110820553
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 302,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            16.50146136517705,
+            6.438302611648243
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 303,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            17.11310796892688,
+            9.925740080401606
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 304,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            17.16956017059761,
+            11.884661049497934
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 305,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            16.87943643299213,
+            13.331473672962774
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 306,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            16.249819317702958,
+            14.529010191723728
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 307,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            15.219697860470232,
+            16.182151675639908
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 308,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.019027145714547,
+            17.16822443644447
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 309,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.570907120712084,
+            16.77717034600469
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 310,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            11.13985740837326,
+            15.206671003074867
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 311,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            10.052401431378764,
+            13.599424746120922
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 312,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.229436197240288,
+            12.34069454432061
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 313,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.59642802848197,
+            7.072111987159833
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 314,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.11169296724261,
+            5.531354387738156
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 315,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.696882144927064,
+            6.692796043907254
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 316,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.2380013292813965,
+            7.987876202870511
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 317,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.620778695065597,
+            8.343730615618465
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 318,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.150367451223057,
+            8.20251968761883
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 319,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.840959025270681,
+            8.567479250061023
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 320,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.504673780621436,
+            9.086784665398909
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 321,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.442166292570702,
+            9.082118732527977
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 322,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.112285515532164,
+            9.026639678690495
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 323,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.0035133433822425,
+            8.895183887634152
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 324,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.397543158057819,
+            9.087925895632559
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 325,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.605639519695532,
+            9.345075824563493
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 326,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.082651859614444,
+            9.53581798984052
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 327,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.90360759564364,
+            9.898475522980766
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 328,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.901942670003972,
+            9.988650352553423
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 329,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.016184123907873,
+            9.838142352730724
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 330,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.824106888380747,
+            9.501764663289151
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 331,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.979945273068421,
+            8.977363765334049
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 332,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.044812376189509,
+            8.29100969020504
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 333,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.492770414885356,
+            7.34110577173278
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 334,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.069959368729831,
+            6.296794221359616
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 335,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.8383233756224255,
+            5.414377254854586
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 336,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.698565410990211,
+            4.822442185064838
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 337,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.531851217263144,
+            4.857575818774446
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 338,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            10.349001232685918,
+            5.441663338656381
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 339,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            11.005942143922274,
+            6.2138962847216925
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 340,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            11.549741811581507,
+            7.800287008299726
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 341,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            11.97008686494313,
+            11.37600346418881
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 342,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.294606162844133,
+            13.662000104383646
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 343,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.432927267927269,
+            14.420615328556268
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 344,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.552343581634462,
+            14.856981149875804
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 345,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.599213357286995,
+            15.041267409548677
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 346,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.639741700434337,
+            14.78516816190121
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 347,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.691797653602421,
+            14.39945335967082
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 348,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.828179450923907,
+            14.306074668203328
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 349,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            13.01018675973239,
+            13.867153967287301
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 350,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            13.206627975792895,
+            13.068480273469627
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 351,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            13.397456872427602,
+            11.877120883532063
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 352,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            13.597044429402212,
+            10.65344130220155
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 353,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            13.885816635831771,
+            8.898811113327989
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 354,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.230334584483652,
+            6.933373752694411
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 355,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.480871946954277,
+            5.740370185841993
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 356,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.624643037654037,
+            6.494580383934271
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 357,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            14.593767956577464,
+            12.070877967961088
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 358,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            13.80161315500485,
+            17.958452588628173
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 359,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            11.791477939824443,
+            20.58421935883957
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 360,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.536153688799564,
+            21.354148579302763
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 361,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            3.1841183617408277,
+            21.17396967275897
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 362,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.118293603463805,
+            20.93372628894682
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 363,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.822208781357805,
+            20.71938267459043
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 364,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.073349208467068,
+            20.447917937243073
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 365,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.801249787951672,
+            20.097877888945725
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 366,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            11.291693871157733,
+            19.73127739364221
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 367,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.028526332930511,
+            19.324940778779077
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 368,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            12.09210397593064,
+            18.78308434801189
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 369,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            11.462644640545047,
+            18.2519123286873
+          ]
+        }
+      ],
+      "motion_sha256": "757275a3ad347dcead097eab1219c2f089a67bf39fd6fb4a62a1d93b20c9071e",
+      "regenerated_sha256": "756dc29e198cf5b6c12b8c62043bb2d70128856ebefd47a961fde1a363cafd88",
+      "camera_poses_sha256": "7ddc90a814f5159007b3a7978c0aecf4628b51acacc8746e26ddfa4c8e6e6e05",
+      "calibration_sha256": "7bd2c4fe74650654c96d7926af244aeb31bf3da004041538e852501732bd2f72"
+    },
+    {
+      "session": "actions/locomotion_posture_dynamics/D03/session_013",
+      "frames": 90,
+      "summary": {
+        "left_ankle": {
+          "common_views": 180,
+          "median_px": 0.0,
+          "p95_px": 0.0,
+          "max_px": 0.0,
+          "median_3d_mm": 0.0,
+          "max_3d_mm": 0.0
+        },
+        "right_ankle": {
+          "common_views": 180,
+          "median_px": 0.0,
+          "p95_px": 0.0,
+          "max_px": 0.0,
+          "median_3d_mm": 0.0,
+          "max_3d_mm": 0.0
+        },
+        "left_foot": {
+          "common_views": 180,
+          "median_px": 6.867611656547346,
+          "p95_px": 9.045606005148997,
+          "max_px": 9.365812755758514,
+          "median_3d_mm": 35.72332000732422,
+          "max_3d_mm": 36.59494400024414
+        },
+        "right_foot": {
+          "common_views": 180,
+          "median_px": 4.533459993146575,
+          "p95_px": 5.656184948052575,
+          "max_px": 5.91112771922147,
+          "median_3d_mm": 30.91353988647461,
+          "max_3d_mm": 32.274932861328125
+        }
+      },
+      "rows": [
+        {
+          "eye": "left",
+          "frame": 605,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.456023203640413,
+            4.67471537752019
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 606,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.41685883370213,
+            4.675255653298276
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 607,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.397436150247325,
+            4.662931644707673
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 608,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.408568123137599,
+            4.6209900881809745
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 609,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.478612593984867,
+            4.666177304495242
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 610,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.5469918905400215,
+            4.714664182137464
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 611,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.621185009757791,
+            4.774258707274304
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 612,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.692426132547922,
+            4.872872951405876
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 613,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.756815745145638,
+            4.976151077426445
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 614,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.845974317691177,
+            5.028199870109644
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 615,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.96493179845677,
+            5.085806353848454
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 616,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.070897974518495,
+            5.171546536877714
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 617,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.178444237159171,
+            5.301717218257919
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 618,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.37522415030946,
+            5.32016381602613
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 619,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.471697744503779,
+            5.416544798301073
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 620,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.573526246053163,
+            5.493380708385742
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 621,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.725210411082668,
+            5.59151875521974
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 622,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.867944277126154,
+            5.6557715270552364
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 623,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.944147820727437,
+            5.653498661777993
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 624,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.070235884067526,
+            5.634361059127972
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 625,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.164051236993705,
+            5.6640399470020055
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 626,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.242038133408463,
+            5.749327592109377
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 627,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.2896809211627245,
+            5.87985603709316
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 628,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.302094584603686,
+            5.91112771922147
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 629,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.316389197408204,
+            5.905203814990254
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 630,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.33663467773732,
+            5.852569189324499
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 631,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.380560567581989,
+            5.894448971696618
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 632,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.299010486141342,
+            5.785709410487558
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 633,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.219356881703955,
+            5.70635386976845
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 634,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.076086984043772,
+            5.62888369410809
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 635,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.942653356790751,
+            5.4860316163383365
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 636,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.757373175902268,
+            5.41807738882991
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 637,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.565289177405916,
+            5.3290494567650475
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 638,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.430117138715108,
+            5.218125733050332
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 639,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.274347208564111,
+            5.117347424069928
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 640,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.142060596399401,
+            5.0471720260142785
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 641,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.034796026502395,
+            4.989078365962563
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 642,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.902087312621997,
+            4.92806712953419
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 643,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.781048945882053,
+            4.8905301075639445
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 644,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.664915751273706,
+            4.85322473630239
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 645,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.626152294792413,
+            4.83683115428991
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 646,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.65200118526254,
+            4.822324241459177
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 647,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.607515536933594,
+            4.851755940467125
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 648,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.644416830078866,
+            4.900284047743279
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 649,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.662015026487728,
+            4.954747124291917
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 650,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.657033994749414,
+            5.007464294097597
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 651,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.7561366058552155,
+            4.957366476751677
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 652,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.815468308368178,
+            4.946246187948701
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 653,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            5.8880029236879885,
+            4.9107106249892825
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 654,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.00488832110427,
+            4.903468719872533
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 655,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.062496986548133,
+            4.930438572724064
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 656,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.073384985352461,
+            4.981434658380145
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 657,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.164128064777363,
+            4.964281216852984
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 658,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.224556221154006,
+            4.999433488531079
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 659,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.252700262538665,
+            5.016359505683834
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 660,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.27515559047609,
+            5.020523030207202
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 661,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.288265357301678,
+            5.014199388098074
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 662,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.310415365542312,
+            4.978806459479707
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 663,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.2947602237878,
+            4.968040168379852
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 664,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.298656680286707,
+            4.942926540582223
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 665,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.347296409549215,
+            4.929037775829945
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 666,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.3404571649396235,
+            4.927243188030084
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 667,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.3150281101046675,
+            4.93644345377191
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 668,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.311349862095093,
+            4.931117550982734
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 669,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.297554637970615,
+            4.962110609402145
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 670,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.304567593837418,
+            4.949751313074662
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 671,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.313957318014179,
+            4.931224462238131
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 672,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.318483694474923,
+            4.9718798179579915
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 673,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.350905488206802,
+            4.960716159559478
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 674,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.356834225121547,
+            4.950608726141999
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 675,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.364504848821873,
+            4.922775233086638
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 676,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.352619093731111,
+            4.916848566208074
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 677,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.334539213369851,
+            4.903319507151605
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 678,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.299105345833476,
+            4.956534347337887
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 679,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.286650049355451,
+            4.962964196036978
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 680,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.298648839346703,
+            4.937664466011162
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 681,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.242022305726242,
+            4.958201964219839
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 682,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.211295549924575,
+            4.9183170413851
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 683,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.187313093419825,
+            4.900228332623038
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 684,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.172477689806604,
+            4.88990069400299
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 685,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.170686295513691,
+            4.893357796072071
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 686,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.139650924955486,
+            4.880197833997682
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 687,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.144562701636554,
+            4.888685251327322
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 688,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.19002970224394,
+            4.859586176769252
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 689,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.137900191423718,
+            4.930494335290739
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 690,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.099295877494766,
+            4.993001537742876
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 691,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.216400414067966,
+            4.864118748245726
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 692,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.134302501491067,
+            4.95763916716732
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 693,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.146267911251297,
+            4.945536110558598
+          ]
+        },
+        {
+          "eye": "left",
+          "frame": 694,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.159103669179056,
+            4.936009910955307
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 608,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.627443202377178,
+            3.6867337780616887
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 609,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.634983356751125,
+            3.6401132730931467
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 610,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.667096846107727,
+            3.585340433420236
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 611,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.734210576251787,
+            3.5064325452493774
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 612,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.860510526377183,
+            3.508023453959711
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 613,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.982009113403713,
+            3.5140293688975275
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 614,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.104775606035594,
+            3.5279472127035296
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 615,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.220837176667717,
+            3.5744333648877213
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 616,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.331137800367507,
+            3.624325056932931
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 617,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.468515144825517,
+            3.633542646101382
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 618,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.631415189408054,
+            3.6476410511937485
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 619,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.780631176004706,
+            3.6898262633310295
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 620,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.931695767901337,
+            3.7711160038156293
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 621,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.170548120414743,
+            3.7611177350173475
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 622,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.306798817135176,
+            3.817835930376727
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 623,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.445571459436083,
+            3.860467368374161
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 624,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.636624741297588,
+            3.9219626225757453
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 625,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.808530182929108,
+            3.9571675269603537
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 626,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.903432043433746,
+            3.9366869896380847
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 627,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.040828763254474,
+            3.9106985673307295
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 628,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.149259271866468,
+            3.930799250027917
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 629,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.245914414763751,
+            3.999639739338538
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 630,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.301555983712305,
+            4.1068572220552815
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 631,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.317027944951011,
+            4.131943583040714
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 632,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.32556423535113,
+            4.12546619736206
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 633,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.333846381407556,
+            4.0870018503136185
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 634,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.365812755758514,
+            4.137154004029746
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 635,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.250627585261897,
+            4.066264989531624
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 636,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            9.136373601144955,
+            4.029515470794478
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 637,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.952636919675657,
+            4.007630706281469
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 638,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.778997345107554,
+            3.936026841659537
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 639,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.538840045166728,
+            3.930603263379438
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 640,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.291673744148053,
+            3.9044318916562126
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 641,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            8.101029406970678,
+            3.858892143022134
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 642,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.884874239284838,
+            3.822400413389932
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 643,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.685157842654427,
+            3.81076050269021
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 644,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.513483762297189,
+            3.8126081365141045
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 645,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.313032173244893,
+            3.8118851033310968
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 646,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.129087422271761,
+            3.8326097466781133
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 647,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.954592278812364,
+            3.847930104157913
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 648,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.86727903596854,
+            3.8833844014839514
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 649,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.845618283741127,
+            3.9084668761597166
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 650,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.753219833176875,
+            3.9663013746317066
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 651,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.747277469753389,
+            4.0400451984145604
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 652,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.723747070897685,
+            4.115758946303325
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 653,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.67864315886145,
+            4.193422879748346
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 654,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.741997340486195,
+            4.174925475017619
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 655,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.766503484375486,
+            4.18969091821087
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 656,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.810307253447258,
+            4.181517786310886
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 657,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.904828630739379,
+            4.198610177285498
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 658,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.93810589740863,
+            4.246839267209081
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 659,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.923505590808304,
+            4.313988286350638
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 660,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.000619108704622,
+            4.3184978049482785
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 661,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.046771537119996,
+            4.368191448153742
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 662,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.063676539937969,
+            4.400536655489695
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 663,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.076963893512989,
+            4.418981746489075
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 664,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.082952779294489,
+            4.427542409796614
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 665,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.100202830931645,
+            4.407395632936349
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 666,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.079606293415603,
+            4.406914038482985
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 667,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.080082267985235,
+            4.391746839905371
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 668,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.132524474919005,
+            4.3865449788124655
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 669,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.128585690383804,
+            4.391853860111536
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 670,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.101511592837627,
+            4.4064963256858185
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 671,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.096893793201519,
+            4.404625287434475
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 672,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.0828479275816525,
+            4.436121266221319
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 673,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.0905241048400125,
+            4.427423008196949
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 674,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.099984268499307,
+            4.411461387272293
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 675,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.102635028315864,
+            4.445929898112176
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 676,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.137186426900375,
+            4.43631876092587
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 677,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.142395842028494,
+            4.425735905623545
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 678,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.1496122596166485,
+            4.39875142889577
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 679,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.136589722752126,
+            4.38879028187583
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 680,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.11722812383682,
+            4.372846384879466
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 681,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.079557626650171,
+            4.416589149469144
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 682,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.066901833334673,
+            4.4199074766096365
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 683,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.081782576777589,
+            4.396015793260402
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 684,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.022734513620403,
+            4.412037994241217
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 685,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.991524056575354,
+            4.376432701869999
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 686,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.966458187412966,
+            4.360069241866089
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 687,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.949803835549709,
+            4.349650358507217
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 688,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.94800672705629,
+            4.3522681461351365
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 689,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.914895659173773,
+            4.33905605069085
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 690,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.91994810964089,
+            4.346438888279488
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 691,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.967890742456854,
+            4.322154504357799
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 692,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.912985392918347,
+            4.383803669558211
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 693,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.872703936720726,
+            4.441991369147306
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 694,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            7.000014737914891,
+            4.3341911208170805
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 695,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.913346179398258,
+            4.418334548209811
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 696,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.9267447043781365,
+            4.4120288136809505
+          ]
+        },
+        {
+          "eye": "right",
+          "frame": 697,
+          "valid_original": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "valid_repaired": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "pixel_shift": [
+            0.0,
+            0.0,
+            6.9418889516336115,
+            4.4087410422850795
+          ]
+        }
+      ],
+      "motion_sha256": "42ad576688050eec8561aaaa6dae3ae75093d75950312cdfd2f259fb70a25b3c",
+      "regenerated_sha256": "9be92d6e060ec3d061783ecd827ccaf7d9395846fe789be3c528a01fe9002b13",
+      "camera_poses_sha256": "e1bee3990e92a93e2a666c3ca71b674ebddfa7e50f873f048647e7c218675a19",
+      "calibration_sha256": "e84c4695750d6db2ed6f990a09294ab335bb3715f369dd489ba0f9b04bd84cca"
+    }
+  ],
+  "execution_head": "4c427579a03f017324cc2ed905f6550b7b67620d",
+  "worktree_dirty": true,
+  "exit_status": 0,
+  "command": "<BODY_PYTHON> -Bu runs/2026-12-11_robomocap_foot_pixel_check/measure.py <OUTPUT_DIR>",
+  "script_sha256": "bee65470e902f82f3160c3ed9b8ea9f3f790dd111dbf62ae41cc462db9f9e30a"
+}
