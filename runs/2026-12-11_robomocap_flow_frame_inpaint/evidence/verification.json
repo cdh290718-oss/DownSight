@@ -1,0 +1,476 @@
+{
+  "exit_status": 0,
+  "source": {
+    "path": "outputs/robomocap_v7_official22_20261210/robomocap_v7_official22_raw.mp4",
+    "sha256": "9f3b0306e6abd5e7538d5818871476dffecdfd06837a73570165065b631713a3",
+    "frames": 90,
+    "stream": {
+      "width": 860,
+      "height": 582,
+      "time_base": "1/60000",
+      "duration_ts": 180000
+    },
+    "pts_identical": true,
+    "decode_exit_status": 0
+  },
+  "model_sha256": "afa5314c28cb90230fb89ea377598d75204564e072c9f981ee6880ab5b96f3a9",
+  "twists_sha256": "0e1532c261083b80ff9ed25f3de18cffd2e54ef4614bed61ffe95b517a8c723f",
+  "camera_sha256": "ff9e538f5e4c2bdee5325f7f9d55285526e644b15ed5014262e691d40c75cc61",
+  "shoulder_diagnostics_sha256": "7fe2f9a1c2a2f7eab6c7f053e8a206453ffd1c75dd249c534dd8081b0f95fbea",
+  "frames": [
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238
+  ],
+  "intervals": [
+    {
+      "frames": [
+        163,
+        164,
+        165,
+        166
+      ],
+      "clip_s": [
+        0.4668,
+        0.5000166666666667,
+        0.5333333333333333,
+        0.5666833333333333
+      ],
+      "channels": "fullbody",
+      "prior_frame": 162,
+      "next_frame": 167
+    },
+    {
+      "frames": [
+        199,
+        200,
+        201,
+        202
+      ],
+      "clip_s": [
+        1.6666833333333333,
+        1.7000166666666667,
+        1.7333333333333334,
+        1.7666666666666666
+      ],
+      "channels": "fullbody",
+      "prior_frame": 198,
+      "next_frame": 203
+    },
+    {
+      "frames": [
+        237,
+        238
+      ],
+      "clip_s": [
+        2.933333333333333,
+        2.966683333333333
+      ],
+      "channels": "shoulders_elbows",
+      "prior_frame": 236,
+      "next_frame": null
+    }
+  ],
+  "preserved_frames": 80,
+  "erased_pose_window_independence": true,
+  "traces": {
+    "interpolation_stereo": [
+      {
+        "step": 0,
+        "loss": 2.5309767723083496,
+        "pixel": 1.8769090175628662,
+        "shape": [
+          0.10641153156757355,
+          0.08661297708749771,
+          0.0001495814067311585,
+          0.0
+        ],
+        "overlap": 0.8867994546890259,
+        "edge_penalty": 0.0
+      },
+      {
+        "step": 40,
+        "loss": 2.023977756500244,
+        "pixel": 1.5987282991409302,
+        "shape": [
+          0.08217164874076843,
+          0.05564069747924805,
+          0.0001914504391606897,
+          0.0
+        ],
+        "overlap": 0.3864864110946655,
+        "edge_penalty": 0.001394757186062634
+      },
+      {
+        "step": 80,
+        "loss": 1.9425686597824097,
+        "pixel": 1.564626693725586,
+        "shape": [
+          0.07683086395263672,
+          0.048512205481529236,
+          0.00020269103697501123,
+          0.0
+        ],
+        "overlap": 0.31149783730506897,
+        "edge_penalty": 0.00024349390878342092
+      },
+      {
+        "step": 120,
+        "loss": 1.9265120029449463,
+        "pixel": 1.5585910081863403,
+        "shape": [
+          0.07558055222034454,
+          0.047480374574661255,
+          0.00022149912547320127,
+          0.0
+        ],
+        "overlap": 0.2927268147468567,
+        "edge_penalty": 0.00042377214413136244
+      }
+    ],
+    "flow": [
+      {
+        "step": 0,
+        "loss": 2.5504167079925537,
+        "pixel": 1.8769090175628662,
+        "shape": [
+          0.10641153156757355,
+          0.08661297708749771,
+          0.0001495814067311585,
+          0.0
+        ],
+        "overlap": 0.8867994546890259,
+        "edge_penalty": 0.0
+      },
+      {
+        "step": 40,
+        "loss": 2.0518405437469482,
+        "pixel": 1.5958763360977173,
+        "shape": [
+          0.08367250114679337,
+          0.05757332593202591,
+          0.00018494691175874323,
+          0.0
+        ],
+        "overlap": 0.39495086669921875,
+        "edge_penalty": 0.0015826296294108033
+      },
+      {
+        "step": 80,
+        "loss": 1.9631197452545166,
+        "pixel": 1.5602405071258545,
+        "shape": [
+          0.07633771002292633,
+          0.04980088770389557,
+          0.00018559648015070707,
+          0.0
+        ],
+        "overlap": 0.31230732798576355,
+        "edge_penalty": 0.0002082181308651343
+      },
+      {
+        "step": 120,
+        "loss": 1.9451634883880615,
+        "pixel": 1.5546859502792358,
+        "shape": [
+          0.07520212233066559,
+          0.05012353137135506,
+          0.00020210258662700653,
+          0.0
+        ],
+        "overlap": 0.2807586193084717,
+        "edge_penalty": 0.0003638863854575902
+      }
+    ]
+  },
+  "scores": {
+    "original": {
+      "removed_rmse_px": 19.311063766479492,
+      "last_rmse_px": 21.200719833374023,
+      "shoulder_crossings_removed": [
+        [
+          2,
+          2,
+          2,
+          2,
+          10,
+          12,
+          12,
+          12,
+          21,
+          24
+        ],
+        [
+          45,
+          46,
+          35,
+          30,
+          30,
+          31,
+          29,
+          29,
+          56,
+          62
+        ]
+      ],
+      "last_shoulder_crossings": [
+        24,
+        62
+      ],
+      "last_shoulder_fold_p95": [
+        59.283642196655265,
+        72.13899421691886
+      ],
+      "removed_rotation_error_deg": 27.491211082573514,
+      "last_arm_rotation_error_deg": 47.13035324550622
+    },
+    "interpolation": {
+      "removed_rmse_px": 19.919437408447266,
+      "last_rmse_px": 25.777053833007812,
+      "shoulder_crossings_removed": [
+        [
+          4,
+          4,
+          2,
+          2,
+          10,
+          12,
+          12,
+          12,
+          23,
+          28
+        ],
+        [
+          33,
+          32,
+          30,
+          31,
+          30,
+          31,
+          29,
+          28,
+          41,
+          48
+        ]
+      ],
+      "last_shoulder_crossings": [
+        28,
+        48
+      ],
+      "last_shoulder_fold_p95": [
+        57.43943634033189,
+        65.64734039306634
+      ],
+      "removed_rotation_error_deg": 27.17508090526862,
+      "last_arm_rotation_error_deg": 41.69803273823951
+    },
+    "interpolation_stereo": {
+      "removed_rmse_px": 18.24493408203125,
+      "last_rmse_px": 21.821809768676758,
+      "shoulder_crossings_removed": [
+        [
+          2,
+          3,
+          4,
+          2,
+          5,
+          4,
+          4,
+          8,
+          21,
+          36
+        ],
+        [
+          29,
+          22,
+          20,
+          27,
+          26,
+          18,
+          20,
+          23,
+          33,
+          24
+        ]
+      ],
+      "last_shoulder_crossings": [
+        36,
+        24
+      ],
+      "last_shoulder_fold_p95": [
+        57.16816902160636,
+        50.83693466186522
+      ],
+      "removed_rotation_error_deg": 29.66743366803686,
+      "last_arm_rotation_error_deg": 41.372909658250826
+    },
+    "flow": {
+      "removed_rmse_px": 18.20937728881836,
+      "last_rmse_px": 21.776859283447266,
+      "shoulder_crossings_removed": [
+        [
+          2,
+          4,
+          4,
+          4,
+          5,
+          4,
+          4,
+          8,
+          23,
+          36
+        ],
+        [
+          32,
+          19,
+          19,
+          32,
+          26,
+          18,
+          18,
+          24,
+          33,
+          24
+        ]
+      ],
+      "last_shoulder_crossings": [
+        36,
+        24
+      ],
+      "last_shoulder_fold_p95": [
+        57.30160694122308,
+        50.836305999755844
+      ],
+      "removed_rotation_error_deg": 28.39053671709174,
+      "last_arm_rotation_error_deg": 41.31683550851688
+    }
+  },
+  "videos": {
+    "interpolation": {
+      "path": "outputs/robomocap_flow_frame_inpaint_continuity_20261211/robomocap_flow_inpaint_interpolation.mp4",
+      "sha256": "e1a9147eee7bc5bb174d231cf0b15cf0dc75a5ff32f88acfef8c9ef8e0038dab",
+      "frames": 90,
+      "stream": {
+        "width": 860,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    },
+    "flow": {
+      "path": "outputs/robomocap_flow_frame_inpaint_continuity_20261211/robomocap_flow_inpaint_flow.mp4",
+      "sha256": "087312b020e8aa36232cb687f40b6ce2aa3ec9e1b81c31cc771b7856ab4389e4",
+      "frames": 90,
+      "stream": {
+        "width": 860,
+        "height": 582,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    },
+    "comparison": {
+      "path": "outputs/robomocap_flow_frame_inpaint_continuity_20261211/robomocap_flow_inpaint_comparison.mp4",
+      "sha256": "d744d8776d9eafd3b81e4f70bfc8f93b0cb5c7bc4481ce72d356eb98c27452aa",
+      "frames": 90,
+      "stream": {
+        "width": 860,
+        "height": 1746,
+        "time_base": "1/60000",
+        "duration_ts": 180000
+      },
+      "pts_identical": true,
+      "decode_exit_status": 0
+    }
+  }
+}
