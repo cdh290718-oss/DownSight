@@ -1,0 +1,498 @@
+{
+  "counts": {
+    "train": {
+      "sessions": 15,
+      "people": 5,
+      "windows": 3632,
+      "unique_frames": 44556
+    },
+    "val": {
+      "sessions": 6,
+      "people": 2,
+      "windows": 751,
+      "unique_frames": 18168
+    },
+    "test": {
+      "sessions": 6,
+      "people": 2,
+      "windows": 750,
+      "unique_frames": 18144
+    }
+  },
+  "training": {
+    "parameters": 582640,
+    "best_epoch": 46,
+    "seconds": 46.70103522017598,
+    "test": {
+      "position_mm": {
+        "degraded": 59.93657684326172,
+        "linear": 41.0986328125,
+        "flow": 32.00698471069336
+      },
+      "ankle_mm": {
+        "degraded": 70.38352966308594,
+        "linear": 54.01619338989258,
+        "flow": 40.75274658203125
+      },
+      "speed_error_mm_s": {
+        "degraded": 1086.43115234375,
+        "linear": 221.2786102294922,
+        "flow": 268.43145751953125
+      },
+      "repaired_joints": 203739,
+      "windows": 750,
+      "contact_accuracy": null,
+      "foot_axis_mae_deg": null
+    },
+    "noisy_test": {
+      "position_mm": {
+        "degraded": 67.56790161132812,
+        "linear": 41.48324203491211,
+        "flow": 31.118196487426758
+      },
+      "ankle_mm": {
+        "degraded": 86.61837005615234,
+        "linear": 58.85709762573242,
+        "flow": 41.554595947265625
+      },
+      "speed_error_mm_s": {
+        "degraded": 1331.508544921875,
+        "linear": 220.58511352539062,
+        "flow": 277.6953125
+      },
+      "repaired_joints": 255413,
+      "windows": 750,
+      "contact_accuracy": null,
+      "foot_axis_mae_deg": null
+    },
+    "clean_gap_test": {
+      "position_mm": {
+        "degraded": 35.43022918701172,
+        "linear": 35.43022918701172,
+        "flow": 36.12955856323242
+      },
+      "ankle_mm": {
+        "degraded": 48.571353912353516,
+        "linear": 48.571353912353516,
+        "flow": 41.94308090209961
+      },
+      "speed_error_mm_s": {
+        "degraded": 211.40835571289062,
+        "linear": 211.40835571289062,
+        "flow": 235.7960205078125
+      },
+      "repaired_joints": 128320,
+      "windows": 750,
+      "contact_accuracy": null,
+      "foot_axis_mae_deg": null
+    },
+    "checkpoints": {
+      "best_joint_xyz_flow.pt": "f95eb481678b0ff90486abdae0e5bec86b1eba9771b082e15c6a6658754edb12",
+      "last_joint_xyz_flow.pt": "7c8d563aaf2df2d1de8222a2817a48321a724cf4a5895a674d62f2ce7884e2c5"
+    },
+    "batch": 64
+  },
+  "epochs": 50,
+  "shoe_marker_sessions": 6,
+  "heldout_cases": {
+    "DR03_session003": {
+      "session": "actions/dynamic_recovery/DR03/session_003",
+      "frames": 90,
+      "missing_joint_frames": 320,
+      "source_motion_sha256": "757275a3ad347dcead097eab1219c2f089a67bf39fd6fb4a62a1d93b20c9071e",
+      "source_markers_sha256": "d72680845469e933d995dee352608a588a45d48abcb89bd0e7a2db62e5faf107",
+      "statistics": {
+        "linear": {
+          "masked_position_mm": 54.67862115115641,
+          "masked_ankle_mm": 69.67201684710369,
+          "masked_speed_mm_s": 413.0848484061936
+        },
+        "xyz_flow": {
+          "masked_position_mm": 55.65627924694199,
+          "masked_ankle_mm": 75.02698732573121,
+          "masked_speed_mm_s": 448.711944412023
+        }
+      },
+      "contact_on_hidden_ankles": {
+        "left": {
+          "tp": 32,
+          "tn": 1,
+          "fp": 0,
+          "fn": 0,
+          "stance_recall": 1.0,
+          "swing_recall": 1.0
+        },
+        "right": {
+          "tp": 11,
+          "tn": 14,
+          "fp": 6,
+          "fn": 1,
+          "stance_recall": 0.9166666666666666,
+          "swing_recall": 0.7
+        }
+      },
+      "foot_axis_mae_deg": {
+        "forward": 15.730137162550273,
+        "transverse": 29.88397996352373
+      },
+      "foot_axis_valid_samples": 68
+    },
+    "D03_session013": {
+      "session": "actions/locomotion_posture_dynamics/D03/session_013",
+      "frames": 90,
+      "missing_joint_frames": 320,
+      "source_motion_sha256": "42ad576688050eec8561aaaa6dae3ae75093d75950312cdfd2f259fb70a25b3c",
+      "source_markers_sha256": "fc9edf04c99e77511ad4ccee069bba90426c66547237b6283f5dbc210f7b196f",
+      "statistics": {
+        "linear": {
+          "masked_position_mm": 11.816922379666044,
+          "masked_ankle_mm": 1.4958005869032538,
+          "masked_speed_mm_s": 68.29216240747265
+        },
+        "xyz_flow": {
+          "masked_position_mm": 33.31086537599024,
+          "masked_ankle_mm": 36.92149343325133,
+          "masked_speed_mm_s": 235.52574826367317
+        }
+      },
+      "contact_on_hidden_ankles": {
+        "left": {
+          "tp": 33,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "stance_recall": 0.9705882352941176,
+          "swing_recall": null
+        },
+        "right": {
+          "tp": 34,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "stance_recall": 1.0,
+          "swing_recall": null
+        }
+      },
+      "foot_axis_mae_deg": {
+        "forward": 11.602055648311966,
+        "transverse": 29.975601705954414
+      },
+      "foot_axis_valid_samples": 68
+    }
+  },
+  "real_video": {
+    "xyz_flow": {
+      "groups": {
+        "whole": {
+          "sole_highest_p95_mm": [
+            143.84022301630802,
+            133.47408466752537
+          ],
+          "sole_max_abs_p95_mm": [
+            143.84022301630802,
+            133.47408466752537
+          ],
+          "heel_abs_p95_mm": [
+            143.84022301630802,
+            133.47408466752537
+          ],
+          "fore_abs_p95_mm": [
+            44.33715508934511,
+            40.28872874968809
+          ],
+          "sole_lowest_p95_abs_mm": [
+            36.13592770025028,
+            30.179939228888717
+          ],
+          "whole_foot_above_10_mm_frames": [
+            167,
+            133
+          ],
+          "any_patch_above_10_mm_frames": [
+            706,
+            707
+          ],
+          "footprint_p95_mm": [
+            266.97753582137733,
+            196.85473787178952
+          ],
+          "knee_peak_deg": [
+            42.419315338134766,
+            46.399200439453125
+          ],
+          "knee_range_deg": [
+            34.07206726074219,
+            34.1539421081543
+          ],
+          "frames": 792
+        },
+        "tail": {
+          "sole_highest_p95_mm": [
+            128.33643008375634,
+            123.09453653370561
+          ],
+          "sole_max_abs_p95_mm": [
+            128.33643008375634,
+            123.09453653370561
+          ],
+          "heel_abs_p95_mm": [
+            128.33643008375634,
+            123.09453653370561
+          ],
+          "fore_abs_p95_mm": [
+            35.508830986251205,
+            29.250843379478386
+          ],
+          "sole_lowest_p95_abs_mm": [
+            26.742419082608375,
+            17.633545237072504
+          ],
+          "whole_foot_above_10_mm_frames": [
+            110,
+            82
+          ],
+          "any_patch_above_10_mm_frames": [
+            158,
+            158
+          ],
+          "footprint_p95_mm": [
+            302.05518618767445,
+            211.39090940276785
+          ],
+          "knee_peak_deg": [
+            42.419315338134766,
+            46.399200439453125
+          ],
+          "knee_range_deg": [
+            24.340986251831055,
+            30.495540618896484
+          ],
+          "frames": 158
+        }
+      },
+      "reprojection_px": 23.7365779876709
+    },
+    "earlier_contact": {
+      "groups": {
+        "whole": {
+          "sole_highest_p95_mm": [
+            146.40251074190684,
+            132.19592482183427
+          ],
+          "sole_max_abs_p95_mm": [
+            146.40251074190684,
+            132.19592482183427
+          ],
+          "heel_abs_p95_mm": [
+            146.40251074190684,
+            132.19592482183427
+          ],
+          "fore_abs_p95_mm": [
+            33.23015295646287,
+            31.10741491766187
+          ],
+          "sole_lowest_p95_abs_mm": [
+            29.90278380685006,
+            23.231311859511628
+          ],
+          "whole_foot_above_10_mm_frames": [
+            88,
+            76
+          ],
+          "any_patch_above_10_mm_frames": [
+            691,
+            701
+          ],
+          "footprint_p95_mm": [
+            305.0126287312369,
+            202.1431964946101
+          ],
+          "knee_peak_deg": [
+            40.829803466796875,
+            47.46641540527344
+          ],
+          "knee_range_deg": [
+            33.10430145263672,
+            37.02840042114258
+          ],
+          "frames": 792
+        },
+        "tail": {
+          "sole_highest_p95_mm": [
+            130.98664759349887,
+            122.9156031675037
+          ],
+          "sole_max_abs_p95_mm": [
+            130.98664759349887,
+            122.9156031675037
+          ],
+          "heel_abs_p95_mm": [
+            130.98664759349887,
+            122.9156031675037
+          ],
+          "fore_abs_p95_mm": [
+            23.334017029456326,
+            20.2011522211799
+          ],
+          "sole_lowest_p95_abs_mm": [
+            20.416017585161075,
+            13.020606603270428
+          ],
+          "whole_foot_above_10_mm_frames": [
+            32,
+            24
+          ],
+          "any_patch_above_10_mm_frames": [
+            158,
+            155
+          ],
+          "footprint_p95_mm": [
+            340.5077459707392,
+            240.18774223713882
+          ],
+          "knee_peak_deg": [
+            40.829803466796875,
+            47.46641540527344
+          ],
+          "knee_range_deg": [
+            24.1798038482666,
+            32.2977294921875
+          ],
+          "frames": 158
+        }
+      },
+      "reprojection_px": 24.02999496459961
+    },
+    "bilateral_stance": {
+      "groups": {
+        "whole": {
+          "sole_highest_p95_mm": [
+            1.2873001169411145,
+            1.0839363470774075
+          ],
+          "sole_max_abs_p95_mm": [
+            1.2873001169411145,
+            1.1139485933358215
+          ],
+          "heel_abs_p95_mm": [
+            1.2873001169411145,
+            1.1139485933358215
+          ],
+          "fore_abs_p95_mm": [
+            0.3498079583669877,
+            0.283198545697427
+          ],
+          "sole_lowest_p95_abs_mm": [
+            0.5257352506581645,
+            0.4885424749456857
+          ],
+          "whole_foot_above_10_mm_frames": [
+            0,
+            0
+          ],
+          "any_patch_above_10_mm_frames": [
+            0,
+            0
+          ],
+          "footprint_p95_mm": [
+            3.930396817759108,
+            2.469172704451846
+          ],
+          "knee_peak_deg": [
+            52.80559158325195,
+            49.222721099853516
+          ],
+          "knee_range_deg": [
+            41.080833435058594,
+            38.35490798950195
+          ],
+          "frames": 792
+        },
+        "tail": {
+          "sole_highest_p95_mm": [
+            1.2974449556035328,
+            1.8546286080749155
+          ],
+          "sole_max_abs_p95_mm": [
+            1.2974449556035328,
+            1.8546286080749155
+          ],
+          "heel_abs_p95_mm": [
+            1.2974449556035328,
+            1.8546286080749155
+          ],
+          "fore_abs_p95_mm": [
+            0.5118653294077459,
+            0.4239276083218836
+          ],
+          "sole_lowest_p95_abs_mm": [
+            0.6385891640306673,
+            0.3771327014327586
+          ],
+          "whole_foot_above_10_mm_frames": [
+            0,
+            0
+          ],
+          "any_patch_above_10_mm_frames": [
+            0,
+            0
+          ],
+          "footprint_p95_mm": [
+            3.698029183069336,
+            2.5545314097358514
+          ],
+          "knee_peak_deg": [
+            52.80559158325195,
+            49.222721099853516
+          ],
+          "knee_range_deg": [
+            37.572994232177734,
+            33.21709442138672
+          ],
+          "frames": 158
+        }
+      },
+      "reprojection_px": 43.14736557006836
+    }
+  },
+  "pelvis": {
+    "pelvis_drop_max_mm": 130.56452960546582,
+    "tail_pelvis_vertical_range_mm": {
+      "before": 188.62749719474127,
+      "after": 81.02134267762074
+    }
+  },
+  "delivery": {
+    "duration_s": 13.67835,
+    "video_hashes_verified": true,
+    "fixed_beta_and_upper_body_rotations_equal": true,
+    "pelvis_plane_trajectory_equal": true,
+    "checked_full_mesh_frames": [
+      0,
+      120,
+      479,
+      609,
+      630,
+      692,
+      740,
+      791
+    ],
+    "full_mesh_frame_times_s": [
+      0.0,
+      2.059366,
+      8.236983,
+      10.5809,
+      10.949216,
+      12.003916,
+      12.8079,
+      13.6617
+    ],
+    "full_mesh_sole_cross_check_max_error_mm": 0.0004939959041827535,
+    "max_abs_sole_height_mm": 2.0768168107021534,
+    "baseline_sha256": "5cf1618def67d774f7ffbb09a34b10fe0adfe85e5190dc2db1d4416eeba3db17",
+    "comparison_inspected": [
+      609,
+      692
+    ]
+  }
+}
